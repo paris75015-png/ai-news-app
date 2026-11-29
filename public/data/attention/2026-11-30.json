@@ -1,0 +1,2310 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-29T21:27:24.995Z",
+ "measured": {
+  "world": 17,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261123-18",
+   "title": "イスラエル連立協議、合意なく決裂",
+   "firstSeen": "2026-11-23",
+   "daysSeen": 2,
+   "history": {
+    "2026-11-23": 8,
+    "2026-11-30": 50
+   },
+   "peak": 50,
+   "worldScore": 50,
+   "worldCoverage": "14/17",
+   "jpScore": 10,
+   "jpCoverage": "1/6",
+   "gap": 40,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+     "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+     "desc": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+     "desc": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+     "desc": "Joshua Leifer, journalist and columnist, and Noga Tarnopolsky, our correspondent in Jerusalem, are with us.",
+     "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+     "desc": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
+     "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+     "desc": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+     "desc": "Gadi Eisenkot, leader of Israel’s centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a governing coalition with parties seeking to oust the veteran premier following an inconclusive October 27 election, ‌political analysts have said. Sunday’s...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet",
+     "desc": "Gadi Eisenkot appears to reject the idea of sharing the prime ministership with Benjamin Netanyahu after a two-hour meeting, as negotiations to form a new government in Israel continue.",
+     "url": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel&#039;s Netanyahu meets opposition leader to discuss unity government",
+     "desc": "Israeli Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning.",
+     "url": "https://www.cbsnews.com/news/israel-netanyahu-meets-opposition-leader-discuss-forming-unity-government/",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot &amp; Netanyahu halt unity govt talks over major gaps: Report",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-netanyahu-halt-unity-govt-talks-over-major-gaps-report/articleshow/136274976.cms",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+     "desc": "JERUSALEM, Nov 29 - Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv.",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+     "desc": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears - Bloomberg",
+     "desc": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUpNdHpEaE9qTXk0N2RKa2NUQ3ZabTE3aEZOOEh4S3lLX0wtU2ZtcFQ0RzdPNktleWJfN2VEV1R2NUJWb0ZqZ0wzOWp4WU9XUDhrY2Y3ck5kWU1DRWhqMmhSX1dQOHU1WlJoWDFCakE5N1BraDhwUFpKVHhvSk8wV19RN1V2TTNOblZUOWVUX1RWS0ZNX0ZqeVBITVdxZVg1dHhSQXdWUUVHMXVFTmd3SlFR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "No breakthrough in Israel unity government talks - Financial Times",
+     "desc": "No breakthrough in Israel unity government talks Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.62,
+     "title": "交渉決裂でネタニヤフ首相失脚か… アイゼンコット氏が連立政党に海外渡航控える要請(テレビ朝日系（ANN）)",
+     "desc": "イスラエルで総選挙後の組閣期限が迫るなか、失脚の可能性があるネタニヤフ首相が連立交渉権を持つ野党アイゼンコット氏と会談しました。 イスラエルでは29日、ネタニヤフ首相とアイゼンコット氏がおよそ2時間に",
+     "url": "https://news.yahoo.co.jp/articles/595bd2a99fb7c81078720a3ac6ef7a3ebf4619fb?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-01",
+   "title": "スペイン総選挙、右派が過半数の見通し",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 34
+   },
+   "peak": 34,
+   "worldScore": 34,
+   "worldCoverage": "10/17",
+   "jpScore": 19,
+   "jpCoverage": "2/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vote counting underway after polls close across Spain",
+     "desc": "A voter survey projected Socialist Prime Minister Pedro Sanchez&#039;s party would finish second.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 1,
+     "title": "Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election",
+     "desc": "With more than 70 percent of votes counted, far-right ministers are on track to join a Spanish government for the first time since the country’s dictatorship ended in the 1970s.",
+     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+     "desc": "Armen Georgian gives us his analysis.",
+     "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "PP and Vox projected to secure narrow parliamentary majority in poll as schools close in Spain",
+     "desc": "A poll projects Spain's right-wing PP and far-right Vox could secure a parliamentary majority, potentially ending eight years of Socialist rule under Pedro Sánchez. Official results are expected shortly.",
+     "url": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.72,
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "desc": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain election early results show lead for conservatives, far-right",
+     "desc": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+     "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain’s centre-right set to win most seats, may bring far right into government for first time since Franco",
+     "desc": "The centre-right People’s Party (PP) was on course to win the most seats in Spain‘s Nov 29 election.",
+     "url": "https://www.straitstimes.com/world/europe/spains-right-appears-on-course-for-majority-in-election-survey-shows",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain's right appears on course for majority in election, survey shows - Reuters",
+     "desc": "Spain's right appears on course for majority in election, survey shows Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain votes in an election dominated by housing issues and potential far-right gains - AP News",
+     "desc": "Spain votes in an election dominated by housing issues and potential far-right gains AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain’s far right edges towards power as voters go to the polls - Financial Times",
+     "desc": "Spain’s far right edges towards power as voters go to the polls Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnZqdEJmdXlSSHE0TnJKa19zSEo2a2VCY0gzWGJ1MmFZREVsbkdfUHh0NmJyZ0M5bm5VN2l0RkJpbGlxU09sTDBzWlQwX09QREJNMUhERllZRXhjOWR5NHR0OVlaVmVIQTBYYVYxZFA4M0R2Yi1iNEhDWVh0X0YtZmhST1o?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "スペイン総選挙、投開票始まる 野党の右派勢力が過半数確保か",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261129/k00/00m/030/067000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.65,
+     "title": "スペイン総選挙 29日投開票へ(ABEMA TIMES)",
+     "desc": "スペインで29日、議会の解散に伴う総選挙の投開票が行われます。2018年から続く左派政権が維持されるか、右派への政権交代となるかが焦点となっています。【映像】スペイン総選挙 左派政権が維持か、右派への",
+     "url": "https://news.yahoo.co.jp/articles/b03fbb670a43c9448de136e6768aa3d3fd402989?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-04",
+   "title": "パキスタン、サウジ防衛へ部隊派遣",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 25
+   },
+   "peak": 25,
+   "worldScore": 25,
+   "worldCoverage": "7/17",
+   "jpScore": 18,
+   "jpCoverage": "2/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+     "desc": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
+     "desc": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels.",
+     "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+     "desc": "Pakistan decides to send its troops to defend Saudi Arabia in a major evolution of the regional security architecture, as Houthis increase pressure on Riyadh with multiple attacks on its key sites.",
+     "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.86,
+     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+     "desc": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan to send troops to Saudi Arabia for defence amid Houthi attacks",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-to-send-troops-to-saudi-arabia-for-defence-amid-houthi-attacks/articleshow/136274660.cms",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+     "desc": "Pakistan deploys troops in Saudi Arabia, army says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks - AP News",
+     "desc": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "パキスタン軍、フーシ派の攻撃続くサウジに部隊派遣 防衛を強化",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261129/k00/00m/030/196000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.56,
+     "title": "メッカ協定後パキスタンが初の派兵 フーシ派攻勢強めるサウジを防衛強化で支援約束(テレビ朝日系（ANN）)",
+     "desc": "親イラン武装組織フーシ派からの攻撃に苦しむサウジアラビアにパキスタン軍が部隊を派遣しました。相互防衛を目的とした「メッカ協定」締結後では、初めてのことです。 パキスタン軍は29日、サウジアラビアに派遣",
+     "url": "https://news.yahoo.co.jp/articles/1f78f76727c0b677e5255d4edc5ea3bf66322029?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-07",
+   "title": "スイス、武器輸出規制の緩和を国民投票で承認",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "6/17",
+   "jpScore": 24,
+   "jpCoverage": "2/6",
+   "gap": -4,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.9,
+     "title": "Switzerland votes to ease strict arms export rules",
+     "desc": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
+     "desc": "Initial projections show that 54% of Swiss voters agreed to facilitate weapons export in a referendum following several previous decisions loosening arms regulations.",
+     "url": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Neutral Switzerland narrowly backs easing arms export rules",
+     "desc": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms industry. “Today, the people approved the amendment to the War Materiel Act with 54.3 per cent of votes in favour. Voter turnout reached 48 per cent. The Federal Council [government] is pleased with this result,” Swiss President Guy Parmelin told a press conference in Bern. Christophe...",
+     "url": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Swiss voters likely to accept looser rules on arms exports - Reuters",
+     "desc": "Swiss voters likely to accept looser rules on arms exports Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift - Bloomberg",
+     "desc": "Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVNzV3VTX3BaeHd6WEVJNnEwQm9HaXRnT3FMS1IzVG1lM3hxUFZ0S3NJbkNOTWtPal9XWGx6cmZOR3N6UlM2MFBKMXN2VzlQcGtJUkNydnEwd2xHaTFQc0pmZVpuSDlYcVlJWG9GaDMtQmxsMG42bmxZVkktZi1jejJvcWt6OWp0alpGWWlMTnJxSENiLXNiRFV4Y2tmbGU0MElqeXBhazhOSFNHMUsyVnZTMWM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Switzerland votes to ease strict arms export laws - Financial Times",
+     "desc": "Switzerland votes to ease strict arms export laws Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeFJTMDdPR29rU1VLWjk3QmxtU3kwVzJqblZkWlNKMzVoQ1lzQmFLRFNIMnlNb2ZNUXliZDFjWTBPSjVmQkN3NG9tLWlPTDlrQ0hJYTNHUVhTSHRnWXgwVlRvVEtHOXpUWjE4QnZqMUoyZTVMR1I1Smxob2VqMmVDd3psdDI?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "スイス、武器輸出規制を緩和 国民投票で法改正支持(共同通信)",
+     "desc": "【ジュネーブ共同】永世中立国スイスで29日、武器の輸出や第三国への再輸出を巡る規制を緩和する法改正の是非を問う国民投票が行われ、賛成多数で可決された。ロシアのウクライナ侵攻を機に欧州で軍備増強の動きが",
+     "url": "https://news.yahoo.co.jp/articles/64a4e34e503619ec5ee966e2ed555d2ccf094d40?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "スイスで武器輸出規制を緩和 国民投票可決、一定条件下で紛争国にも - 日本経済新聞",
+     "desc": "スイスで武器輸出規制を緩和 国民投票可決、一定条件下で紛争国にも 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVmQwOTB0TTQxNzVVeGFBTFlPS3BUZm5ZeW1WdktqMlliVk0zMmxLODN0SDk3Q2t6bnFmVnd0Q1I5QlVFS3RRQTFxQWlZb2NsOWlVUlY1WVJoYzZyVmVDelVjVXVqQ1VuR25EcA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-16",
+   "title": "ギリシャ・クレタ島に移民・難民1000人超",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 20,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.87,
+     "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+     "desc": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+     "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Over 1,000 migrants rescued off Greek coast",
+     "desc": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
+     "desc": "The Greek island of Crete was hit by an enormous influx of migrants over the weekend as the coast guard rescued some 1,000 people in boats out at sea and around 700 more managed to reach the island on their own. Greece’s migration minister described it as the “most difficult” migrant arrival of the year, since the large number of people have overwhelmed local reception facilities.",
+     "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greece’s Crete faces ‘most difficult’ boat migration, 1,700 rescued",
+     "desc": "Greece said on Sunday that the past 48 hours have been “the ⁠most difficult” of the ⁠year for migrant arrivals after about 1,000 ⁠people were rescued from boats off Crete and hundreds more reached the island over the weekend. Authorities rescued 190 people aboard three boats on Sunday after they were spotted by drones operated by the European Union’s border agency Frontex off Crete, the Greek coast ‌guard said. They were taken to the nearby ports of Kaloi Limenes and Ierapetra. More than 1,000...",
+     "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greece faces ‘most difficult’ migrant influx as 1,700 rescued or arrive near Crete",
+     "desc": "ATHENS, Nov 29 - Greece said on Sunday that the past 48 hours have been \\\"the most difficult\\\" of the year for migrant arrivals after about 1,000 people were rescued from boats off Crete and hundreds more reached the island over the weekend.",
+     "url": "https://www.straitstimes.com/world/europe/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete - Reuters",
+     "desc": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-15",
+   "title": "イランのスターリンク悪用報道、SpaceXが否定",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 19
+   },
+   "peak": 19,
+   "worldScore": 19,
+   "worldCoverage": "6/17",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+     "desc": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+     "desc": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington Post was “patently false.” “To be clear, we have no evidence either internally or from the Pentagon that Starlink ‌was used by Iranian forces. Because it never happened,” the rocket-maker said in a post on X. The Washington Post reported on Saturday that SpaceX CEO Elon Musk...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.77,
+     "title": "SpaceX rejects report Starlink was used by Iran against US forces",
+     "desc": "SpaceX has strongly rejected a Washington Post report claiming Iran used the company's Starlink satellite internet services in attacks against US forces, describing the article as \"patently false\" and \"grossly inaccurate\".",
+     "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX denies report that Iran used Starlink in attacks against U.S.",
+     "desc": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Never happened’: SpaceX calls report on Iran's alleged Starlink use 'patently false'",
+     "desc": "SpaceX has denied a Washington Post report claiming Iranian forces used Starlink for military operations. The company stated it found no evidence of Starlink being exploited by Iranian forces, despite prior claims. SpaceX criticized the report's publication after informing the outlet of its inaccuracies. US Department of War officials corroborated SpaceX's assertion, emphasizing no reports linked Iran to Starlink use.",
+     "url": "https://timesofindia.indiatimes.com/world/us/because-it-never-happened-spacex-calls-report-on-irans-alleged-starlink-use-patently-false/articleshow/136273198.cms",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX says report that Iran used Starlink to attacks US forces is ‘patently false’",
+     "desc": "SpaceX says the Washington Post published the report despite being told “weeks ago” that their story was false.",
+     "url": "https://www.straitstimes.com/world/united-states/spacex-says-report-that-iran-used-starlink-to-attacks-us-forces-is-patently-false",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.68,
+     "title": "イランがスターリンクを不正利用か 米報道(ABEMA TIMES)",
+     "desc": "イランが、アメリカの宇宙開発企業スペースXの衛星通信サービス「スターリンク」を利用してアメリカ軍を攻撃していたと、アメリカのメディアが報じました。【映像】イラン 「スターリンク」を不正利用してアメリカ",
+     "url": "https://news.yahoo.co.jp/articles/698795295515cc87c5d8b1f0be4c45b7c42ae5d9?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-08",
+   "title": "ビーチ・ボーイズのマイク・ラブ死去",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 17
+   },
+   "peak": 17,
+   "worldScore": 17,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 17,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.81,
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "desc": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mike Love, a founding member of the Beach Boys, has died at 85",
+     "desc": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85.",
+     "url": "https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+     "desc": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
+     "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 - Reuters",
+     "desc": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 - AP News",
+     "desc": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85 AP News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-02",
+   "title": "スペイン総選挙、6時時点の投票率が高水準",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
+     "desc": "Sarah Morris is live from Salamanca, Spain.",
+     "url": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
+     "desc": "Record turnout expected in pivotal Spanish elections amid deep political polarisation.",
+     "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain records high turnout as Sanchez fights to stay in office",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/europe/spain-records-high-turnout-as-sanchez-fights-to-stay-in-office/articleshow/136274749.cms",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election",
+     "desc": "MADRID, Nov 29 - Turnout in Spain's parliamentary election reached 68.1% by 6 p.m. (1700 GMT) on Sunday, according to preliminary interior ministry data, up from 53.1% recorded at the same time during the previous national ballot in July 2023.",
+     "url": "https://www.straitstimes.com/world/europe/spanish-voter-turnout-at-68-at-6-p-m-higher-than-in-2023-election",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election - Reuters",
+     "desc": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-03",
+   "title": "ネタニヤフ氏、首相の輪番制を提案",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/17",
+   "jpScore": 21,
+   "jpCoverage": "2/6",
+   "gap": -6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+     "desc": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.48,
+     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+     "desc": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
+     "desc": "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
+     "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Netanyahu Offers to Step Aside in Unity Deal with Eisenkot - Bloomberg",
+     "desc": "Netanyahu Offers to Step Aside in Unity Deal with Eisenkot Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWIzN3JNbXgyQlMwNklZNG0wTVltZWhfcGZ2R0k3bks2RE94Mmw1a18tYUxUMGJEQWZRRGM5cEdlQzRxaVJvODNGVkhIQjJ4QWJPNF9BUkJOT21rUzQ2eU5veUk3b1QzRmRVTXgxWjc3NnptYjJ3UWRCVnpIZlZuZnVsZTFZT0EzRkk1TTRmWmxJRklvQVNvVTdxRzR3dFJTWTF5M2lGYzBidEF6d0ZJNVE3dFo?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ネタニヤフ氏、首相「輪番制」提案 政権維持に固執―イスラエル",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026112900156&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "イスラエルのネタニヤフ首相の権力分担案、アイゼンコット氏が拒否(CNN.co.jp)",
+     "desc": "エルサレム（CNN） イスラエルのネタニヤフ首相と国のトップの座を争う主要なライバル、ガディ・アイゼンコット氏は29日、ネタニヤフ氏が提示した権力分担案を拒否した。ネタニヤフ氏はアイゼンコット氏が先に",
+     "url": "https://news.yahoo.co.jp/articles/9ba68ca07e7f25e1a9131fe009e0448352b4332b?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-12",
+   "title": "アルゼンチン、フォークランド沖掘削の差し止め却下",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+     "desc": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
+     "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Argentina&#039;s bid to halt oil drilling off Falkland Islands rejected",
+     "desc": "The International Tribunal for the Law of the Sea voted against Argentina&#039;s request to halt drilling at an offshore oil project in Falkland Islands waters.",
+     "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - AP News",
+     "desc": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHl1djVaZzBicnRRMjRlRWJFaERiMmxLbEU5THhvdnFoazU4VU1wWWlfY1lJMjM1ZThpaG9vR01qTVhEQ1RERENZTzRPeXRnbkQzQ28xNVFtSFFfQkxQQlBnN0d4ZnB2dmtydHVvcXRyeGFjTm1oUC1yWXV3UXM5RGo3bWNwWjJoTkFEZ3BHMUM4cF9ETDA5WEliZGNsN3k1TEE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-17",
+   "title": "アルバニアで反政府デモ、首相辞任求め衝突",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+     "desc": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama.",
+     "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Violence erupts in Albania on second day of anti-government protests",
+     "desc": "Protesters hurled stones and firecrackers, demanding that Prime Minister Edi Rama step down.",
+     "url": "https://www.straitstimes.com/world/europe/violence-erupts-in-albania-on-second-day-of-anti-government-protests",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Violence erupts in Albania on second day of anti-government protests - Reuters",
+     "desc": "Violence erupts in Albania on second day of anti-government protests Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign - AP News",
+     "desc": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign AP News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-18",
+   "title": "イスラエル、パレスチナ人に初の死刑求刑へ",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
+     "desc": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli soldier as “historic”. In May, a new law went into force making the death penalty the default for deadly “terrorism” acts carried out by Palestinians against Israelis in the occupied West Bank.",
+     "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+     "desc": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the first ever use of the sentence against a Palestinian. “The Military Prosecutor’s Office informed the family of the late Netanel Shukrun that it intends to file an indictment against the terrorist Kadri Samara, who carried out the attack in which Netanel was murdered,” the military...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel to seek death penalty for Palestinian, in first case under amended law",
+     "desc": "Under an amended law, capital punishment is a default sentence for deadly attacks.",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-amended-law",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel to seek death penalty for Palestinian in first case under amended law - Reuters",
+     "desc": "Israel to seek death penalty for Palestinian in first case under amended law Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXdheGFsRlAwR1htU3RiZXlJTkdtN2E4dmh6NGI0ZFhVV1kyTWlPMWt5cnZqTGY5aXlodGNyUTJ0cnRIRHV3aFhtTDdjYWo0UFBteV8wa1JZUHFhSHBtVnRiZXhoMmd2RmZ2cktmYWQyX2otQmt6T3lYcVZPZXk5RUhibFNvTUVqZkkyNjJ1UlN5Z2thSXA4SHhfQWRWc0p1eU9tcUpwcmRGZEQ1SDAyNXUxaGRUNUtQSUxkSQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-20",
+   "title": "ドゥテルテ元大統領、ICC裁判へ",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.97,
+     "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+     "desc": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Duterte on ICC trial over Philippines drug war killings",
+     "desc": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
+     "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice - AP News",
+     "desc": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-29",
+   "title": "台北市長選、野党が市長職を維持",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/17",
+   "jpScore": 7,
+   "jpCoverage": "1/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "desc": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.68,
+     "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+     "desc": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+     "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - AP News",
+     "desc": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China AP News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.39,
+     "title": "台北市長選で争った2人がお礼回り 再選の蒋氏は銀髪で登場 総統選にも言及／台湾(中央社フォーカス台湾)",
+     "desc": "（台北中央社）台北市長選の投開票から一夜明けた29日、再選した野党・国民党の蒋万安（しょうばんあん）氏と、落選した与党・民進党の新人、沈伯洋（しんはくよう）立法委員（国会議員）はそれぞれ選挙カーに乗っ",
+     "url": "https://news.yahoo.co.jp/articles/1ace9f1048efadbe7c7c485ee98d51ee1f0dfbc8?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-09",
+   "title": "米ロサンゼルスでM5.0地震、空港に被害",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.78,
+     "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+     "desc": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+     "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Shattered windows and scattered glass at Los Angeles airport after 5.0 earthquake",
+     "desc": "A magnitude-5.0 earthquake off the California coast leaves shattered windows and scattered glass inside Los Angeles International Airport's Terminal 7.",
+     "url": "https://www.euronews.com/video/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries - AP News",
+     "desc": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-10",
+   "title": "ミャンマー空爆で結婚式会場など数十人死亡",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "desc": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Myanmar air raids kill at least 70 civilians, including children",
+     "desc": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+     "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "50 dead following Myanmar weekend air strikes on wedding venue, market",
+     "desc": "The death toll from military air strikes in Myanmar over the weekend rose to about 50, witnesses said on Sunday, a day after bombs hit a wedding venue and market in the war-ravaged nation. The civil war has claimed more than 100,000 lives since a 2021 military coup that deposed Aung San Suu Kyi’s democratically elected government, US-based war monitor ACLED estimates. A military strike on Saturday on a wedding venue in Moe Bye township in the northeast killed 21 people, the head of a local...",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-05",
+   "title": "サウジ主導連合、フーシ派に交渉復帰促す",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Saudi-led coalition urges Houthis to return to negotiations",
+     "desc": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Yemen war can end ‘tomorrow’ if Houthis come to the table: Saudi-led coalition official",
+     "desc": "Riyadh has drawn a “red line” around the Yemeni government’s interim capital, Aden, Major-General Turki al-Maliki said.",
+     "url": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+     "desc": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-14",
+   "title": "ガザの医療施設への攻撃、職員2人死亡",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.59,
+     "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.45,
+     "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+     "desc": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+     "desc": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
+     "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-25",
+   "title": "OPEC+、増産見送りで協議 生産枠で対立",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+     "desc": "The group faces another difficult year as the United States continues to gain market share.",
+     "url": "https://www.straitstimes.com/world/middle-east/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+     "desc": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say - Bloomberg",
+     "desc": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.53,
+     "title": "来年1月以降も原油減産延長 生産枠の調整難航 OPECプラス会合",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVCY327YVCYULFA026M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.77,
+     "title": "OPEC＋生産目標の見直し先送り 生産能力の査定に一部不満…来年6月まで協議継続(テレビ朝日系（ANN）)",
+     "desc": "主要産油国でつくる「OPECプラス」は、来年の生産目標の見直しを先送りすることを決めました。一部の国がさらなる協議を求めたためとしています。 OPEC（石油輸出国機構）にロシアなどを加えた「OPECプ",
+     "url": "https://news.yahoo.co.jp/articles/002e7a9182844e2621cc483aa691a2c264129fd8?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-28",
+   "title": "ビクトリア州選挙、労働党大敗 自由党が政権",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Live: Liberal's Jess Wilson to be sworn in as Victorian premier today",
+     "desc": "Jess Wilson will today be officially sworn in as Victoria's 51st premier as the Coalition enters its first business day in government. Follow live.",
+     "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-result-jess-wilson-sworn-in-as-premier/107441266",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Albanese under pressure after Labor wiped out in Australian state election - Financial Times",
+     "desc": "Albanese under pressure after Labor wiped out in Australian state election Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1Vjbm1jd0FCWGRxTGZsTE9zZlpzWmZPMXIzbW1kRWNvRl9fRXdaU2ItaTMyTXhQa0dkb3lEa193eER2MmVHTC1YNFh4MHlsRGR3d1VVTHNWMkI1cHZoN042US1qX21NQ0N4aU9sUi1VbG5FVGpIQVZDZnhnQlZUUktnMjI?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-06",
+   "title": "フーシ派、サウジのジェッダ港攻撃と主張",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+     "desc": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen. “Our armed forces carried out five specialised military operations,” Houthi military spokesman Yahya Saree posted on social media. He said the targets hit were a gas plant in the eastern governorate of al-Ahsa, a National Guard battalion in Saudi capital Riyadh, a petrol station in the Eastern Province, a radar in the...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+     "desc": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-13",
+   "title": "コスタリカ、国連特別報告者の入国を拒否",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.55,
+     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+     "desc": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport - AP News",
+     "desc": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport AP News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-19",
+   "title": "イスラエル、ガザ安定化部隊の試験展開を承認",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+     "desc": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end the war in Gaza. The Israeli government said the pilot deployment has one mission: “disarming Hamas”.",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+     "desc": "Nov 29 - The Israeli cabinet on Sunday approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas, the Israeli foreign ministry said.",
+     "url": "https://www.straitstimes.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-stabilization-force-into-gaza",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261125-12",
+   "title": "ハシナ氏の帰国表明後、バングラで2人死亡",
+   "firstSeen": "2026-11-25",
+   "daysSeen": 2,
+   "history": {
+    "2026-11-25": 6,
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+     "desc": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports said on Sunday. The violence took place at Zajira point in Shariatpur district in central Bangladesh between supporters of Prime Minister Tarique Rahman and former Prime Minister Sheikh Hasina, who was ousted in a student-led mass uprising before fleeing to India, ending her...",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina's announcement to end exile - AP News",
+     "desc": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina's announcement to end exile AP News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9SZzJNQnR5UzFfVXN6a1JOUXNHalNFb1Z5YjNadlJTQmFHU2xRN3dINlhQZ3RibnoxbVVId3F5Z1RONnJqNGY2Qk1tanFxNkFWRGlwQnhfeDlVX3o2dlEtMngzVzBPWkh6M2VGakZPTmVoLXpuNlRMVkdJSDNDcDdoUzBKXzFSek9XdU11NnFqSlhab1BqRg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261127-08",
+   "title": "コンゴのエボラ死者6000人超",
+   "firstSeen": "2026-11-27",
+   "daysSeen": 2,
+   "history": {
+    "2026-11-27": 12,
+    "2026-11-30": 6
+   },
+   "peak": 12,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ebola deaths in Congo exceed 6,000, government data shows",
+     "desc": "Official data shows the disease has been spreading and killing twice as quickly.",
+     "url": "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ebola deaths in Congo exceed 6,000, government data show - Reuters",
+     "desc": "Ebola deaths in Congo exceed 6,000, government data show Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-21",
+   "title": "スウェーデン、中央党が首相支持を表明",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Sweden’s outgoing PM moves closer to securing second term",
+     "desc": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker party. Lawmakers will vote on the country’s prime minister on Monday, nearly three months after the general elections were held.",
+     "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote - Bloomberg",
+     "desc": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2pybU1qY3Zuc1JyejBnb2pvSEhaWFYxQ0xWVktHOWdheF9vQ21fRFJ1ZHhXNWJLOEpuMTFFR1lmbHdfcXVuZFFRWU13RTM0LUNQUWNGdGlMdUNEWmFlTXZ3M20xcnpLaXhtYnJTUlpQVmtoNmVCeE9sSm94VnZMMmh6UGt5SUtJTEhSdTFaSDA0UWQwT1BndFFnOTd3RldnZmhqZnpqdkhmaVBuWll2WDBEOHh6Zw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-22",
+   "title": "ロシア、ウクライナのドローン千機超を撃墜と主張",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia says shot down 1,000 Ukrainian drones overnight",
+     "desc": "More than a dozen regions, including Moscow, have been targeted by Ukrainian drones, in another night of intense attacks. Russia says Sunday it managed to down more than a thousand of them.",
+     "url": "https://www.euronews.com/2026/11/29/russia-says-shot-down-1000-ukrainian-drones-overnight",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "At least 10 killed across Ukraine; Russia downs over 1,200 drones overnight",
+     "desc": "Russia said it shot down 1,246 Ukrainian drones overnight — one of the highest numbers reported since the start of the war.",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-23",
+   "title": "英雇用・年金省、サイバー攻撃で障害",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+     "desc": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take its systems offline over the past couple of days was a deliberate cyberattack. The Department for Work and Pensions, which pays out benefits to millions of people including retirees and those requiring welfare support, said in a statement that it had experienced “an attempt to gain unauthorised access to our systems”. No further details about the source of the attack were...",
+     "url": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cyberattack hits U.K. work and pensions department, officials say",
+     "desc": "The Department for Work and Pensions, the biggest-spending government department, said in a statement it had experienced \"an attempt to gain unauthorized access to our systems.\"",
+     "url": "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "英国政府にサイバー攻撃 雇用・年金省、オンラインサービスに障害 - 日本経済新聞",
+     "desc": "英国政府にサイバー攻撃 雇用・年金省、オンラインサービスに障害 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ydW9nS1JuN1QyMDBnRWVvUVdXT3ZJd2hHVEVMczdScGZpYW11VVpGMXJKOEV5R2lyS0F5NmZSajZha3RFOEhiYVFVMV9VNDJUVTNDRFFZZ3FBLUtST2NQNEE1Zy1OdmdnWlZYcQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-24",
+   "title": "イラン、情報省改編を最高指導者が指示",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran's supreme leader orders intelligence ministry overhaul",
+     "desc": "DUBAI, Nov 29 - Iran's Supreme Leader Ayatollah Mojtaba Khamenei has ordered a shake-up of the country's intelligence system, said parliamentary speaker Mohammad Baqer Qalibaf, after incidents in recent years exposed major gaps in Tehran's security and intelligence apparatus.",
+     "url": "https://www.straitstimes.com/world/middle-east/irans-supreme-leader-orders-intelligence-ministry-overhaul",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
+     "desc": "Iran's supreme leader orders intelligence ministry overhaul Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-26",
+   "title": "ユーロスター、仏英間の列車が大量運休",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line",
+     "desc": "Officials cited an incident on the line between Lille and Brussels.",
+     "url": "https://www.straitstimes.com/world/europe/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line - Reuters",
+     "desc": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-27",
+   "title": "ロシア、ハルキウのたばこ工場を攻撃と発表",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
+     "desc": "MOSCOW, Nov 29 - The Russian defence ministry said on Sunday that Russian troops had struck facilities at the Philip Morris tobacco factory in Kharkiv in northeastern Ukraine.",
+     "url": "https://www.straitstimes.com/world/europe/russia-says-it-struck-a-philip-morris-tobacco-factory-in-kharkiv",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv - Reuters",
+     "desc": "Russia says it struck a Philip Morris tobacco factory in Kharkiv Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-30",
+   "title": "台湾地方選、与党が全体得票率で上回る",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 22,
+   "jpCoverage": "3/6",
+   "gap": -16,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
+     "desc": "Taiwan’s main opposition party, the Kuomintang, faces a period of soul-searching after Saturday’s local election setbacks exposed weaknesses that could undermine its chances of returning to power in 2028. Although it retained the politically vital mayoral seats in Taipei and New Taipei, the KMT suffered a painful defeat in the central city of Taichung, a major industrial hub it had held for two terms. It also lost several other key strongholds, raising questions about its leadership, electoral...",
+     "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Taiwan Election Results: DPP Wins Deal Setback to Xi’s Unification Ambitions - Bloomberg",
+     "desc": "Taiwan Election Results: DPP Wins Deal Setback to Xi’s Unification Ambitions Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TG5WVWQ4YWJpMHhDTVVHZU9YX095Qk5KUmFaSklDeUhDU25uU3p3aWk5cXU3X0RBU2NrTHU2Si1zM2Z0eWllNXZFSGR6akhNN1JfWENmck56T0h1bk5SdjJOT3FVcjhiLVA1WDhfMTdMZXlWdzgyeGRR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "台湾地方選、中国との関係に「緊張」 法政大・福田円教授に聞く",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261129/k00/00m/030/189000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "台湾の統一地方選 与党、全体得票率で逆転「上げ潮」 野党は総統選候補選び混沌(産経新聞)",
+     "desc": "【台北＝西見由章】28日に投開票された台湾の統一地方選は、与党・民主進歩党が第2の人口を抱える台中市長選で勝利するなど22県・市長ポストのうち10を確保した。惨敗した前回2022年の5から倍増させ、一",
+     "url": "https://news.yahoo.co.jp/articles/49400036cce957cf2d8b91996b34bb0af5d4a616?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "［社説］台湾地方選が映す「現状維持」 - 日本経済新聞",
+     "desc": "［社説］台湾地方選が映す「現状維持」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNbm1CZlRyNExlb083VksxQV9sS3hBVXJwWFl6NTFsYUtxek9aY25pOW0zVThjMFp3RUtiMEhOZnNObHJfNTg5X0ZmSUFJUTdJWHdqNjMtY3E4cGoxS3ZheEE5bnhVc2U4ZWFwZg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-11",
+   "title": "アフガン東部の学校で爆発、10人死亡",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 5
+   },
+   "peak": 5,
+   "worldScore": 5,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.49,
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+     "desc": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+     "desc": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261123-34",
+   "title": "関文科相のパーティー問題、説明と辞任論",
+   "firstSeen": "2026-11-23",
+   "daysSeen": 5,
+   "history": {
+    "2026-11-23": 3,
+    "2026-11-24": 0,
+    "2026-11-25": 0,
+    "2026-11-27": 0,
+    "2026-11-30": 0
+   },
+   "peak": 3,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 32,
+   "jpCoverage": "4/6",
+   "gap": -32,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.42,
+     "title": "関文科相側、25年に「官僚呼んだ」と同じ名称パーティー8回開催",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVCY42ZWVCYUTIL024M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "関文科相は「辞任すべきだ」与党支持層でも 毎日新聞世論調査",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261129/k00/00m/010/187000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "関氏の問題パーティー、２５年も８回 収入１２０６万円、官僚の出席焦点",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026113000104&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64% - 日本経済新聞",
+     "desc": "高市内閣支持2ポイント低下60% 関文科相の任命「不適切」64% 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84VFJmS1VLOThkWHE1MktSSXhYNVZnVVI4YnF2NWdXb0tTOHdLMHZCMEZUWldCSWY1SzNYMGZ0OXowRGNtQkZtd04xek9EaUZMMkZMZkFJSW5tWHpQZUdMYmdLZEJLQjBPWndoMA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261109-11",
+   "title": "消費減税法案、会期末に向け与党が攻防",
+   "firstSeen": "2026-11-09",
+   "daysSeen": 5,
+   "history": {
+    "2026-11-09": 0,
+    "2026-11-12": 0,
+    "2026-11-17": 0,
+    "2026-11-24": 0,
+    "2026-11-30": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 25,
+   "jpCoverage": "3/6",
+   "gap": -25,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "消費減税法案、迷う有権者 年代で意見割れる 毎日新聞世論調査",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261129/k00/00m/010/194000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "与党、消費税審議の挽回図る 国会会期末にらみ攻防激化",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026112800237&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "食料品の消費税減税、賛成57%反対37% 日経世論調査 - 日本経済新聞",
+     "desc": "食料品の消費税減税、賛成57%反対37% 日経世論調査 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kS3pxcUdOdVI5eGx0Qmt2cXZTT2xxT2Y5VHhaZTJKT2NaaUQzNkNZU3FZanV4TFNsS3M4QVFldXp5Rk1LSURuMHJsX0FWR20xYWpvUHJjUUF0ci1PWjRHbG5LcTg2a2VOM2RYbw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-31",
+   "title": "秋篠宮さま、「リタイア時期必要」と発言",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 39,
+   "jpCoverage": "4/6",
+   "gap": -39,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "秋篠宮さま61歳に 「リタイアする時期必要」皇室の活動縮小も",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVCV2GY5VCVUTIL00FM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "秋篠宮さま61歳に 公務「リタイアの時期必要」 改めて持論",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261128/k00/00m/040/053000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "秋篠宮さま、６１歳に 改正皇室典範「一つ一つ丁寧に」",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026113000003&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "秋篠宮さま61歳に、「リタイアする時期必要に」 公務の定年制に言及 - 日本経済新聞",
+     "desc": "秋篠宮さま61歳に、「リタイアする時期必要に」 公務の定年制に言及 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwZ052VmNxS1I1cGdIbHFCQzFSRWVLZUpZTllnM0RDX0JNSlY4ZjZndEpVUW5UWWhqY1RZdlFwMWczSkZTRVoxdVVJczRpOUdaenFRRjZ1MWFveFRkMzdnMm9RenpLTmVMdndVUw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-32",
+   "title": "NHK文化センター、121万人分の個人情報漏洩",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 21,
+   "jpCoverage": "2/6",
+   "gap": -21,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.77,
+     "title": "NHK文化センター、講座受講者ら約121万人の個人情報漏洩を公表",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVCY40WVVCYUCVL01NM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "NHK文化センター、個人情報121万件漏洩 不正アクセス受け - 日本経済新聞",
+     "desc": "NHK文化センター、個人情報121万件漏洩 不正アクセス受け 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SNm1nUVVGbzJranZvQUh3bDRiaXp3OTJWTmFfelRMcEdsRWRtSWVXTDRDR3B0N1AwekQ2cC00VU5BZ09EY0k5a0dVaEJKT2h5eEpjX1dyX3lzM3JnRkFRTHl0c2p2V3ZBNTZhbA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-33",
+   "title": "東急三軒茶屋駅で男性殴られ死亡、男逮捕",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "三軒茶屋駅通路で男性殴られ死亡 肩ぶつかり口論か、出頭の男逮捕―警視庁",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026112900210&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "東急三軒茶屋駅構内で男性殴られ死亡 出頭の男逮捕「口論になった」 - 日本経済新聞",
+     "desc": "東急三軒茶屋駅構内で男性殴られ死亡 出頭の男逮捕「口論になった」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HSjdYczdRb0Q0Ym54N3ZvVDZjQ01YSkxqZWpjakY3TFlSRGVTOEppZnVjNmI2ZUd0ZHV1Y0xZckluelRxQ01uLUg1N3Y2cV9wNVZjUEh1b3JTUXFRSXFmNlMtZWdpLWNmRTJzcQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261130-34",
+   "title": "朝日新聞、高市首相関連記事の公開を停止",
+   "firstSeen": "2026-11-30",
+   "daysSeen": 1,
+   "history": {
+    "2026-11-30": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高市首相会見分析記事の公開停止 「政治資金支払いを確認」―朝日新聞",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026112900372&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "朝日新聞社、首相関連記事の公開停止 会見分析の専門家側に政治資金 - 日本経済新聞",
+     "desc": "朝日新聞社、首相関連記事の公開停止 会見分析の専門家側に政治資金 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyS25WZTBxTDhveWNCVjJlNjNnUVpzUEd1S1Z5b09PWGFXY0pZTW1kMG1JRGtYY1NIeEszc2tXMXoyS2F4YVJNNS1pMDNQT3BWTVNod2RDYklqdEx0dkdnTmRxMnNBRFBET2tuMg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  }
+ ]
+}
