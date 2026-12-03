@@ -1,0 +1,2174 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-03T21:10:57.486Z",
+ "measured": {
+  "world": 15,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "error": "HTTP 429"
+  },
+  {
+   "id": "bloomberg",
+   "name": "Bloomberg",
+   "error": "HTTP 429"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261202-01",
+   "title": "フアンCEO、上院公聴会で半導体密輸を認める",
+   "firstSeen": "2026-12-02",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-02": 26,
+    "2026-12-03": 24,
+    "2026-12-04": 34
+   },
+   "peak": 34,
+   "worldScore": 34,
+   "worldCoverage": "9/15",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 26,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+     "desc": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+     "desc": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "desc": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+     "desc": "Nvidia CEO Jensen Huang’s testimony at a US Senate committee hearing Thursday revealed new details about his ties to Megaspeed and its former executive Alice Huang, showing that the relationship was much closer than the AI boss previously indicated. FRANCE 24's Leela Jacinto explains the web of relations and the stakes for US national security.",
+     "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+     "desc": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
+     "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+     "desc": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
+     "desc": "Under withering questioning from both Republican and Democratic senators on Thursday, Jensen Huang, chief executive of US chipmaker Nvidia, said he believed chips were diverted to China and disclosed further details about his relationship with a woman suspected of links to Chinese espionage. The Senate Banking Committee hearing in Washington marked Huang’s first public grilling since the scandal broke, following two days of closed-door questioning by the House committees, including sessions with...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.71,
+     "title": "'What was the first clue, Sherlock?' Huang testifies over 'spy' affair",
+     "desc": "From the suspected smuggling of AI chips, to whether he noticed any \"red flags\" about a suspected Chinese spy, here is what Jensen Huang was questioned about.",
+     "url": "https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia CEO says he did not disclose sexual relationship with Alice Huang",
+     "desc": "Huang said he received guidance from his attorneys that he did not have to disclose the relationship.",
+     "url": "https://www.straitstimes.com/world/united-states/nvidia-ceo-says-he-did-not-disclose-sexual-relationship-with-alice-huang",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "フアンCEOが議会証言「エヌビディア半導体は密輸されている」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261204/k00/00m/030/001000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261202-11",
+   "title": "キーウ中心部の攻撃、ショッピングセンターなど被害",
+   "firstSeen": "2026-12-02",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-02": 3,
+    "2026-12-03": 23,
+    "2026-12-04": 24
+   },
+   "peak": 24,
+   "worldScore": 24,
+   "worldCoverage": "6/15",
+   "jpScore": 20,
+   "jpCoverage": "2/6",
+   "gap": 4,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.85,
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "desc": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+     "desc": "Russian attacks killed at least 10 in Kyiv, damaging the capital&#039;s National Opera House and German Embassy.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+     "desc": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
+     "desc": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previous day killed 24 civilians. Russia has stepped up its drone and missile attacks on Ukraine almost five years after invading its neighbor, aiming to torment civilians and wear down the country’s resistance even as Moscow says it remains engaged in US-led talks on how to end the fighting. Those talks have delivered no breakthrough.",
+     "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
+     "desc": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
+     "url": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say - AP News",
+     "desc": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say AP News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.68,
+     "title": "キーウ中心部にドローン攻撃…大使館にも被害「撤収させる狙い」24人死亡(テレビ朝日系（ANN）)",
+     "desc": "ウクライナ各地をロシアの攻撃が襲いました。キーウ中心部の国立歌劇場の近く。ドローンが、一直線に落ちてきました。劇場前に停められていた車が炎に包まれ、爆発音がおさまりません。【画像や動画】初の米中ロ首脳",
+     "url": "https://news.yahoo.co.jp/articles/eacd7b97a5e89a797bc8282fd5f3ecfdbe4da740?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ロシア、自律飛行の新型無人機を投入 キーウ中心部で被害拡大 - 日本経済新聞",
+     "desc": "ロシア、自律飛行の新型無人機を投入 キーウ中心部で被害拡大 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XN1pGT3NrV3NtbWVKOXY2bzZOaUhHQVR4NHBQV2dXUVNYUmplWDVjMHNYbVZKWE9HZWl6UTFCNV96X25LbkFlUWNRZjNaQVdOM0tJUFFYajJMZ1Fqc1FHSUNkX3RxdGNIaWJtNw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-11",
+   "title": "バチカン報告、修道会の修道女らへの虐待を指摘",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 23
+   },
+   "peak": 23,
+   "worldScore": 23,
+   "worldCoverage": "6/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 23,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+     "desc": "Vatican commission report faults the church for &#039;gaslighting&#039; abuse victims, says 24,000 cases reported last year alone.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+     "desc": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
+     "desc": "Large numbers of nuns and friars in Catholic religious orders have been sexually and spiritually abused by their superiors, a Vatican watchdog said Thursday. It cited about 24,000 complaints received in 2025 alone and called for changes to church law so these offences can be prosecuted.",
+     "url": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vatican panel criticises Catholic Church for ‘gaslighting’ abuse victims",
+     "desc": "The Vatican’s child protection commission on Thursday sharply criticised the Catholic Church’s efforts to help survivors of sexual abuse by clergy, saying in an internal review that victims often reported feeling manipulated by bishops. The 1.4-billion-member church has been shaken for decades by scandals across the world involving abuse and cover-up, damaging its credibility and costing it hundreds of millions of dollars in settlements. The new review, the second unusually critical report from...",
+     "url": "https://www.scmp.com/news/world/europe/article/3376778/vatican-panel-criticises-catholic-church-gaslighting-abuse-victims",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vatican panel finds nuns and friars suffered abuse by superiors",
+     "desc": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse.",
+     "url": "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors - AP News",
+     "desc": "Vatican finds ‘exploding’ caseload of nuns and friars in religious orders abused by superiors AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1BZZHZ0M1Ayd3FyUkpoRmdLZ0RNanlscVozRHNUV0g2T09DR1FpZjRuZkV4aXdnaHRTQlBiRTRpMGR5RmxfMlpzZFI4Ym5DWS1SckhXRlBPRFB4NE5Pd2dEbzdkWG5pelNzM2tCbjdqbm5KUDlTb3dUTTc0UFFKdGV5TE9xVC1XVl9nNTk1eHdEWDBiMTlwLUV1REhhUQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261201-08",
+   "title": "インド、下院議席拡大と女性枠の法案が可決",
+   "firstSeen": "2026-12-01",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-01": 11,
+    "2026-12-02": 17,
+    "2026-12-04": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "4/15",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+     "desc": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+     "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+     "desc": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
+     "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Will India's election map reform tilt the political playing field?",
+     "desc": "A plan to expand parliament and redraw constituencies has prompted warnings from opposition politicians that election maps could be rigged to favor one side.",
+     "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.91,
+     "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+     "desc": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.65,
+     "title": "印、女性に下院議席3割 両院で法案可決(共同通信)",
+     "desc": "【ニューデリー共同】インド上院は3日、下院と州議会で女性に3分の1の議席を割り当てる法案を可決した。それぞれの議席を1.5倍にする法案も可決。1日に下院を通過しており、州議会の過半数の賛成と大統領の承",
+     "url": "https://news.yahoo.co.jp/articles/e4122a2ecf1ecef8c44681f4ae0f03b785d4e9ef?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261123-18",
+   "title": "イスラエル連立協議、元首相の造反で難航",
+   "firstSeen": "2026-11-23",
+   "daysSeen": 6,
+   "history": {
+    "2026-11-23": 8,
+    "2026-11-30": 50,
+    "2026-12-01": 13,
+    "2026-12-02": 15,
+    "2026-12-03": 14,
+    "2026-12-04": 18
+   },
+   "peak": 50,
+   "worldScore": 18,
+   "worldCoverage": "4/15",
+   "jpScore": 20,
+   "jpCoverage": "2/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Race to form new Israeli governing coalition hit by ultimatum",
+     "desc": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+     "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+     "desc": "Israel&#039;s Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+     "desc": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot races ahead in Israel PM bid after torpedo attempt backfires",
+     "desc": "Israel’s former army chief Gadi Eisenkot raced ahead on Thursday in his bid to replace veteran leader Benjamin Netanyahu after a partner’s last-minute attempt to torpedo an emerging coalition government spectacularly backfired. Israelis went to bed Wednesday with signs that caretaker Prime Minister Netanyahu could have abruptly engineered a way to stay in power after Naftali Bennett, a right-wing former premier who is part of Eisenkot’s broad left-to-right coalition, laid down stringent...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3376782/eisenkot-races-ahead-israel-pm-bid-after-torpedo-attempt-backfires",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.71,
+     "title": "イスラエル 新政権樹立に向け交渉難航 元首相が一転 連立に“難色”(テレビ朝日系（ANN）)",
+     "desc": "イスラエルでネタニヤフ首相の退陣を目指して進められている各党の交渉が難航しています。 新政権の樹立を目指す交渉は総選挙後に組閣する権限を得た元参謀総長で野党党首のアイゼンコット氏が中心となって進められ",
+     "url": "https://news.yahoo.co.jp/articles/f42ddb311c4bffb25f857809224e95c726ec859c?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イスラエル野党「連立合意」に亀裂 元首相が突如の造反 - 日本経済新聞",
+     "desc": "イスラエル野党「連立合意」に亀裂 元首相が突如の造反 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfS3hfbzg0ZE5uRHoyQW9odWFkWElrNFhZaF9YRUFqUFhvNEFfWFhLSlRxOEVBWXB5ZFdBT2ZucjFxUTYteGlQLWhqeU1tSEgycUFFXzVOYU43bUFmYWwzSVBJUUZjMkVLUldSbg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-01",
+   "title": "米IT大手、AI脅威で暗号技術の移行を呼びかけ",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "4/15",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bitcoin plunges on encryption warnings",
+     "desc": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Explainer-Why the race is on to protect encryption from AI and quantum computers",
+     "desc": "Dec 3 - Cybersecurity agencies, banks and technology companies are urging organisations to replace the encryption that protects online banking, messaging apps and software updates, warning that quantum computers could eventually break it.",
+     "url": "https://www.straitstimes.com/world/europe/explainer-why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI and Anthropic disclosures triggered US encryption warning - Financial Times",
+     "desc": "OpenAI and Anthropic disclosures triggered US encryption warning Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVkwV1hvZkFoTWRoTXJ3UThBUHl0S0ZoVEJIOVVZZEJsYm1ialBLckU5MWoxYk0tUjN2UHlOZWhfa0hNNHZMMEJad3NnWUpNTEdUSnNPLTZhb1piUWxPQUc5M0Q0SDRhSXhmMFRKNnhNbFcxaTh4TGROdzB1WTV2WEY3a0g?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ビットコインが一時2年4カ月ぶりの安値に 暗号技術の安全性に懸念",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD3651QVD3UHBI03HM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "米IT大手8社が異例の共同声明「新たな暗号技術」へ早急な移行呼びかけ(テレビ朝日系（ANN）)",
+     "desc": "アメリカのIT大手8社が共同で声明を出し、機密情報などを守るためにより高度な暗号技術への早急な移行が必要だとの異例の呼び掛けを行いました。 グーグルやオープンAIなどIT大手8社は2日、アメリカの国家",
+     "url": "https://news.yahoo.co.jp/articles/dd9aa5591398ac76b60a89d64487140ba93170ac?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261203-14",
+   "title": "国連、記録的な強さのエルニーニョ継続を警告",
+   "firstSeen": "2026-12-03",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-03": 6,
+    "2026-12-04": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Record-breaking El Niño pushes global temperatures to new heights",
+     "desc": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
+     "desc": "While much of the northern hemisphere is experiencing unseasonably warm winter temperatures, Australia is bracing for its first major heatwave of the summer. Temperatures are forecast to exceed 40°C across all mainland states and territories in the coming days. With a powerful Super El Niño adding to the effects of human-induced climate change, the country is preparing for what could be one of its most dangerous summers on record, raising concerns over extreme heat and the risk of devastating weather events.",
+     "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
+     "desc": "The current El Niño is the strongest since modern measurements began in 1950 and is expected to peak around December or January, the World Meteorological Organization says. The UN agency warns its impacts will continue well into 2027.",
+     "url": "https://www.euronews.com/video/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN warns ‘strongest El Nino on record’ to persist well into next year",
+     "desc": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations has warned. The naturally occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems would be felt long afterwards, the UN’s World Meteorological Organization (WMO) said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100 per cent likelihood of El Nino conditions persisting...",
+     "url": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261203-06",
+   "title": "ガザで豪雨と洪水、少年が溺死 テントも浸水",
+   "firstSeen": "2026-12-03",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-03": 9,
+    "2026-12-04": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+     "desc": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+     "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+     "desc": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
+     "desc": "Displaced ⁠Palestinians in devastated Gaza ​spent Tuesday night reinforcing worn-out tents with sandbags, but heavy rain still flooded thousands of them and swamped some hospital wards with muddy water, witnesses ​and officials said. The Hamas-run Gaza government media office said more than 20,000 tents had been flooded or damaged by the rain and strong winds, worsening the misery of the territory's more than 2 million inhabitants a year after a truce paused major warfare.",
+     "url": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gazans face grim winter as tents flood, Trump&#039;s peace plan stalls",
+     "desc": "As President Trump&#039;s Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
+     "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-03",
+   "title": "ノーベル平和賞委員長、ノルウェー与党が交代",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "4/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Norway ousts Nobel Peace Prize chair in rare move",
+     "desc": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+     "desc": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.36,
+     "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+     "desc": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump cheers ousting of Nobel committee chief, says it proves award is ‘highly political’",
+     "desc": "US President Donald Trump said on Thursday that the axing of the Nobel Peace Prize Committee chief proves the prestigious award is politicised. The decision by Norway’s ruling Labour party not to renew Jorgen Watne Frydnes’ mandate proves “conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly political and politically controlled”, Trump said on social media. “The committee decides on the awarding of the prize entirely on its own and in complete...",
+     "url": "https://www.scmp.com/news/world/europe/article/3376781/trump-cheers-ousting-nobel-committee-chief-says-it-proves-award-highly-political",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-05",
+   "title": "米国で11月に記録的高温、2030年代並み",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.65,
+     "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+     "desc": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "Temperatures break records, and hit levels not expected for years",
+     "desc": "Earth's average temperature in November smashed records - and soared to a level of warmth that many climate models did not expect for another eight years.",
+     "url": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s - AP News",
+     "desc": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261201-10",
+   "title": "金正恩氏訪中、中朝協力の深化で一致",
+   "firstSeen": "2026-12-01",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-01": 19,
+    "2026-12-02": 33,
+    "2026-12-03": 22,
+    "2026-12-04": 14
+   },
+   "peak": 33,
+   "worldScore": 14,
+   "worldCoverage": "5/15",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -3,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "What did North Korea's Kim get out of China state visit with Xi?",
+     "desc": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
+     "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+     "desc": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
+     "desc": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning said on Thursday afternoon that Kim’s visit had concluded. Before returning home, Kim toured Tianjin – one of China’s four provincial-level municipalities and the country’s largest northern port city – from Wednesday afternoon, according to Chinese state...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Kim Jong Un visits historic shopping district and takes night cruise as China trip ends",
+     "desc": "Kim Jong Un has seen an historic shopping district and taken a night cruise as his state visit to China came to an end.",
+     "url": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation - AP News",
+     "desc": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation AP News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUFpbXI2UjlsSzRrNmJ3NW1yZjkzQ2lVa1dsUWo0TXZ0bHR0d0NSQVo3MFRPWWdKMnBPSVFMbnJUbkpRNG14ZXpRREU4ZGRJbC04NnBrY2E4NXJlSl9uNDE3Y19VVlMzMDBKS0RTQzM1X3NoaTFNSzJZc3g4ekNkNTFhVUpNYjh5M2UyWDBlMFdheVFjZDNUYnV5ei1heE0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "北朝鮮、党会議にらみ経済協力強化 都市開発、観光再開に弾み―正恩氏訪中",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120302512&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "中国外務省 金正恩氏訪中の全日程終了を発表「中朝関係をより高いレベルへ」(テレビ朝日系（ANN）)",
+     "desc": "中国外務省は北朝鮮の金正恩総書記の訪中日程がすべて終了したと明らかにしたうえで、今後も連携を強化していく方針を示しました。 北朝鮮の金総書記は1日に北京に到着した後、中国の習近平国家主席との会談や歓迎",
+     "url": "https://news.yahoo.co.jp/articles/678cbd024ee34d024ad7c76310899210e950ec46?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-14",
+   "title": "ベネズエラ野党のゴンサレス氏、帰国へ",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+     "desc": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Venezuela opposition’s Edmundo Gonzalez to return from exile after 2 years",
+     "desc": "Edmundo Gonzalez, the retired ambassador widely recognised as the winner of Venezuela’s last presidential election, is to return from exile on Thursday, more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign. Gonzalez confirmed his return before departing on a flight from Spain, where he went into exile in September 2024. He will arrive at an airport outside Caracas Thursday night. “I return fully aware of the current situation in...",
+     "url": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Venezuelan opposition leader Gonzalez returning home from Spain",
+     "desc": "MADRID, Dec 3 - Former Venezuelan presidential candidate Edmundo Gonzalez, who challenged Nicolas Maduro's declaration of victory in the 2024 election, was preparing to leave Spain on Thursday to return home after more than two years in exile.",
+     "url": "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-08",
+   "title": "ルビオ氏、ウクライナ戦争の他国への拡大を警告",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Rubio warns Ukraine war risks spreading into other countries",
+     "desc": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+     "desc": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Rubio warns Russia&#039;s war in Ukraine could \"metastasize\"",
+     "desc": "Secretary of State Marco Rubio told a gathering of NATO foreign ministers that the longer Russia&#039;s war in Ukraine drags on, the greater the risk of it spilling beyond Ukraine&#039;s borders.",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261203-20",
+   "title": "米連邦最高裁、突撃銃規制の訴訟を審理",
+   "firstSeen": "2026-12-03",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-03": 7,
+    "2026-12-04": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.36,
+     "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+     "desc": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.82,
+     "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+     "desc": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment - AP News",
+     "desc": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment AP News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-02",
+   "title": "エチオピア、アビイ首相の大統領就任を支持",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+     "desc": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+     "desc": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-22",
+   "title": "中国、人とロボットの関係を規制する規則案",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.88,
+     "title": "China seeks to regulate relationships between humans and robots",
+     "desc": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China plans rules to stop people falling for robots - Financial Times",
+     "desc": "China plans rules to stop people falling for robots Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUwwSjVNeHI4MmJIbFphUlBYeDZvZ2JXcklSaG00c3JGV1ZHZEpZeXk3bS1HM2JJVURtV2kzTFBidGZrQm4wVnJqYktaUU5IdjFGOXhYRHBBYVI0OEstZWZiRWYzdWU1UFdGa1drR1N2N21lanRpemtWRVBJcjNNMlNyM0o?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261126-02",
+   "title": "米株、エヌビディア株安などハイテク株が重荷",
+   "firstSeen": "2026-11-26",
+   "daysSeen": 3,
+   "history": {
+    "2026-11-26": 21,
+    "2026-11-27": 9,
+    "2026-12-04": 9
+   },
+   "peak": 21,
+   "worldScore": 9,
+   "worldCoverage": "2/15",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 1,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Live: Nvidia shares down as Huang faces grilling, bitcoin slides",
+     "desc": "Nvidia shares are down as Jensen Huang is questioned by a US Senate committee. The Australian share market is likely to open flat. Follow live.",
+     "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
+     "desc": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check AP News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "NYダウは反落で始まる セールスフォース大幅安、AIリスクも重荷に - 日本経済新聞",
+     "desc": "NYダウは反落で始まる セールスフォース大幅安、AIリスクも重荷に 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjLWw4VFlTdlpaUmx6YV8xeTBHelRvQkJ1N1R0bDRYTzcxTGVPa1EyanVDOTJaVzRkWWRvektTdUpoUnBrYkJCcEwtMjNGZVNDSGhwNUo3NmExQmtjOU5yNktjemQ1UGx0X2ZNeA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-16",
+   "title": "ヘンリー王子夫妻、公費警護の要請が再び却下",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+     "desc": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+     "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Harry and Meghan&#039;s request for publicly funded protection denied again",
+     "desc": "Despite their return to the U.K., Prince Harry and Meghan, the Duke and Duchess of Sussex, have again been denied an increase in taxpayer-funded security.",
+     "url": "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-30",
+   "title": "フォートフッド乱射の死刑囚、銃殺刑で執行へ",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fort Hood shooter files last-minute Supreme Court appeal to halt firing squad execution",
+     "desc": "Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood in 2009, has made a last-ditch appeal to the US Supreme Court to halt his execution by firing squad, set for Saturday. If it goes ahead, it would be the first execution carried out by the US military in more than 60 years.",
+     "url": "https://www.france24.com/en/americas/20261203-fort-hood-shooter-files-last-ditch-appeal-to-stop-firing-squad-execution",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
+     "desc": "The planned firing squad execution of a former psychiatrist who killed 13 people on a military base will now take place on Saturday, the US army has said.",
+     "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-04",
+   "title": "ロシア、英仏大使を召致 首脳通話の偽造を主張",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+     "desc": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are preparing for a nuclear confrontation. London and Paris have rejected the document as fake.",
+     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call",
+     "desc": "MOSCOW, Dec 3 - Russia summoned the envoys of Britain and France on Thursday over the transcript of an alleged phone call between British Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London and Paris said was a fake.",
+     "url": "https://www.straitstimes.com/world/europe/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-06",
+   "title": "ネパール、8月の洪水で数千人の死亡を認定",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Nepal confirms thousands more deaths from August floods",
+     "desc": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates - AP News",
+     "desc": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates AP News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-07",
+   "title": "ボツワナで象40頭超死ぬ、水ポンプ故障が原因か",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.56,
+     "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+     "desc": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "41 elephants found dead, apparently from lack of water",
+     "desc": "The government in Botswana said wildlife officers recently discovered 41 elephants died in a game reserve suffering from water supply issues.",
+     "url": "https://www.cbsnews.com/news/elephants-found-dead-botswana-water/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-10",
+   "title": "英裁判所、パレスチナ・アクション活動家に有罪",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
+     "desc": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Palestine Action activists guilty over attack on UK defence company",
+     "desc": "LONDON, Dec 3 - A group of activists from the banned Palestine Action campaign group were found guilty on Thursday over a break-in at a defence company in Britain which prosecutors said had caused more than £1 million of damage.",
+     "url": "https://www.straitstimes.com/world/europe/palestine-action-activists-guilty-over-attack-on-uk-defence-company",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-12",
+   "title": "クシュナー氏、出版社と記者を提訴",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
+     "desc": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties",
+     "desc": "NEW YORK, Dec 3 - President Donald Trump's son-in-law and special envoy Jared Kushner sued publisher Simon & Schuster and journalist Matthew Cole for defamation on Thursday, alleging their recent book about his ties to the Middle East falsely accused him of receiving foreign payments.",
+     "url": "https://www.straitstimes.com/world/middle-east/jared-kushner-sues-simon-schuster-journalist-over-book-about-middle-east-ties",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-13",
+   "title": "ルペン氏、EUで右派と阻止少数派の形成を模索",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France's Le Pen threatens to form 'blocking minority' at the EU with right-wing allies if elected",
+     "desc": "Marine Le Pen, the far-right favourite in France's presidential race, said Thursday that Paris could team up with right-leaning governments in Italy, Spain and Poland to block EU decisions if she is elected next year. She also heaped praise on Italian Prime Minister Giorgia Meloni and made lukewarm comments on the Franco-German partnership that has been key to the EU's development for decades.",
+     "url": "https://www.france24.com/en/france/20261203-le-pen-says-france-could-block-eu-decisions-with-right-wing-allies",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Le Pen to seek Meloni's support over EU budget in Rome visit",
+     "desc": "PARIS, Dec 3 - French far-right presidential candidate Marine Le Pen has indicated she will seek Italy's help in slowing efforts to pass the EU's next seven-year budget when she meets Prime Minister Giorgia Meloni in Rome on Sunday.",
+     "url": "https://www.straitstimes.com/world/europe/le-pen-to-seek-melonis-support-over-eu-budget-in-rome-visit",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261201-11",
+   "title": "ガザ国際安定化部隊、60日以内に展開へ",
+   "firstSeen": "2026-12-01",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-01": 12,
+    "2026-12-04": 7
+   },
+   "peak": 12,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+     "desc": "The UN-mandated &#039;stabilisation&#039; force will include troops from several countries.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says",
+     "desc": "Up to 500 personnel will be deployed to an Israeli military-controlled area in Gaza.",
+     "url": "https://www.straitstimes.com/world/middle-east/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-15",
+   "title": "スペイン警察、サンチェス首相の捜査を要請",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+     "desc": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spanish police call for investigation into Pedro Sánchez days after election loss",
+     "desc": "The acting prime minister benefits from special legal immunity and any investigation requires authorisation from the Supreme Court.",
+     "url": "https://www.euronews.com/2026/12/03/the-spanish-police-call-for-investigation-into-pedro-sanchez-days-after-election-loss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-18",
+   "title": "ヘグセス国防長官の交代報道、トランプ氏が否定",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -1,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
+     "desc": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
+     "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump denies planning to sack ‘Bad Ass’ defence chief Hegseth",
+     "desc": "US President Donald Trump on Thursday dismissed a report that he might sack under-fire Defence Secretary Pete Hegseth, saying he remained “very happy” with the former National Guard officer and Fox News host. A Republican lawmaker’s attempt to impeach Hegseth recently failed, but he will face growing pressure in Congress when Democrats take control in January. The defence chief is the face of Trump’s hugely unpopular war against Iran and also ran into controversy when he announced a plan – later...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376777/trump-denies-planning-sack-bad-ass-defence-chief-hegseth",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "トランプ氏、国防長官交代検討か 後任候補にＣＩＡ長官ら―米報道",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120300400&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-19",
+   "title": "米政権、超加工食品の定義案と学校給食の新ルール案",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US plans to define ultra-processed foods. Where does Europe stand?",
+     "desc": "Until recently, scientists, not policymakers, had driven efforts to define ultra-processed foods. The US is about to change that.",
+     "url": "https://www.euronews.com/2026/12/03/us-plans-to-define-ultra-processed-foods-where-does-europe-stand",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food - AP News",
+     "desc": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food AP News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0VjN1J4UERJRFVpQmFPY1g1c25MTTlnQ1lmMmR4MlQ3UnF1bW9UY0FFcVNyM2ZDV2xtSElxSEFDZWU4ZjVRWHFOQTN6RTZKeC1oWUE2d1QwV0oxQTFaVmxHblIzZ3JLTmQweW1xcGF2cDI3VEU3TmZ6STk5WHpGXzY2X0NJMWFLa1NyNllqUFdJVkhNR0FhTDRBSTh5LVhDWk5rLQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-20",
+   "title": "仏、元シリア将軍とアサド元顧問を戦争犯罪で拘束",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Syria general, Assad adviser extradited to France on war crime charges",
+     "desc": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
+     "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+     "desc": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad, was placed under formal investigation in France on Thursday in connection with war crimes over chemical weapons attacks in Syria in 2013. Hassan was placed in detention after he was extradited to France from Lebanon on Wednesday, a judicial source said.",
+     "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-21",
+   "title": "エルサルバドル兵、ハイチで戦略施設を確保",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Salvadoran soldiers in Haiti: A PR win for President Bukele or real progress on the ground?",
+     "desc": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a lack of transparency and over what Haiti's future might look like once its capital is reclaimed.",
+     "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Salvadoran troops in Haiti secure strategic facilities from gangs",
+     "desc": "SAN SALVADOR/PORT-AU-PRINCE, Dec 3 - Salvadoran troops fighting alongside Haitian security forces secured a power facility and coast guard headquarters in a gang-controlled area near the capital, President Nayib Bukele said on Thursday, in what could mark a sizeable early win in his military intervention in the Caribbean nation.",
+     "url": "https://www.straitstimes.com/world/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-31",
+   "title": "テキサス州で小型機が住宅に墜落、炎上",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Small plane crashes into home in Texas and bursts into flames, killing two on board",
+     "desc": "The house was occupied but no one on the ground was injured.",
+     "url": "https://www.straitstimes.com/world/united-states/small-plane-crashes-into-home-in-texas-and-bursts-into-flames-killing-two-on-board",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Small plane crashes into home and bursts into flames southeast of Dallas - AP News",
+     "desc": "Small plane crashes into home and bursts into flames southeast of Dallas AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-09",
+   "title": "南ア葬儀場の不正、遺体122体が見つかる",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.39,
+     "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+     "desc": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+     "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "122 bodies found in storage facility and communal graves in South Africa funeral homes investigation - AP News",
+     "desc": "122 bodies found in storage facility and communal graves in South Africa funeral homes investigation AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWU1N3JYdFY5OTk4WnlYVkh1TXR4MTRiNnNma0xNT1BWSVJuQU5tdVBiZkNPSTZfYUxmRHJ3Q0FZcXcxejluT1RNTUpGUXJMR3J4Q3JrWUIwazA3QkxUUUxxekxkemxrVVJPR1hRWTB0OVM3aU1veVZURkdzcTk2Qy00S2FRSXJJMVNRUVVfbC1CeXlJMkh5QzhGaWM3NE5XOVVlUzl5Snc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-17",
+   "title": "UAE、スーダン停戦の枠組みから離脱",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.45,
+     "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+     "desc": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+     "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The UAE tries to distance itself from Sudan - Financial Times",
+     "desc": "The UAE tries to distance itself from Sudan Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc2NSb2RRQ1ZndXhCdExoQVN6dk55OVlfU21vU19nYzBERVJEUE44Si1DUzNkbWxTdlJrVU9KTjZzQjZqOHBFV1k2VktvZjVJNXhDN0U2Wjd0aWRrRmVKeHlfNm5ncnFLOTM5ZldGUnJFbGl4UXZ5UHpBX3l3cHVFQXRSczc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261203-26",
+   "title": "日米財務相、為替の急変に備え連携で一致",
+   "firstSeen": "2026-12-03",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-03": 0,
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 25,
+   "jpCoverage": "3/6",
+   "gap": -25,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.48,
+     "title": "日米財務相がオンライン会談、片山氏「一方的な動きには果断な措置」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD34WN6VD3ULFA02WM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日米財務相は、為替を含む市場動向に高い警戒感を持って連携することで一致した",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120309925&g=flash&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "片山財務相、為替動向「高い警戒感で日米連携」 ベッセント氏と協議 - 日本経済新聞",
+     "desc": "片山財務相、為替動向「高い警戒感で日米連携」 ベッセント氏と協議 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdDVGelI0WDhtOXp2U1k4bm9LLXdJZG0zUWNRTll2cGFSVmF3TmQ0VDRLdklfM3ZpdHJWSnU4RDVWbUdRWVVVSWZRNTQ0RW9jY0F1a1NxQThlYkVZZXJXRFZ4dS1NcXhkUW5BNQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-23",
+   "title": "枚方の3歳女児虐待死、父親が暴行を供述",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -25,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 1,
+     "title": "3歳女児虐待死「私の暴力、しつけの範疇を超えていた」 容疑の父親",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD32R7MVD3PTIL00LM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "父親「暴力、しつけの範囲超えた」と供述 大阪・枚方3歳暴行死",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/040/311000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-24",
+   "title": "SIM詐取の疑い、特殊詐欺グループに提供か",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -23,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "犯罪ツール「代理店」トップか SIM詐取容疑→転売で詐欺Gへ？",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD31FR3VD3UTIL014M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "スマホSIMカード詐取疑い、4人逮捕 特殊詐欺グループに提供か - 日本経済新聞",
+     "desc": "スマホSIMカード詐取疑い、4人逮捕 特殊詐欺グループに提供か 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZE1CNENCOWxlT3NpUWUxWmtLei1DTm1aOFRXM3pCZWlvdUFhcUlNVUl4UlRmSHRQQ1pWUHdNbUc2bVJXbnY4VE5lT2E5di1BUWo2eVBxMUtjSDBfcTVabGdKWFZtR2ozN3VwVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-25",
+   "title": "体操の塚原光男さん死去、78歳",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 28,
+   "jpCoverage": "3/6",
+   "gap": -28,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.71,
+     "title": "塚原光男さん死去 「月面宙返り」に世界が注目、体操で5個の五輪金",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD33VP9VD3UTQP00MM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "塚原光男さん死去、７８歳 「ムーンサルト」で五輪金メダル―体操",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120304299&g=spo&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "塚原光男さん死去 奇想「ムーンサルト」挑戦心で抜いた世界の度肝 - 日本経済新聞",
+     "desc": "塚原光男さん死去 奇想「ムーンサルト」挑戦心で抜いた世界の度肝 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02Q1ZfTHhuRVNSZWU4SVl0UFZpXy03WGNjN3FCc252SEVweXVOcW5VcVdpamJZTjJlcTd4cFY5WXdtUUEybGZRRktJVDVjXy1CZ0pnbVJHa3RUbVBmdzhLUllCckQxejNNUUFKMQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-26",
+   "title": "クールジャパン機構、廃止を求める報告書",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 16,
+   "jpCoverage": "2/6",
+   "gap": -16,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "クールジャパンの失敗 廃止に至る「乏しい専門性」「過剰なリスク」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD33FVYVD3ULFA02CM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "クールジャパン機構「速やかな廃止を」 有識者会議が報告書",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/020/316000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-27",
+   "title": "日韓首脳会談、来年1月に福井で開催へ",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 23,
+   "jpCoverage": "3/6",
+   "gap": -23,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.36,
+     "title": "日韓首脳会談、来年1月上旬に福井・芦原温泉で開催へ 両政府が調整",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD33K05VD3UTFK00VM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日韓首脳会談、1月上旬に福井の温泉地で調整 安保情勢など議論",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/010/317000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日韓首脳、福井で会談調整 来月上旬に温泉地で",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120305353&g=pol&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-28",
+   "title": "韓国、戒厳令から2年 国民主権の日を記念",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 18,
+   "jpCoverage": "2/6",
+   "gap": -18,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "韓国、戒厳令から2年 「国民主権の日」指定に野党反発",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/030/347000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.59,
+     "title": "李大統領が「国民主権の日」記念式出席 「内乱加担者を徹底的に断罪」(聯合ニュース)",
+     "desc": "【ソウル聯合ニュース】韓国の李在明（イ・ジェミョン）大統領は、尹錫悦（ユン・ソクヨル）前大統領による「非常戒厳」宣言から2年を迎えた3日、ソウル・国会中央芝生広場で開かれた第1回「国民主権の日」記念式",
+     "url": "https://news.yahoo.co.jp/articles/807961d13ed0fd73fb5e29e1fcec4fa3a9a319cc?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261204-29",
+   "title": "在留資格「高度専門職」厳格化へ 最低年収要件",
+   "firstSeen": "2026-12-04",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -25,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "在留資格「高度専門職」厳格化へ 最低年収要件、最大1500万円も",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/040/346000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "在留資格「高度専門職」厳格化へ",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261201-28",
+   "title": "宮城で2遺体発見、女子生徒の死亡を捜査",
+   "firstSeen": "2026-12-01",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-04": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "同級生「真面目で穏やかな人」 宮城で2人の遺体発見から1週間",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/040/333000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ＳＮＳでやりとり、「密室」で何が 女子生徒死亡、解明急ぐ―宮城２遺体発見、４日で１週間",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120300646&g=soc&m=rss",
+     "via": null
+    }
+   ]
+  }
+ ]
+}
