@@ -113,6 +113,7 @@ function featureCard(market, article, techArticles) {
   if (!f || f.status !== 'ok') {
     const msg = market.holiday ? '米国市場は休場でした。本日のセクターはお休みです。'
       : f?.status === 'thin' ? `${escapeHtml(f.name)}が最も動きましたが、本文を読める記事が足りず、特集は見送りました。`
+        : f?.status === 'unexplained' ? `${escapeHtml(f.name)}が最も動きましたが、値動きを説明する記事が見つからず、特集は見送りました。`
         : '本日のセクターはまだありません。';
     return `<article class="front-feature empty"><span class="feature-badge">本日のセクター</span><p class="front-note">${msg}</p></article>`;
   }
