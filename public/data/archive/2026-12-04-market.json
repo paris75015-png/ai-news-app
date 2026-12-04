@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T11:14:42.329Z",
+  "generatedAt": "2026-12-04T11:16:09.963Z",
   "asOf": "2026-12-03",
-  "holiday": true,
+  "holiday": false,
   "note": "数値は取得元の終値をそのまま表示（AI は数値を書かない）。z は普段の動き（直近20日の日次変化率の標準偏差）の何倍か",
   "groups": [
     {
@@ -268,9 +268,9 @@
           "unit": "ドル",
           "source": "Yahoo Finance",
           "date": "2026-12-04",
-          "close": 82.59,
-          "change": -1.77,
-          "pct": -2.1,
+          "close": 82.68,
+          "change": -1.68,
+          "pct": -1.99,
           "usualPct": 2.51,
           "z": -0.8,
           "spark": [
@@ -293,7 +293,7 @@
             86.41,
             86.99,
             84.36,
-            82.59
+            82.68
           ]
         },
         {
@@ -303,9 +303,9 @@
           "unit": "ドル",
           "source": "Yahoo Finance",
           "date": "2026-12-04",
-          "close": 3668,
-          "change": -102.9,
-          "pct": -2.73,
+          "close": 3669.5,
+          "change": -101.4,
+          "pct": -2.69,
           "usualPct": 2.15,
           "z": -1.3,
           "spark": [
@@ -328,7 +328,7 @@
             3627.7,
             3679.5,
             3770.9,
-            3668
+            3669.5
           ]
         }
       ]
@@ -1852,7 +1852,40 @@
     }
   ],
   "feature": {
-    "status": "holiday"
+    "status": "unexplained",
+    "sym": "XLK",
+    "name": "情報技術",
+    "why": "値動きの大きさと話題の量で最も高かった",
+    "ranking": [
+      {
+        "sym": "XLK",
+        "name": "情報技術",
+        "z": 0.5,
+        "count": 3,
+        "value": 2.9
+      },
+      {
+        "sym": "XLF",
+        "name": "金融",
+        "z": -0.7,
+        "count": 0,
+        "value": 1.2
+      },
+      {
+        "sym": "XLY",
+        "name": "一般消費財",
+        "z": -0.2,
+        "count": 3,
+        "value": 1.1
+      },
+      {
+        "sym": "XLC",
+        "name": "通信サービス",
+        "z": -1,
+        "count": 0,
+        "value": 1
+      }
+    ]
   },
   "weekly": false
 }
