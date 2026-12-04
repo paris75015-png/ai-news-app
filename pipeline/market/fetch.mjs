@@ -144,6 +144,7 @@ async function run(list) {
     const s = await series(item);
     const st = stats(item, s.rows);
     out.push({ ...item, source: s.source, ...(st || { error: (s.errors || []).join(' / ') || '取得できない' }) });
+    if (PROBE && ['^GSPC', '^TNX', 'XLK'].includes(item.sym)) console.log('rows', item.sym, JSON.stringify(s.rows.slice(-25)));
     if (PROBE) console.log(`${st ? 'OK ' : 'NG '} ${item.sym.padEnd(7)} ${s.source || '-'} ${st ? `${st.date} ${st.close} (${st.pct}%) z=${st.z}` : (s.errors || []).join(' / ')}`);
     await sleep(250);
   }
