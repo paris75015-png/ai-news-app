@@ -1926,7 +1926,54 @@
         "access": "body"
       }
     ],
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5",
+    "memberSyms": [
+      "NVDA",
+      "MSFT",
+      "AAPL",
+      "AVGO",
+      "AMD",
+      "INTC",
+      "TSM",
+      "ASML",
+      "ARM",
+      "QCOM",
+      "MU",
+      "ORCL",
+      "CRM",
+      "ADBE",
+      "IBM",
+      "PLTR",
+      "CRWD",
+      "PANW",
+      "SNOW",
+      "NOW",
+      "SMCI",
+      "DELL",
+      "CSCO"
+    ],
+    "movers": [
+      {
+        "sym": "IBM",
+        "name": "IBM",
+        "up": true
+      },
+      {
+        "sym": "CRWD",
+        "name": "クラウドストライク",
+        "up": true
+      },
+      {
+        "sym": "PANW",
+        "name": "パロアルト",
+        "up": true
+      },
+      {
+        "sym": "CSCO",
+        "name": "シスコ",
+        "up": true
+      }
+    ]
   },
   "weekly": false
 }

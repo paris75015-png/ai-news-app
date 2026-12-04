@@ -119,8 +119,11 @@ function featureCard(market, article, techArticles) {
   }
   const s = market.sectors.find((x) => x.sym === f.sym) || {};
   const d = dir(s.pct);
-  // 特集の業種に関わる銘柄の札：テックの記事に出た銘柄から
-  const chips = [...new Map(techArticles.flatMap((a) => a.tickers || []).map((t) => [t.sym, t])).values()].slice(0, 6);
+  // 特集の業種で普段の2倍以上動いた銘柄の札（なければ、テックの記事に出た同じ業種の銘柄）
+  const quotes = Object.fromEntries((market.tickers || []).filter((t) => !t.error).map((t) => [t.sym, t]));
+  let chips = (f.movers || []).map((m) => quotes[m.sym]).filter(Boolean);
+  if (!chips.length) chips = [...new Map(techArticles.flatMap((a) => a.tickers || []).filter((t) => (f.memberSyms || []).includes(t.sym)).map((t) => [t.sym, t])).values()];
+  chips = chips.slice(0, 6);
   return `
     <article class="front-feature open-modal-btn" data-article-id="${escapeHtml(article.id)}" tabindex="0" role="button">
       <div class="feature-meta">
@@ -167,7 +170,7 @@ function techList(edition) {
       <div class="front-section-head ruled"><h2 class="front-kicker">テック　厳選${list.length}本</h2><span class="front-note">上場企業の札は前日の騰落</span></div>
       <div class="front-tech-grid">${list.map((a) => `
         <a class="front-tech-item open-modal-btn" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">
-          <span class="front-tech-meta"><span class="tier-${escapeHtml(a.tier)}">${escapeHtml(tierLabel[a.tier] || '')}</span><span>${escapeHtml((a.category || '').toUpperCase() === 'SCIENCE' ? '科学' : (a.category || '').toUpperCase())}</span></span>
+          <span class="front-tech-meta"><span class="ft-${escapeHtml(a.tier)}">${escapeHtml(tierLabel[a.tier] || '')}</span><span>${escapeHtml((a.category || '').toUpperCase() === 'SCIENCE' ? '科学' : (a.category || '').toUpperCase())}</span></span>
           <span class="front-tech-title">${escapeHtml(a.headline)}</span>
           ${(a.tickers || []).length ? `<span class="chip-row">${a.tickers.map((t) => tickerChip(t, true)).join('')}</span>` : ''}
         </a>`).join('')}

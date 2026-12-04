@@ -6,7 +6,6 @@
 
 import { escapeHtml } from '../utils.js';
 import { STREAMS, SECTIONS, DEPTHS } from '../article.js';
-import { usDateLabel } from './Front.js';
 
 export function renderHeader(state) {
   const front = state.currentStream === 'front';
@@ -18,7 +17,7 @@ export function renderHeader(state) {
   const shownDate = state.currentDate || state.archiveDates?.[0]?.date || null;
   const stale = edition?.date && shownDate && edition.date < shownDate ? edition.date : null;
   const title = front ? '毎朝のニュース' : (STREAMS.find(s => s.id === state.currentStream)?.title || 'ニュース');
-  const usLine = front && state.market?.asOf ? `米国市場は${usDateLabel(state.market)}の引けまで　` : '';
+  const usLine = front && state.market?.asOf ? `米国 ${state.market.asOf.slice(5).replace('-', '/').replace(/^0/, '')}引けまで・` : '';
 
   return `
     <header class="app-header">

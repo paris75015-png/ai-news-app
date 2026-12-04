@@ -231,6 +231,7 @@ async function attempt(pick) {
     status: 'ok',
     sym: pick.sym, name: pick.name, defensive: pick.defensive, pct: pick.pct, z: pick.z,
     why: pick.why, continued: pick.continued, ranking: pick.ranking,
+    movers: pick.movers, memberSyms: Object.keys(TICKER_SECTOR).filter((k) => TICKER_SECTOR[k] === pick.sym),
     headline: article.headline, lead: article.lead, body: article.body,
     sources: (article.sources || []).map((s) => ({ ...s, access: 'body' })),
     model: MODEL,
