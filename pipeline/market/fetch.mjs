@@ -130,10 +130,13 @@ const tickerRows = await run(tickers.map((t) => ({ sym: t.sym, name: t.name, sto
 const spx = groups[0].items[0];
 const asOf = spx.date || sectors.find((s) => s.date)?.date || null;
 
+// 休場の判定：前日（日本時間）の紙面と、米国の取引日が同じなら日足が進んでいない
+const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
 let holiday = false;
-if (fs.existsSync(OUT)) {
-  try { holiday = JSON.parse(fs.readFileSync(OUT, 'utf8')).asOf === asOf && !!asOf; } catch { /* 前回分が壊れていても続ける */ }
-}
+try {
+  const prev = fs.readdirSync('public/data/archive').filter((f) => f.endsWith('-market.json') && f.slice(0, 10) < today).sort().at(-1);
+  if (prev) holiday = !!asOf && JSON.parse(fs.readFileSync(`public/data/archive/${prev}`, 'utf8')).asOf === asOf;
+} catch { /* 前回分が読めなくても続ける */ }
 
 const data = {
   generatedAt: new Date().toISOString(),
@@ -153,7 +156,6 @@ if (!PROBE) {
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(data, null, 2) + '\n');
   fs.mkdirSync('public/data/archive', { recursive: true });
-  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(new Date());
   fs.writeFileSync(`public/data/archive/${today}-market.json`, JSON.stringify(data, null, 2) + '\n');
 }
 if (ok < total / 2) { console.error('[market] 半分以上取れなかった'); process.exit(1); }
