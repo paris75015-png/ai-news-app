@@ -123,6 +123,11 @@ for (const r of picked) {
     console.log(`  見送り：${r.title}（本文 ${dossier.bodyCount}媒体）`);
     continue;
   }
+  // 本文2媒体で、海外の扱いも6媒体未満の話題は、比較の材料が足りないので短信に任せる（2026-12-04。12/1 のスウェーデン首相再任）
+  if (dossier.bodyCount < 3 && Number(r.worldCoverage.split('/')[0]) < 6) {
+    console.log(`  見送り：${r.title}（本文 ${dossier.bodyCount}媒体・海外 ${r.worldCoverage}。短信に任せる）`);
+    continue;
+  }
   fs.writeFileSync(path.join(OUT, `${date}-${r.id}.json`), JSON.stringify(dossier, null, 1));
   s.dossier = date;
   written++;

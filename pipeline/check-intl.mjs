@@ -1,7 +1,7 @@
 // 国際深掘りの書式を機械的に確かめる（Sonnet が書き終えた後に1回だけ実行する）
 // - 60字を超える文
 // - 5文以上あるのに段落が1つしかない節
-// - JSON の形（date・アーカイブの有無）
+// - JSON の形（date。アーカイブはワークフローがコピーするので見ない）
 // - version 4 の決まり（この先の分岐・時点の明記・「断定できない」は1記事1回まで・推測の置き場所）
 // 使い方: node pipeline/check-intl.mjs
 // 問題がなければ「問題なし」とだけ出し、終了コード0。問題があれば一覧を出して終了コード1。
@@ -12,7 +12,6 @@ const d = JSON.parse(fs.readFileSync('public/data/intl.json', 'utf8'));
 const problems = [];
 
 if (d.date !== today) problems.push(`intl.json の date が本日（${today}）でない: ${d.date}`);
-if (!fs.existsSync(`public/data/archive/${today}-intl.json`)) problems.push(`public/data/archive/${today}-intl.json がない`);
 
 // 文の区切り。かぎ括弧の中の句点では切らない
 function sentences(text) {

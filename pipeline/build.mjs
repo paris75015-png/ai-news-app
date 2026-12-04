@@ -502,9 +502,16 @@ async function verifyHeadlines(articles) {
 
   for (const a of suspicious) {
     if (headlineIssues(a).length === 0) continue;
-    const first = a.summary.split(/(?<=。)/)[0];
-    a.headline = first.length > 55 ? `${first.slice(0, 53)}…` : first.replace(/。$/, '');
-    console.warn(`[headline] 要約の冒頭を見出しに使用: ${a.id}`);
+    // 要約の冒頭を途中で切ると「AWSは、…年次イベント「…」のような崩れた見出しになる（12/3）。
+    // 冒頭の一文が短ければそれを、長ければ元記事の見出しを使う
+    const first = a.summary.split(/(?<=。)/)[0].replace(/。$/, '');
+    if (first.length <= 45) {
+      a.headline = first;
+      console.warn(`[headline] 要約の冒頭を見出しに使用: ${a.id}`);
+    } else if (a.title) {
+      a.headline = a.title.length > 70 ? `${a.title.slice(0, 68)}…` : a.title;
+      console.warn(`[headline] 元記事の見出しを使用: ${a.id}`);
+    }
   }
 }
 
@@ -513,6 +520,7 @@ function headlineIssues(a) {
   const issues = unsupportedTerms(a);
   if (a.headline.length > 55) issues.push(`長すぎる見出し（${a.headline.length}字）`);
   if (!/[ぁ-ん]/.test(a.headline) && a.headline.length > 25) issues.push('文になっていない見出し');
+  if (/[「『（(、]$/.test(a.headline) || /…$/.test(a.headline)) issues.push('途中で切れた見出し');
   // 本文に former / 前・元 が無いのに「前大統領」「元CEO」などと書いていないか
   const exPosition = a.headline.match(/[前元](大統領|首相|社長|会長|CEO|長官|知事|委員長|議長)/);
   const reference = `${a.summary || ''} ${a.body || ''} ${a.title || ''}`.toLowerCase();

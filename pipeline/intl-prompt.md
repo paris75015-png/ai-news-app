@@ -35,8 +35,8 @@
 
 ## 出力
 
-- public/data/intl.json                          当日分
-- public/data/archive/{確定した日付}-intl.json    日次保存（同じ内容）
+- public/data/intl.json だけを書きます
+- **アーカイブ（public/data/archive/…-intl.json）は書かないでください。** この後のワークフローが intl.json をコピーします（同じ JSON を2回書くと出力のトークンが倍になるため）
 
 型は src/article.js、出力の細則は editorial/国際深掘り.md にあります。
 model には claude-sonnet-5-5 を、editorialVersion には editorial/国際深掘り.md の冒頭にある値を書いてください。

@@ -30,6 +30,7 @@ jobs:
             < pipeline/intl-prompt.md > intl-result.json
           python3 -c "import json;d=json.load(open('intl-result.json'));u=d.get('usage',{});print('[sonnet]', 'エラー' if d.get('is_error') else '完了', json.dumps({k:u.get(k) for k in ('input_tokens','cache_read_input_tokens','output_tokens')}|{'turns':d.get('num_turns')})); print(str(d.get('result'))[:1500])"
           node pipeline/check-intl.mjs || true
+          node -e "const d=require('./public/data/intl.json'); for (const a of d.articles) { console.log('##### '+a.headline); for (const b of a.body) console.log('【'+b.label+'】'+b.text.replace(/\n+/g,' ')); } console.log('excluded', JSON.stringify(d.productionNote?.excluded||[]))"
       - uses: actions/upload-artifact@v4
         with:
           name: intl-test
