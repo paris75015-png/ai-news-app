@@ -48,12 +48,20 @@ jobs:
         id: gate
         run: |
           RUN="$RUN_NEWS"
-          # 予備の定時実行は、Claude の定期実行がすでに本日分を作っていれば何もしない
-          if [ "$RUN" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then
-            DATE="$(TZ=Asia/Tokyo date +%F)"
+          DATE="$(TZ=Asia/Tokyo date +%F)"
+          HOUR="$(TZ=Asia/Tokyo date +%-H)"
+          if [ "$RUN" = "true" ]; then
+            # ① 本日分がすでにあれば、起動の種類を問わずニュース処理はしない
+            #    （12/4 は遅れた予備と 06:24 の起動が重なり、2本目が衝突して失敗した）
             git fetch -q origin main
             if git cat-file -e "origin/main:public/data/archive/$DATE-ai.json" 2>/dev/null; then
-              echo "本日分（$DATE）は公開済み。予備の定時実行なのでニュース処理は行わない"
+              echo "本日分（$DATE）は公開済み。ニュース処理は行わない"
+              RUN=false
+            # ② 予備の定時実行は、日本時間 6〜11時台に始まったときだけ動く
+            #    GitHub の定時実行は半日以上遅れることがあり、日付をまたぐと翌日分を深夜に作ってしまう
+            #    （12/3 号は前日の予備が19時間遅れて 01:58 に動き、米国市場が閉まる前の材料で作られた）
+            elif [ "${{ github.event_name }}" = "schedule" ] && { [ "$HOUR" -lt 6 ] || [ "$HOUR" -ge 12 ]; }; then
+              echo "予備の定時実行が ${HOUR}時に遅れて始まった。6〜11時台ではないのでニュース処理は行わない"
               RUN=false
             fi
           fi
@@ -106,7 +114,7 @@ jobs:
           fi
           ls data/dossiers/"$DATE"-*.json
           claude -p --model claude-sonnet-5-5 \
-            --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(ls:*)" "Bash(node:*)" "Bash(date:*)" "Bash(TZ=Asia/Tokyo date:*)" \
+            --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(ls:*)" "Bash(node pipeline/check-intl.mjs)" "Bash(date:*)" "Bash(TZ=Asia/Tokyo date:*)" \
             --disallowedTools "WebFetch" "WebSearch" \
             --output-format json --no-session-persistence \
             < pipeline/intl-prompt.md > intl-result.json
@@ -131,8 +139,22 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data data
           git diff --cached --quiet && exit 0
-          git commit -m "毎朝のニュース $(TZ=Asia/Tokyo date +%F)"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          DATE="$(TZ=Asia/Tokyo date +%F)"
+          git fetch -q origin main
+          # 処理中に別の実行が本日分を出していたら、こちらは保存しない（衝突させない）
+          if git cat-file -e "origin/main:public/data/archive/$DATE-ai.json" 2>/dev/null; then
+            echo "::warning::別の実行が本日分を先に公開した。この実行の結果は保存しない"
+            git reset -q --hard origin/main
+            exit 0
+          fi
+          git commit -m "毎朝のニュース $DATE"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          # 保存できなかったときは、公開ページを main の内容で作り直す（衝突の印が残ったファイルを公開しない）
+          git reset -q --hard origin/main
           exit 1
 
       - run: npm run build
