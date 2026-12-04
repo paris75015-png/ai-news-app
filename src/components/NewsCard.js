@@ -6,6 +6,7 @@
  */
 
 import { escapeHtml, formatDate, splitParagraphs } from '../utils.js';
+import { tickerChip } from './Front.js';
 
 export function renderNewsCard(article, isBookmarked, sectionLabel) {
   const id = escapeHtml(article.id);
@@ -27,6 +28,7 @@ export function renderNewsCard(article, isBookmarked, sectionLabel) {
 
       <h3 class="card-title">${escapeHtml(article.headline)}</h3>
       ${renderFacts(article)}
+      ${(article.tickers || []).length ? `<p class="chip-row">${article.tickers.map(t => tickerChip(t, true)).join('')}</p>` : ''}
       ${showLead && leadText ? `<p class="card-lead">${escapeHtml(leadText)}</p>` : ''}
 
       <button

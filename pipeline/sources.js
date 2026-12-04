@@ -11,11 +11,11 @@
  * 2026-09-20 に経済・ビジネス系の7媒体を外した。これらが扱う領域は日経と国際深掘りが担当する。
  *   外した媒体：CNBC、CNBC Finance、BBC Business、The Guardian Business、
  *               ITmedia ビジネスオンライン、Yahoo!ニュース 経済、Business Insider Japan
+ * 2026-12-04 に Hacker News と GIGAZINE を外した。個人開発や小技などの細かい話が多く、10件に絞る紙面に合わないため。
  */
 
 export const SOURCES = [
   // 海外
-  { id: 'hn', name: 'Hacker News', type: 'hackernews', region: 'overseas' },
   { id: 'techcrunch', name: 'TechCrunch', type: 'rss', region: 'overseas', url: 'https://techcrunch.com/feed/' },
   { id: 'verge', name: 'The Verge', type: 'rss', region: 'overseas', url: 'https://www.theverge.com/rss/index.xml' },
   { id: 'ars', name: 'Ars Technica', type: 'rss', region: 'overseas', url: 'https://feeds.arstechnica.com/arstechnica/index' },
@@ -28,5 +28,4 @@ export const SOURCES = [
   { id: 'itmedia-ai', name: 'ITmedia AI+', type: 'rss', region: 'domestic', url: 'https://rss.itmedia.co.jp/rss/2.0/aiplus.xml' },
   { id: 'publickey', name: 'Publickey', type: 'rss', region: 'domestic', url: 'https://www.publickey1.jp/atom.xml' },
   { id: 'impress', name: 'Impress Watch', type: 'rss', region: 'domestic', url: 'https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf' },
-  { id: 'gigazine', name: 'GIGAZINE', type: 'rss', region: 'domestic', url: 'https://gigazine.net/news/rss_2.0/' },
 ];

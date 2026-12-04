@@ -6,16 +6,19 @@
 
 import { escapeHtml } from '../utils.js';
 import { STREAMS, SECTIONS, DEPTHS } from '../article.js';
+import { usDateLabel } from './Front.js';
 
 export function renderHeader(state) {
-  const edition = state.editions[state.currentStream];
+  const front = state.currentStream === 'front';
+  const edition = front ? (state.editions.ai || state.editions.intl) : state.editions[state.currentStream];
   const updated = edition?.generatedAt
     ? new Date(edition.generatedAt).toLocaleString('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })
     : '';
   // 紙面の日付が、いま表示している日付より古いとき（その系統だけ当日分が出ていない）
   const shownDate = state.currentDate || state.archiveDates?.[0]?.date || null;
   const stale = edition?.date && shownDate && edition.date < shownDate ? edition.date : null;
-  const title = STREAMS.find(s => s.id === state.currentStream)?.title || 'ニュース';
+  const title = front ? '毎朝のニュース' : (STREAMS.find(s => s.id === state.currentStream)?.title || 'ニュース');
+  const usLine = front && state.market?.asOf ? `米国市場は${usDateLabel(state.market)}の引けまで　` : '';
 
   return `
     <header class="app-header">
@@ -26,7 +29,7 @@ export function renderHeader(state) {
           </div>
           <div class="logo-text-group">
             <span class="logo-title">${escapeHtml(title)}</span>
-            <span class="logo-subtitle">${stale ? `<span style="color:#f59e0b">${escapeHtml(stale.slice(5).replace('-', '/'))} の紙面（本日分は未更新）</span>` : updated ? `${updated} 更新` : '平日更新'}</span>
+            <span class="logo-subtitle">${escapeHtml(usLine)}${stale ? `<span style="color:#f59e0b">${escapeHtml(stale.slice(5).replace('-', '/'))} の紙面（本日分は未更新）</span>` : updated ? `${updated} 更新` : '平日更新'}</span>
           </div>
         </a>
 
@@ -42,7 +45,7 @@ export function renderHeader(state) {
         </div>
       </div>
       <nav class="stream-nav" aria-label="系統">${renderStreamTabs(state)}</nav>
-      ${state.isBookmarkMode ? '' : `<nav class="category-nav" aria-label="絞り込み">${renderSectionTabs(state)}</nav>`}
+      ${state.isBookmarkMode || front ? '' : `<nav class="category-nav" aria-label="絞り込み">${renderSectionTabs(state)}</nav>`}
     </header>
   `;
 }
@@ -50,6 +53,9 @@ export function renderHeader(state) {
 /** 系統のタブ。3系統はスコアの尺度が違うため、必ずどれか1つだけを表示する */
 function renderStreamTabs(state) {
   return `<div class="stream-tabs">${STREAMS.filter(s => !s.archiveOnly || state.editions[s.id]).map(s => {
+    if (s.virtual) {
+      return `<button class="stream-pill ${state.currentStream === s.id ? 'active' : ''}" data-stream="${escapeHtml(s.id)}">${escapeHtml(s.title)}</button>`;
+    }
     const n = state.editions[s.id]?.articles.length ?? 0;
     const missing = state.editions[s.id] == null;
     return `

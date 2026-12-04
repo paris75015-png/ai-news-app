@@ -43,7 +43,7 @@ function mergeIntl(deep, briefs) {
 export const NewsFetcherService = {
   /** 当日分。画面を開いたときに読むもの */
   async fetchLatest() {
-    const results = await Promise.all(STREAMS.filter(s => !s.archiveOnly).map(async s => {
+    const results = await Promise.all(STREAMS.filter(s => !s.archiveOnly && !s.virtual).map(async s => {
       let data = await loadJson(`./data/${s.file}`);
       if (s.id === 'intl') data = mergeIntl(data, await loadJson('./data/attention/briefs-latest.json'));
       return [s.id, data ? normalizeEdition(data, s.id) : null];
@@ -53,12 +53,17 @@ export const NewsFetcherService = {
 
   /** 指定した日のアーカイブ */
   async fetchArchive(date) {
-    const results = await Promise.all(STREAMS.map(async s => {
+    const results = await Promise.all(STREAMS.filter(s => !s.virtual).map(async s => {
       let data = await loadJson(`./data/archive/${date}-${s.id}.json`);
       if (s.id === 'intl') data = mergeIntl(data, await loadJson(`./data/attention/${date}-briefs.json`));
       return [s.id, data ? normalizeEdition(data, s.id) : null];
     }));
     return Object.fromEntries(results);
+  },
+
+  /** 米国マーケット（数値と本日のセクター）。date が null なら当日分 */
+  async fetchMarket(date = null) {
+    return loadJson(date ? `./data/archive/${date}-market.json` : './data/market.json');
   },
 
   /** 読める日付の一覧（新しい順）。目次が無ければ空で返す */

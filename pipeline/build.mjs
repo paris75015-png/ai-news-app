@@ -307,7 +307,7 @@ function selectBalanced(ranked, limit) {
   }
   // 2) 残りを重要度順に、カテゴリー上限を守って埋める
   fill(COLLECT.minScore, COLLECT.perCategoryMax);
-  // 3) それでも件数が足りない日は、上限と点数の条件を緩めて30件前後にそろえる
+  // 3) それでも件数が足りない日は、上限と点数の条件を緩めて規定の件数にそろえる
   fill(COLLECT.minScore, Infinity);
   fill(COLLECT.floorScore, Infinity);
 

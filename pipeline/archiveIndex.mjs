@@ -16,7 +16,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const ARCHIVE_DIR = path.join(ROOT, 'public', 'data', 'archive');
 
 /** `2026-09-21-intl.json` のような名前から日付と系統を取り出す（domestic は廃止前の過去分） */
-const FILE = /^(\d{4}-\d{2}-\d{2})-(domestic|intl|ai)\.json$/;
+const FILE = /^(\d{4}-\d{2}-\d{2})-(domestic|intl|ai|market)\.json$/;
 
 export function buildArchiveIndex() {
   if (!fs.existsSync(ARCHIVE_DIR)) return { dates: [] };

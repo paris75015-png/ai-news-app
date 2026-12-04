@@ -1,20 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+/* 2026-12-04 刷新：朝刊の一面（明朝の見出し）とマーケット端末（暗い地・等幅の数字）の折衷 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root {
   /* Color Palette - Premium Dark Theme */
-  --bg-dark: #07090e;
-  --bg-card: rgba(15, 23, 42, 0.75);
-  --bg-card-hover: rgba(30, 41, 59, 0.85);
-  --bg-glass: rgba(15, 23, 42, 0.6);
+  --bg-dark: #0B0F17;
+  --bg-card: #111723;
+  --bg-card-hover: #172033;
+  --bg-glass: rgba(11, 15, 23, 0.92);
   --border-color: rgba(255, 255, 255, 0.08);
-  --border-glow: rgba(99, 102, 241, 0.3);
+  --border-glow: rgba(232, 163, 61, 0.35);
 
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
+  --text-main: #E8ECF3;
+  --text-muted: #9AA4B5;
   --text-dim: #64748b;
 
-  --accent-primary: #6366f1;
-  --accent-primary-glow: rgba(99, 102, 241, 0.4);
+  --accent-primary: #E8A33D;
+  --accent-primary-glow: rgba(232, 163, 61, 0.35);
   --accent-emerald: #10b981;
   --accent-emerald-glow: rgba(16, 185, 129, 0.3);
   --accent-purple: #a855f7;
@@ -22,7 +23,7 @@
   --accent-rose: #f43f5e;
   --accent-cyan: #06b6d4;
 
-  --gradient-brand: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  --gradient-brand: linear-gradient(135deg, #E8A33D 0%, #F0C27A 100%);
   --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
   --gradient-hero: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(168, 85, 247, 0.15) 100%);
 
@@ -32,10 +33,13 @@
   --radius-full: 9999px;
 
   --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
-  --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.5), 0 0 20px rgba(99, 102, 241, 0.15);
+  --shadow-lg: 0 12px 36px rgba(0, 0, 0, 0.5);
   
-  --font-heading: 'Outfit', sans-serif;
-  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Noto Serif JP', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --up: #5FB3FF;
+  --down: #F59A52;
+  --font-body: 'Noto Sans JP', system-ui, -apple-system, sans-serif;
 }
 
 /* Reset & Global Base */
@@ -52,11 +56,6 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  background-image: 
-    radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.12) 0%, transparent 45%),
-    radial-gradient(circle at 85% 65%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.08) 0%, transparent 40%);
-  background-attachment: fixed;
   overflow-x: hidden;
 }
 
@@ -952,3 +951,72 @@ body {
 
 /* 制作記録の補足 */
 .note-hint { color: var(--text-dim); font-size: 0.82rem; }
+
+/* ===================== 一面（2026-12-04） ===================== */
+.mono { font-family: var(--font-mono); }
+.ticker-up { color: var(--up); }
+.ticker-down { color: var(--down); }
+.ticker-flat { color: var(--text-muted); }
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ticker-chip { font-family: var(--font-mono); font-size: 13px; padding: 3px 10px; border-radius: 6px; white-space: nowrap; }
+.ticker-chip.small { font-size: 12px; padding: 2px 8px; border-radius: 4px; }
+.ticker-chip.ticker-up { background: rgba(95,179,255,0.12); color: #8CC8FF; }
+.ticker-chip.ticker-down { background: rgba(245,154,82,0.12); color: #F7B07A; }
+.ticker-chip.ticker-flat { background: rgba(255,255,255,0.06); color: #C9D3E3; }
+
+.front { display: flex; flex-direction: column; gap: 40px; padding-bottom: 48px; }
+.front-row { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.front-row > :first-child { flex: 999 1 560px; min-width: 0; }
+.front-row > :last-child { flex: 1 1 320px; min-width: 0; }
+.front-section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.front-kicker { font-family: var(--font-body); font-size: 13px; font-weight: 500; letter-spacing: 0.12em; color: var(--text-muted); margin: 0; }
+.front-kicker.ruled, .front-section-head.ruled { padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.10); margin-bottom: 4px; }
+.front-note { font-size: 12px; color: var(--text-muted); line-height: 1.7; }
+.holiday-badge { color: #0B0F17; background: var(--accent-primary); border-radius: 4px; padding: 0 6px; font-weight: 700; }
+
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; overflow: hidden; }
+.quote-cell { background: #111723; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.quote-name { font-size: 12px; color: var(--text-muted); }
+.quote-value { font-family: var(--font-mono); font-size: 20px; font-weight: 500; }
+.quote-missing { font-family: var(--font-body); font-size: 14px; color: var(--text-dim); }
+.quote-change { font-family: var(--font-mono); font-size: 13px; }
+
+.front-feature { display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 14px; background: #121A28; border: 1px solid rgba(255,255,255,0.10); cursor: pointer; transition: border-color .2s; }
+.front-feature:hover, .front-feature:focus-visible { border-color: var(--border-glow); outline: none; }
+.front-feature.empty { cursor: default; }
+.feature-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; }
+.feature-badge { font-size: 13px; font-weight: 700; color: #0B0F17; background: var(--accent-primary); border-radius: 4px; padding: 2px 10px; align-self: flex-start; }
+.feature-sector { font-weight: 500; }
+.feature-cont { font-size: 12px; border: 1px solid var(--accent-primary); color: var(--accent-primary); border-radius: 4px; padding: 0 6px; }
+.feature-title { font-family: var(--font-heading); font-size: clamp(22px, 3.2vw, 32px); font-weight: 700; line-height: 1.4; margin: 0; }
+.feature-lead { color: #C9D3E3; font-size: 16px; line-height: 1.8; }
+.feature-more { font-size: 14px; font-weight: 500; color: var(--accent-primary); }
+
+.sector-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 12px 0; }
+.sector-cell { padding: 12px; border-radius: 8px; display: flex; justify-content: space-between; gap: 8px; font-size: 14px; color: #fff; }
+.sector-cell .mono { font-size: 13px; }
+.sector-cell.defensive { border: 1px dashed rgba(255,255,255,0.25); }
+.sector-cell.featured { outline: 2px solid var(--accent-primary); outline-offset: -2px; }
+
+.front-intl, .front-briefs, .front-tech { display: flex; flex-direction: column; }
+.front-intl-item, .front-brief-item, .front-tech-item { color: var(--text-main); text-decoration: none; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.front-intl-item { display: flex; flex-direction: column; gap: 6px; padding: 18px 0; }
+.front-intl-title { font-family: var(--font-heading); font-size: 22px; font-weight: 700; line-height: 1.45; }
+.front-intl-lead { font-size: 14px; color: var(--text-muted); }
+.front-brief-item { padding: 12px 0; font-size: 15px; line-height: 1.6; }
+.front-tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); column-gap: 40px; }
+.front-tech-item { display: flex; flex-direction: column; gap: 8px; padding: 16px 0; }
+.front-tech-meta { display: flex; gap: 8px; font-size: 12px; color: var(--text-muted); }
+.front-tech-meta .tier-must { color: var(--accent-primary); font-weight: 700; }
+.front-tech-meta .tier-should { color: #C9D3E3; font-weight: 500; }
+.front-tech-title { font-size: 17px; font-weight: 500; line-height: 1.5; }
+.front-intl-item:hover .front-intl-title, .front-brief-item:hover, .front-tech-item:hover .front-tech-title { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.front-footer { font-size: 12px; color: var(--text-muted); display: flex; flex-wrap: wrap; gap: 16px; border-top: 1px solid rgba(255,255,255,0.10); padding-top: 16px; }
+
+@media (max-width: 640px) {
+  .front { gap: 28px; }
+  .front-feature { padding: 20px; }
+  .quote-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quote-value { font-size: 17px; }
+  .front-intl-title { font-size: 19px; }
+}

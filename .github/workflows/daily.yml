@@ -132,6 +132,15 @@ jobs:
         continue-on-error: true
         run: npm run news
 
+      - name: 4. 米国マーケット（数値は AI を使わずに取る。特集だけ Sonnet が1本）
+        id: market
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        run: |
+          node pipeline/market/fetch.mjs
+          node pipeline/market/feature.mjs
+          node pipeline/market/tag.mjs
+
       - name: 保存（途中で失敗しても、できた分は保存する）
         if: always() && steps.gate.outputs.run == 'true'
         run: |
@@ -180,8 +189,8 @@ jobs:
       - name: 結果の確認（失敗があれば通知メールが届くよう、実行全体を失敗にする）
         if: always() && steps.gate.outputs.run == 'true'
         run: |
-          echo "世界の注目度: ${{ steps.attention.outcome }} / 短信: ${{ steps.briefs.outcome }} / 国際深掘り: ${{ steps.intl.outcome }} / AI日報: ${{ steps.ai.outcome }} / 公開: ${{ steps.deployment.outcome }} ${{ steps.deployment_retry.outcome }}"
-          for o in "${{ steps.attention.outcome }}" "${{ steps.briefs.outcome }}" "${{ steps.intl.outcome }}" "${{ steps.ai.outcome }}"; do
+          echo "世界の注目度: ${{ steps.attention.outcome }} / 短信: ${{ steps.briefs.outcome }} / 国際深掘り: ${{ steps.intl.outcome }} / AI日報: ${{ steps.ai.outcome }} / マーケット: ${{ steps.market.outcome }} / 公開: ${{ steps.deployment.outcome }} ${{ steps.deployment_retry.outcome }}"
+          for o in "${{ steps.attention.outcome }}" "${{ steps.briefs.outcome }}" "${{ steps.intl.outcome }}" "${{ steps.ai.outcome }}" "${{ steps.market.outcome }}"; do
             [ "$o" = "failure" ] && { echo "::error::失敗した処理がある。上のログを確認する"; exit 1; }
           done
           echo "すべて完了"

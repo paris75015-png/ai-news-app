@@ -10,6 +10,7 @@ import { renderFilterBar } from './components/FilterBar.js';
 import { renderNewsCard } from './components/NewsCard.js';
 import { renderArticleModal } from './components/ArticleModal.js';
 import { renderProductionNote } from './components/ProductionNote.js';
+import { renderFront, featureArticle } from './components/Front.js';
 import { escapeHtml, splitParagraphs } from './utils.js';
 
 // 使用するアイコンだけを読み込む（全アイコンを含めるとバンドルが大きくなるため）
@@ -22,7 +23,9 @@ const LAST_STREAM_KEY = 'lastStream';
 
 const state = {
   // 系統ごとの当日分。読めなかった系統は null
-  editions: Object.fromEntries(STREAMS.map(s => [s.id, null])),
+  editions: Object.fromEntries(STREAMS.filter(s => !s.virtual).map(s => [s.id, null])),
+  market: null,             // 米国マーケット（public/data/market.json）
+  marketArticle: null,      // 本日のセクターを本文モーダルで開くための形
   filteredArticles: [],
   bookmarks: StorageService.getBookmarks(),
   currentStream: readLastStream(),
@@ -43,7 +46,7 @@ function readLastStream() {
     const v = localStorage.getItem(LAST_STREAM_KEY);
     if (STREAMS.some(s => s.id === v && !s.archiveOnly)) return v;
   } catch { /* プライベートモード等では使わない */ }
-  return STREAMS.find(s => !s.archiveOnly).id;
+  return 'front';
 }
 
 function saveLastStream(id) {
@@ -66,12 +69,14 @@ async function loadNews(date = state.currentDate) {
       ? await NewsFetcherService.fetchArchive(date)
       : await NewsFetcherService.fetchLatest();
     state.currentDate = date;
-    // 選んでいる系統が本日無ければ、中身のある系統に寄せる
-    if (!state.editions[state.currentStream]) {
+    state.market = await NewsFetcherService.fetchMarket(date);
+    state.marketArticle = featureArticle(state.market, date || state.archiveDates?.[0]?.date);
+    // 選んでいる系統が本日無ければ、中身のある系統に寄せる（一面は常に出せる）
+    if (state.currentStream !== 'front' && !state.editions[state.currentStream]) {
       const available = STREAMS.find(s => state.editions[s.id]);
       if (available) state.currentStream = available.id;
     }
-    if (STREAMS.every(s => !state.editions[s.id])) {
+    if (STREAMS.every(s => !state.editions[s.id]) && !state.market) {
       showToast(date ? `⚠️ ${date} の紙面は読み込めませんでした。` : '⚠️ ニュースを読み込めませんでした。時間をおいて再試行してください。');
     }
   } catch (error) {
@@ -84,6 +89,9 @@ async function loadNews(date = state.currentDate) {
 }
 
 function currentArticles() {
+  if (state.currentStream === 'front') {
+    return [...(state.marketArticle ? [state.marketArticle] : []), ...(state.editions.intl?.articles ?? []), ...(state.editions.ai?.articles ?? [])];
+  }
   return state.editions[state.currentStream]?.articles ?? [];
 }
 
@@ -109,6 +117,7 @@ function searchableText(a) {
 }
 
 function findArticle(id) {
+  if (state.marketArticle?.id === id) return state.marketArticle;
   for (const s of STREAMS) {
     const found = state.editions[s.id]?.articles.find(a => a.id === id);
     if (found) return found;
@@ -117,6 +126,7 @@ function findArticle(id) {
 }
 
 function labelOf(article) {
+  if (article.stream === 'market') return '本日のセクター';
   return sectionLabel(article.stream, article.section);
 }
 
@@ -184,6 +194,8 @@ function renderApp() {
         <div class="skeleton-line" style="height: 48px; width: 100%;"></div>
       </div>
     `).join('')}</div>`;
+  } else if (state.currentStream === 'front' && !state.isBookmarkMode && !state.searchQuery.trim()) {
+    contentHtml = renderFront(state);
   } else if (state.filteredArticles.length === 0) {
     contentHtml = `
       <div class="empty-state">
@@ -208,8 +220,9 @@ function renderApp() {
     const a = state.activeModalArticle;
     modalRoot.innerHTML = renderArticleModal(a, StorageService.isBookmarked(a.id), labelOf(a));
   } else if (state.showProductionNote) {
-    const stream = STREAMS.find(s => s.id === state.currentStream);
-    modalRoot.innerHTML = renderProductionNote(state.editions[state.currentStream], stream?.title || '');
+    const id = state.currentStream === 'front' ? 'intl' : state.currentStream;
+    const stream = STREAMS.find(s => s.id === id);
+    modalRoot.innerHTML = renderProductionNote(state.editions[id], stream?.title || '');
   } else {
     modalRoot.innerHTML = '';
   }

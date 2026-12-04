@@ -1,16 +1,46 @@
-# 米国マーケットの数値が GitHub 上から取れるかを試す（手動実行のみ）。保存はしない
-name: マーケット数値の取得テスト
+# 米国マーケットを単独で試す（手動実行のみ）。
+#   probe … 取得元から数値が取れるかを表示するだけ
+#   full  … 数値の取得・本日のセクター（Sonnet 1回）・テックの札付けまで行い、結果を main に保存する
+name: 米国マーケットの試行
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'probe か full'
+        default: 'probe'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
-  probe:
+  market:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node pipeline/market/fetch.mjs --probe
+          cache: npm
+      - run: npm ci
+      - name: 取得元を試す
+        if: inputs.mode != 'full'
+        run: node pipeline/market/fetch.mjs --probe
+      - name: 一通り作って保存する
+        if: inputs.mode == 'full'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          export CLAUDE_CODE_OAUTH_TOKEN="$(printf %s "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
+          echo "::add-mask::$CLAUDE_CODE_OAUTH_TOKEN"
+          node pipeline/market/fetch.mjs
+          node pipeline/market/feature.mjs
+          node pipeline/market/tag.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data data
+          git diff --cached --quiet && exit 0
+          git commit -m "米国マーケットの試行 $(TZ=Asia/Tokyo date +%F)"
+          git pull --rebase && git push
