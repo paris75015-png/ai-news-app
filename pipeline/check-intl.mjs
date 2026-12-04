@@ -2,6 +2,7 @@
 // - 60字を超える文
 // - 5文以上あるのに段落が1つしかない節
 // - JSON の形（date・アーカイブの有無）
+// - version 4 の決まり（この先の分岐・時点の明記・「断定できない」は1記事1回まで・推測の置き場所）
 // 使い方: node pipeline/check-intl.mjs
 // 問題がなければ「問題なし」とだけ出し、終了コード0。問題があれば一覧を出して終了コード1。
 import fs from 'node:fs';
@@ -28,6 +29,18 @@ function sentences(text) {
 }
 
 for (const a of d.articles || []) {
+  // version 4：この先の分岐・時点の明記・「断定できない」は1回まで
+  const labels = (a.body || []).map((x) => x.label);
+  const fork = (a.body || []).find((x) => x.label === 'この先の分岐');
+  if (!fork) problems.push(`［${a.headline}］「この先の分岐」の節がない（今の節：${labels.join('・')}）`);
+  else if (!fork.text.includes('ここは推測') && !fork.text.includes('次の日程は示されていない')) problems.push(`［${a.headline}］「この先の分岐」の末尾に「ここは推測」がない`);
+  const first = a.body?.[0]?.text || '';
+  if (!/時点/.test(first.slice(0, 40))) problems.push(`［${a.headline}］「経過」の冒頭に「〇日時点」がない`);
+  const all = (a.body || []).map((x) => x.text).join('');
+  const n = (all.match(/断定できない/g) || []).length;
+  if (n > 1) problems.push(`［${a.headline}］「断定できない」が${n}回（1回まで）`);
+  const vh = (a.body || []).find((x) => x.label === '視点の差');
+  if (vh && vh.text.includes('ここは推測')) problems.push(`［${a.headline}］「視点の差」に推測がある（推測は「この先の分岐」へ）`);
   for (const sec of a.body || []) {
     const text = sec.text || '';
     const paras = text.split(/\n\s*\n/).filter((p) => p.trim());
