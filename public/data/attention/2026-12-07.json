@@ -1,0 +1,2522 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-06T21:27:11.164Z",
+ "measured": {
+  "world": 17,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261123-18",
+   "title": "イスラエル、アイゼンコット氏が新政権樹立で合意",
+   "firstSeen": "2026-11-23",
+   "daysSeen": 7,
+   "history": {
+    "2026-11-23": 8,
+    "2026-11-30": 50,
+    "2026-12-01": 13,
+    "2026-12-02": 15,
+    "2026-12-03": 14,
+    "2026-12-04": 18,
+    "2026-12-07": 47
+   },
+   "peak": 50,
+   "worldScore": 47,
+   "worldCoverage": "14/17",
+   "jpScore": 44,
+   "jpCoverage": "4/6",
+   "gap": 3,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+     "desc": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament&#039;s approval to unseat Benjamin Netanyahu.",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 1,
+     "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+     "desc": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
+     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+     "desc": "",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+     "desc": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
+     "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "desc": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Gadi Eisenkot, the ex-military chief set to unseat Netanyahu",
+     "desc": "Reserved, media-shy ⁠and a relative political newcomer, Israel’s former military chief Gadi Eisenkot presents a clear contrast to Benjamin Netanyahu, the veteran leader he is poised to unseat. His image as a straight-talking security hawk from humble roots resonated among voters at the polls in October. The 66-year-old served in the Israeli military for four decades, rising through the ranks to become chief of staff from 2015 to 2019. Eisenkot’s public standing is also bound up with the personal...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.56,
+     "title": "Eisenkot says he can form new Israeli government",
+     "desc": "Benjamin Netanyahu's main rival for the Israeli prime ministership, Gadi Eisenkot, declares that he has succeeded in forming a new government.",
+     "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli opposition leader says he has formed a new government",
+     "desc": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
+     "url": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gadi Eisenkot announces government formation, sets stage for Netanyahu's exit",
+     "desc": "Gadi Eisenkot has informed President Isaac Herzog about forming a government ahead of the deadline. The proposed government will consist of 47 lawmakers with support from Arab-led parties. Eisenkot aims to establish a minority government, facilitating legislative approval with a simple majority. Ongoing negotiations with the ultra-Orthodox United Torah Judaism party remain crucial for broader support. If unsuccessful, Benjamin Netanyahu may be given another opportunity to form a coalition.",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Eisenkot says he can unseat Netanyahu after down-to-wire talks",
+     "desc": "Eisenkot said he has enough votes to form the next government, three hours before his mandate was set to expire.",
+     "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-says-he-can-unseat-netanyahu-after-down-to-wire-talks",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+     "desc": "Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Eisenkot says he has formed a new government for parliament approval - AP News",
+     "desc": "Israel’s Eisenkot says he has formed a new government for parliament approval AP News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot Tells Israeli President He Has Partners for Government - Bloomberg",
+     "desc": "Eisenkot Tells Israeli President He Has Partners for Government Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUlqMmZrQ0VPLUQ0QTJQMEMtdkQwNXdlb1JWZmxhbi12Z1JwV1NCanYxNUhpaEN1d0R3NUQ1dHRzOGNRX3pBWkUwbUoyRlh4MlRaeFNSdzZJR2dYRDhFcVQyUThhcXE2ekxpVFdSQi1IRWlwc1BPZjRnTzBYQXdFWjZDOHp0RnRka0NISGdSUGk1OElCb09PQTRfOHU2c25SUm50a3VFTVRnUkhramxNcTRib2E?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu - Financial Times",
+     "desc": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12VzhBdjBnU192VXAxWjdqUHBjQlY4OGVXUzFtX2lEVVh1ZGUxU014VF9UNk1ULUxKcV9VUWtjdHVOWDJHbnlFcWtIbVJnSDJVT0dNb0JQWDRZY2RqdkkxSWxvXzRYNXowRWZha29DQVQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.3,
+     "title": "イスラエル野党陣営、新政権案で信任投票へ ネタニヤフ氏と攻防続く",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD66VD4VD6UHBI02XM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "アイゼンコット氏が組閣完了 イスラエル",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120700118&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.82,
+     "title": "ネタニヤフ首相退陣の公算 イスラエル、新政権樹立合意(共同通信)",
+     "desc": "【エルサレム共同】イスラエルのアイゼンコット元軍参謀総長は6日、政権樹立の準備が整ったとヘルツォグ大統領に報告した。10月の総選挙（国会、定数120）を受けて組閣協議を進め、右派政党などと連立合意した",
+     "url": "https://news.yahoo.co.jp/articles/5f41d8506eb8b4316cb3c046fbbdd6cce40795eb?source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "イスラエル 新政権の樹立合意",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-10",
+   "title": "パキスタン鉱山施設襲撃、8人死亡",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 37
+   },
+   "peak": 37,
+   "worldScore": 37,
+   "worldCoverage": "11/17",
+   "jpScore": 7,
+   "jpCoverage": "1/6",
+   "gap": 30,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+     "desc": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.72,
+     "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+     "desc": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "desc": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+     "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan says all attackers are dead following a mining camp attack",
+     "desc": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday. All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five hostages killed were Pakistani civilians.",
+     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.6,
+     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+     "desc": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Eight hostages among 16 killed after gold mine attack",
+     "desc": "An attack on a gold mine in southwest Pakistan has left eight hostages, seven gunmen and a soldier dead, officials have said.",
+     "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
+     "desc": "Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.",
+     "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan says 7 gunmen, 8 hostages are dead in mining camp attack",
+     "desc": "Pakistan&#039;s government said a swift response by security personnel at the camp limited the number of people the gunmen could take hostage.",
+     "url": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+     "desc": "Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
+     "desc": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages AP News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.42,
+     "title": "パキスタン鉱山施設襲撃 外国人含む8人死亡 治安部隊が武装グループ7人を殺害(テレビ朝日系（ANN）)",
+     "desc": "パキスタン南西部の鉱山施設を武装グループが襲撃し、人質を取っていた事件で、パキスタンの治安部隊は武装グループ7人を殺害し、人質1000人以上を救出しましたが、外国人を含む8人が死亡しました。 ロイター",
+     "url": "https://news.yahoo.co.jp/articles/ea09974e0a2e71bf0bec32d41633fa28455d53d6?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-02",
+   "title": "イスラエル軍、ハマス軍事部門トップを殺害",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 32
+   },
+   "peak": 32,
+   "worldScore": 32,
+   "worldCoverage": "9/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Hamas military chief killed in overnight Gaza strike",
+     "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+     "desc": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
+     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+     "desc": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "desc": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hamas confirms Israeli strike killed military chief in Gaza",
+     "desc": "A senior Hamas official confirmed the death of the militant group’s military chief in an Israeli strike. Bassem Naim, a senior Hamas official, said that Nafez Sbeih was killed in the strike early on Sunday along with other leaders. Earlier on Sunday, Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz announced the strike in Gaza in a joint statement. They identified the militant as Sbeih and said he was head of Hamas’ military wing. Sbeih is the third Hamas military...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
+     "desc": "Palestinian officials say six people including two children are dead after the strike on a Gaza City apartment building, where Israel's military says Nafez Sbeih was located.",
+     "url": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli military says chief of Hamas’ armed wing killed in Gaza strike",
+     "desc": "Some progress seems to be under way in talks towards a permanent peace deal between Israel and Hamas.",
+     "url": "https://www.straitstimes.com/world/middle-east/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+     "desc": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza - AP News",
+     "desc": "Israeli strike kills Hamas’ military chief and 3 others in Gaza AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "退陣危機ネタニヤフ氏 ガザ攻撃発表 テロ行為関与のハマス軍事部門トップを標的に(テレビ朝日系（ANN）)",
+     "desc": "イスラエルで退陣の可能性が高まっているネタニヤフ首相はパレスチナ・ガザ地区でイスラム組織ハマスの軍事部門トップを標的にしたと発表しました。 ネタニヤフ首相は6日、カッツ国防相と共同で声明を出し、イスラ",
+     "url": "https://news.yahoo.co.jp/articles/38f6284d467a974b051216a664a807a590458ac6?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イスラエル、ハマス軍事トップを殺害 ネタニヤフ氏「報い受けさせる」 - 日本経済新聞",
+     "desc": "イスラエル、ハマス軍事トップを殺害 ネタニヤフ氏「報い受けさせる」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZV8tdFpzWlB2b3pDXzhMZnFEWXhlZWdsVFZyeExaRTVXakhyR3ZlOEpDQ0hqU0Z6bzItQnBiSXhheEw2YzNCemZRTU5iOVlhMVpWeTRBNXpVOXd3MHJjT3kzRkYyTW1uelVUcA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-03",
+   "title": "フーシ派、リヤドの高層ビルを無人機で攻撃",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 29
+   },
+   "peak": 29,
+   "worldScore": 29,
+   "worldCoverage": "8/17",
+   "jpScore": 15,
+   "jpCoverage": "1/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthi drone strikes iconic Riyadh tower",
+     "desc": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.96,
+     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+     "desc": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "desc": "",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.9,
+     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "desc": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthis strike Riyadh’s landmark Al Faisaliah tower",
+     "desc": "The Saudi-led coalition said that a Riyadh tower had been struck and there were no initial reports of injuries.",
+     "url": "https://www.straitstimes.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
+     "desc": "Riyadh's Faisaliah Tower struck by drone in Houthi attack Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis - AP News",
+     "desc": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district - Financial Times",
+     "desc": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWlUxNDdYcnJwSUY4eGRtb1ZZaXVHUTFvRlRjemlYQ21QdmI0YjdNU3k4RVRDRU9rTTVnOHF3ems0bDhlU3R4cGRNbExmS21JUF9JczJKR20zUDRhemprZnRValUyUFk1bWdQYnFlSF8wZHZ4MFJ2cThra2prdjZKVnFtYng?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.91,
+     "title": "サウジ首都の高層ビル攻撃 フーシ派、無人機と報道(共同通信)",
+     "desc": "【カイロ共同】サウジアラビアの首都リヤド中心部にある高層ビル「ファイサリア・タワー」に6日、攻撃があった。ロイター通信は無人機がビルに衝突、爆発したと報じた。イエメンの親イラン武装組織フーシ派が攻撃を",
+     "url": "https://news.yahoo.co.jp/articles/06449564c62c40cbd54099144079f1ac65ebcb46?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-01",
+   "title": "シューマー上院民主トップ、引退を表明",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 26
+   },
+   "peak": 26,
+   "worldScore": 26,
+   "worldCoverage": "8/17",
+   "jpScore": 24,
+   "jpCoverage": "2/6",
+   "gap": 2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "desc": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+     "desc": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+     "desc": "US Senator Chuck Schumer, a New York Democrat, announced on Sunday he will not seek re-election in 2028, ending what will be a nearly five-decade career in Congress and capping it with the next two years as Senate majority leader. “This morning, I am announcing I will not be running for re-election in 2028,” Schumer posted on social media. Schumer, the top Senate Democrat since 2016, released ‌the news days after his party colleagues chose him for another term as their Senate leader. In another...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 after surviving leadership challenge",
+     "desc": "His departure opens races for his New York Senate seat and the leadership of the Senate’s Democrats.",
+     "url": "https://www.straitstimes.com/world/united-states/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-surviving-leadership-challenge",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+     "desc": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party - AP News",
+     "desc": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party AP News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Schumer to Retire in 2028 After Prevailing in Leadership Bid - Bloomberg",
+     "desc": "Schumer to Retire in 2028 After Prevailing in Leadership Bid Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0ZTYmtZUGRFX0RSY3o0LUxoY3dtbUJMeXkzNEdlVld3NXQ4Rnh2ZUJpMGw5eUF3bGtrc2xxQlFlWEp6UXJQWjAzak80VHV6OEdaVDdkckNpTjhpRUdkdkc1Tl82WVVSZFpIekZiMFhtanRWNDlzOER2eVhUX3VoVkIyRUoxVks4M1NfdlVSQ2JDNkE0eW1mRVBWLUtpQWwxOTFzcl9hZnpMRlREVXhxb0hB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Senate Democratic leader Chuck Schumer to step down in 2028 - Financial Times",
+     "desc": "Senate Democratic leader Chuck Schumer to step down in 2028 Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZG90c3BXTENuQ3JyaGNCUHBJYzl1RmMtOFNiVG5JOV8zS0pBZ1gtbXhFaGJzTjVWUGxxUFBBQVRPM044dXhjaGFCZzlZUTVJRjBJeW52Yy1iQmRfb0ZFQ2JvVmtNd2tDbkNHQnlaVmJybU5oaUE2REpFRWlGX0o3UHRSblU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "米上院民主トップが引退へ シューマー氏、29年1月で(共同通信)",
+     "desc": "【ワシントン共同】米上院民主党トップのチャック・シューマー院内総務（76）は6日、記者会見し、2028年11月の上院選に出馬せず、任期満了の29年1月で政界から引退すると表明した。今月1日に院内総務に",
+     "url": "https://news.yahoo.co.jp/articles/fc3324bb5f443234626ae26ca3e2983703798844?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "米上院民主トップ、シューマー氏が引退へ 29年1月で - 日本経済新聞",
+     "desc": "米上院民主トップ、シューマー氏が引退へ 29年1月で 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yRGZrcmNVZW83YVF5cjhJb29kc3dmdWpCUlNEbVhyQjZuZGdJdlJManZDVGpFV09Tb19XTnJyaFRXTVJBSzRTMTB6VloyTTFMMjhFRGZ6WDhwdTljZy10T3BxQkF0dGg0aWh5dg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-07",
+   "title": "ルペン氏とメローニ氏が会談、欧州右派連携探る",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 26
+   },
+   "peak": 26,
+   "worldScore": 26,
+   "worldCoverage": "8/17",
+   "jpScore": 15,
+   "jpCoverage": "1/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.85,
+     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "desc": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+     "desc": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
+     "desc": "French presidential frontrunner Marine Le Pen is the headline draw of a political festival this weekend that was founded by Georgia Meloni, Italy’s prime minister. It’s the first meeting between the two right wing nationalist leaders in a decade. Both have elections next year, so why now, why here, what’s at stake and who has what to gain? Gavin Lee speaks to Andrea Mammone, an expert on the far right, nationalism and European politics.",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Le Pen attacks 'technocratic' EU and promotes Italy, France and Spain alliance",
+     "desc": "Speaking in Rome, Marine Le Pen attacked Brussels, the green transition and irregular migration, and presented Italy's Meloni as partner for Europe's \"renaissance\".",
+     "url": "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Le Pen meets Meloni in Rome as Europe’s conservatives and far-right weigh their next moves",
+     "desc": "Italian Prime Minister Giorgia Meloni and front-running French presidential candidate Marine Le Pen met on Sunday in Rome as Europe’s emboldened conservative and far-right parties look to build their influence and explore possible alliances. Le Pen posted a short video of the meeting on social media, saying she was “deeply honoured” to be received by Meloni. Later on Sunday, Le Pen addressed several thousand people at a conservative gathering in Rome where Meloni had spoken the day before. With...",
+     "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France’s Le Pen sees alliance with Italy, Spain to reform Europe",
+     "desc": "French far-right leader Marine Le Pen said the EU needed “new impulse” during a speech at a conference hosted by Italian Prime Minister Giorgia Meloni’s Brothers of Italy party in Rome.",
+     "url": "https://www.straitstimes.com/world/europe/frances-le-pen-sees-alliance-with-italy-spain-to-reform-europe",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains - Reuters",
+     "desc": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Le Pen seeks alliance with Meloni to give ‘new direction’ to EU - Financial Times",
+     "desc": "Le Pen seeks alliance with Meloni to give ‘new direction’ to EU Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1RxWTc4SGJyTXZQVi1ocGp2LXZTMUIyM19LTnV2dVlfcmQ5MzlyMDVtLWI3X2dPZnFFc1JSM25qdFRTTlgyc3kwVGE3R1RMZ3RSVlk4emg2SW9PRC1TWS14WlVzc1I2OVdWV1hOWnNzaG9yNzE5ZC1wVG9MMWd6QUtMNzU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "ルペン、メローニ両氏接近 仏伊選挙後の新連携視野(共同通信)",
+     "desc": "【ローマ共同】フランスの極右政党、国民連合（RN）の大統領選候補マリーヌ・ルペン氏は6日、イタリア・ローマで開かれたメローニ首相の右派政党のイベントで演説した。これまで距離を置いていた両氏が、来年予定",
+     "url": "https://news.yahoo.co.jp/articles/4067c0a2ddb3408e01267493e129901413e14d22?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-04",
+   "title": "ガンビア大統領選、バロー氏が3選",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 22
+   },
+   "peak": 22,
+   "worldScore": 22,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 22,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Gambian president wins third term in tight election",
+     "desc": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.9,
+     "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+     "desc": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Barrow seeking third term in Gambia's presidential election",
+     "desc": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+     "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Incumbent Gambian President Barrow secures third term after marble count",
+     "desc": "Gambian President Adama Barrow has won in the nation's presidential election, according to Gambia's electoral commission. His win comes in spite of concerns around rising prices, unemployment, and irregular migration. The leader's success marks his third term as president, following initial appointment in 2017 which ended dictator Yahya Jammeh’s 22-year rule.",
+     "url": "https://www.france24.com/en/africa/20261206-gambia-calm-as-citizens-await-presidential-election-marble-count",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gambia's Barrow holds off six challengers to win third term as president",
+     "desc": "BANJUL, Dec 6 - Gambia's Adama Barrow was re-elected as the country's president, results showed on Sunday, securing a third term despite voter concerns over rising prices and unemployment which has driven thousands to risk dangerous sea crossings to Europe.",
+     "url": "https://www.straitstimes.com/world/europe/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term - AP News",
+     "desc": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term AP News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-28",
+   "title": "英MI6長官、AIや紛争拡大のリスクに警告",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 22
+   },
+   "peak": 22,
+   "worldScore": 22,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 22,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.79,
+     "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+     "desc": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Act now' on AI weapons threat, warns UK spy chief",
+     "desc": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+     "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats",
+     "desc": "The head of MI6 has warned that artificial intelligence could accelerate cyberattacks, enable the development of dangerous weapons and outpace human ability to control it.",
+     "url": "https://www.euronews.com/video/2026/12/06/mi6-chief-warns-of-potentially-catastrophic-ai-risks-and-cyber-threats",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+     "desc": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
+     "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "British spy chief cautions against AI risks after NSA issues warning",
+     "desc": "The head of the U.K.&#039;s foreign intelligence agency said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
+     "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
+     "desc": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-08",
+   "title": "ボンダイビーチ銃撃から1年、各地で追悼",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 17
+   },
+   "peak": 17,
+   "worldScore": 17,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 17,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Australians honour Bondi victims one year since mass shooting",
+     "desc": "Australians honour Bondi victims one year since mass shooting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+     "desc": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration.",
+     "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.9,
+     "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+     "desc": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.",
+     "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-11",
+   "title": "米軍、フォートフッド銃乱射犯を銃殺刑で執行",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.56,
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "desc": "A firing squad executed Fort Hood gunman Nidal Hasan ​on Saturday for his deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.",
+     "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US military carries out execution of Fort Hood attacker by firing squad",
+     "desc": "Nidal Hasan was pronounced dead at 1:17 pm local time on Saturday, the US army said in a press release. President Donald Trump called the execution an \"act of justice.\"",
+     "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+     "desc": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News",
+     "desc": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-13",
+   "title": "中国の道路トンネル火災、26人死亡",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.7,
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "desc": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.4,
+     "title": "Highway tunnel fire in China kills 26",
+     "desc": "Twenty-six people have died after a truck caught fire and trapped vehicles in a tunnel in south-eastern China, state media has reported.",
+     "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "26 people killed in tunnel road fire in China, state media reports",
+     "desc": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999.",
+     "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
+     "desc": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-05",
+   "title": "ナイジェリア中部で襲撃、死者80人超",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+     "desc": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+     "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+     "desc": "The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on Sunday. Villages in the country's central region are experiencing recurring clashes fuelled by conflict over land, ethnicity and religion.",
+     "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Death toll from attacks in central Nigeria rises to 80, local official says",
+     "desc": "MAIDUGURI, Nigeria, Dec 6 - The death toll from attacks on communities in Nigeria's Plateau has risen to 80, a local government official and a youth group said on Sunday, highlighting recurrent violence in the central state fuelled by disputes over land, ethnicity and religion.",
+     "url": "https://www.straitstimes.com/world/death-toll-from-attacks-in-central-nigeria-rises-to-80-local-official-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Death toll from attacks in central Nigeria rises to 80, local official says - Reuters",
+     "desc": "Death toll from attacks in central Nigeria rises to 80, local official says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbU1Id3JPWC1uYkZIcE4yUjNCMkswN1BUUXRSX1VRckE1cUNmM25mSVM3c3MtOEkzWVR2S2tYbFBrejNpb3lEQlhNRFB4R3ZqOGkzTjVsT2NVRGFMN3hzSUNvc1M0ZUFWT2wwVkpuRS1Ka2I0Q1YxVl9scTRvS1BzT3JTelh2eUNJOEZROG1ocDdfMFFFZE5Ral9GODNyakFldi0yNmlMTWZqUG5pUE5vRDVwUnhLU0piRW5mby02QlhQQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-06",
+   "title": "イラン、女性のバイク運転免許制度を導入",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+     "desc": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran grants women motorcycle licences, requires hijab",
+     "desc": "Female officers and instructors to train and test women for new licenses.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran launches long-delayed motorcycle licensing scheme for women",
+     "desc": "Police said licences would begin being issued on Dec 22.",
+     "url": "https://www.straitstimes.com/world/middle-east/iran-launches-long-delayed-motorcycle-licensing-scheme-for-women",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+     "desc": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イラン、女性にバイク運転解禁 タブー視改め融和演出か - 日本経済新聞",
+     "desc": "イラン、女性にバイク運転解禁 タブー視改め融和演出か 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SSUJ3RDVFVWJQbFJOcTdFZjkzczE5N1R6T01qZWNIMFN3blRkV0g4dE1iMlhGZEJEZVJDd1BvWmIyMFFmN1JJSlJFTHRoeVZYbmgzWkV0QTNXSVJVMGFPZ085Y1A2Q2dKZ1dEbQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-09",
+   "title": "豪東部でサーファーがサメに襲われ死亡",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Surfer dies in shark attack in eastern Australia",
+     "desc": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.7,
+     "title": "Human remains found after shark attacks surfer in Australia",
+     "desc": "A man has died after being mauled by a shark while ​surfing at a beach in Australia's New ‌South Wales state, police have said.",
+     "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Surfer dies in suspected shark attack in southeastern Australia, officials say",
+     "desc": "A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.",
+     "url": "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A surfer was killed in a suspected shark attack in southeastern Australia - AP News",
+     "desc": "A surfer was killed in a suspected shark attack in southeastern Australia AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbThkWmh4WHBmNUNpMTNJSlU1ZXAza1I4QWcxQUViQUFPUmlPaWNJTWVlZGJpRkRkS0tnS1VCbU5SRnJ1TjM4Ui1tV3FBUnV5ZW92dmJ4eldkZGtSNWUzRHY0aHRhc05LRmZJVGpveWZaSEhwazZTa2JVakF4bGpMNHJ2bFJIeWZGbVB6WWhwaWZhQWs?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-12",
+   "title": "トランプ氏、ウォルツ氏を報道官に起用",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.53,
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+     "desc": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+     "desc": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+     "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Trump names Mike Waltz as White House press secretary",
+     "desc": "President Donald Trump has announced that Mike Waltz will be the next White House press secretary.",
+     "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary - AP News",
+     "desc": "Mike Waltz vows to be a fighter for Trump as the next press secretary AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FtdFBrQ0FnVHMycVBoaEtJTWlLdU5rR2YzcXd4UjBHTS1sTW5GVzBXdmh0MDBsQ1pMN1ZYSm9CY1pEQVZnNnBvUjhjemlCOHZGY3pabmItZjE3dGJ6Vlc4QVh2MFBVU1BFaVBScFZ4WFRySTdKN2tlNl83NjI0cU5CamhQX29SMWJMYXFLbFBlRXZYSVhGMWY3TXpOaU4xTlIzdlI2bVR6Mms?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mike Waltz Vows Vigorous Briefing Room Defense of Trump - Bloomberg",
+     "desc": "Mike Waltz Vows Vigorous Briefing Room Defense of Trump Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2tTcmF4RkI0VzE2RUpoeGtuakt4N1F1b1ZONUNmbl9TamlRTkJnVlJhMTdKYVZzYm9KcjA5Smt3WXg4UDczenBzWWNWdGIxMFdLUWMtc3BJZFFxX2R6SGNFZUNTSE1Ka0Nrc0NHeVA1R2JheWFxcVFiZEhUeHhRNHlMY0VZSmhLWFBTaXF4dU5ianVOelJ1ZUFFN1NNLV84cVdnVGU4VExrdw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-14",
+   "title": "ヒズボラ支持者が抗議、レバノン政府と対立",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.48,
+     "title": "Hezbollah says it is launching political campaign to defend its existence",
+     "desc": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+     "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.44,
+     "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+     "desc": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+     "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+     "desc": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+     "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lebanon’s Aoun urges de-escalation after days of protests by Hezbollah supporters",
+     "desc": "At least 80 soldiers and security personnel had been injured since demonstrations began on Dec 1.",
+     "url": "https://www.straitstimes.com/world/middle-east/lebanons-aoun-urges-de-escalation-after-days-of-protests-by-hezbollah-supporters",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+     "desc": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261202-01",
+   "title": "エヌビディア疑惑、フアンCEOの議会追及と調査",
+   "firstSeen": "2026-12-02",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-02": 26,
+    "2026-12-03": 24,
+    "2026-12-04": 34,
+    "2026-12-07": 14
+   },
+   "peak": 34,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 9,
+   "jpCoverage": "1/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.76,
+     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+     "desc": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+     "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.6,
+     "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
+     "desc": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.",
+     "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Blanche says US is investigating Nvidia 'because of who they are' - Reuters",
+     "desc": "Blanche says US is investigating Nvidia 'because of who they are' Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime - Bloomberg",
+     "desc": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.53,
+     "title": "【エヌビディアCEOを議会追及】半導体流出疑惑で“政権に波及”中朝接近と米朝行方(テレビ朝日系（ANN）)",
+     "desc": "米半導体大手「エヌビディア」の先端半導体が中国に不正輸出された疑惑を巡り、米連邦議会上院は12月3日、ジェンスン・フアンCEO（最高経営責任者）に対する公聴会を開いた。追及は半導体の流出経路にとどまら",
+     "url": "https://news.yahoo.co.jp/articles/c54c14c9a8d83f01f6d51346b236b37f97bc51e2?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-25",
+   "title": "ソマリア南部バイドアで戦闘、病院も被害",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "One killed, 28 wounded in Somalia clashes",
+     "desc": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+     "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
+     "desc": "MOGADISHU, Dec 6 - A hospital was hit by crossfire during renewed fighting in Somalia's southern city of Baidoa on Sunday, Médecins Sans Frontières said, adding that one person had been killed.",
+     "url": "https://www.straitstimes.com/world/heavy-fighting-erupts-in-somalias-baidoa",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
+     "desc": "Hospital hit during heavy fighting in southern Somali city of Baidoa Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWV6UEUxUy1hOU9YazFvcTFBeTNCcGNDVjhrQTlSb1czbE8wM3I5SldlQzV5OHBaODZfWWdxZzhBSHZMLTFSTHh1RGtRdmdmY1JuTHRwXzg1QTBhVFJTTkxCam9sT19DQl9sQjJseGdCdExyUktpeGVnM0txVTZmc1pXYl92OGRvMFZZdXVUdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "1 civilian killed and 28 people wounded as fighting flares again in Somalia’s Baidoa - AP News",
+     "desc": "1 civilian killed and 28 people wounded as fighting flares again in Somalia’s Baidoa AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFAyUkFBX2FKOWhwRy1WbUlCb2R1TXBnWFFaeUlMbXJTaUYweWpVUks5VmxvdWp4YWFISEc0eW9MMFQzbF9NbG4zOWJTbHFlN3loR0J1eHByZ0doMUZjSFAtSHI1d2JvenFxOHhQN2pKXzNuY0ZfSWZSbF9VRGRnTDBTTTRwUFNyblNMdmhIZURMVjEyMXk4enQtMUV5RGJw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-27",
+   "title": "マンC、財務調査で当局を誤導と認定",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Commission says Manchester City officials misled inquiry into club finances",
+     "desc": "Premier League releases commission&#039;s full decision weeks after club found guilty of 114 breaches of financial rules.",
+     "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Manchester City officials misled inquiry into club finances, commission says",
+     "desc": "Manchester City board member Simon Pearce and chief ⁠executive Ferran Soriano misled an independent commission ⁠investigating the club’s finances, according to a 958-page ruling published ⁠by the Premier League on Sunday. The Premier League released the independent commission’s full decision and 37 appendices weeks after announcing that City had been found guilty of 114 breaches of its financial rules over a nine-season period, accusing the club of using “sham contracts” to artificially inflate...",
+     "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Premier League Says Abu Dhabi Officials Knew of Man City Scheme - Bloomberg",
+     "desc": "Premier League Says Abu Dhabi Officials Knew of Man City Scheme Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGNNZ1d5QXRGbXhZbXJTWmFET0EzakxTM0xEUGZlUHQ3S2Z5TkZsS2ZET24xVmIxalRkcXBiUWNWOFhuSmtNRzV4Uml5bHhWclozVlpLUk04UDd0YWpreFFPSm9TdHBneVRudkRwMGMwdHV0QWlYNnc3QTJlRHk3cHlZZHBZb3NTWXA1WjRoQUF5MVI2aEF3QmN4Ui1iTnhHdFlBSmRQY3Y0eTA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Man City leaders rebuked in full misconduct ruling - Financial Times",
+     "desc": "Man City leaders rebuked in full misconduct ruling Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWZyeGlXQkdROTR2Z1RPUG9kR25RM3NjM0s4OERRbUxnN05fWTdZS2YwX2xfWmpGM1hfOXZOMHZvc2Fob2g4TUFSYllCeUlmLXBrSjNWWEtNanE3dk5LM0Q4R0E5SU9KTkFhd1BHNVlNQnY2LUpzbEd5NndYVTVJNk5zTkc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261127-08",
+   "title": "コンゴのエボラ、暴力激化で対応に支障 WHO",
+   "firstSeen": "2026-11-27",
+   "daysSeen": 3,
+   "history": {
+    "2026-11-27": 12,
+    "2026-11-30": 6,
+    "2026-12-07": 10
+   },
+   "peak": 12,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+     "desc": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+     "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
+     "desc": "The current Ebola epidemic has already killed over 6,200 people in the DR Congo since it was declared in May.",
+     "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "WHO's Tedros says two workers killed carrying Congo relief supplies",
+     "desc": "KINSHASA, Dec 6 - World Health Organization Director-General Tedros Adhanom Ghebreyesus said on Sunday that two men who were transporting supplies to help tackle the Ebola crisis in the Democratic Republic of Congo had been killed in an armed attack.",
+     "url": "https://www.straitstimes.com/world/whos-tedros-says-two-workers-killed-carrying-congo-relief-supplies",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-16",
+   "title": "スタンダードチャータード銀、デジタル銀行で障害",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Standard Chartered restores digital banking services in some countries after outage - Reuters",
+     "desc": "Standard Chartered restores digital banking services in some countries after outage Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Standard Chartered Suffers Widespread Digital Banking Outage - Bloomberg",
+     "desc": "Standard Chartered Suffers Widespread Digital Banking Outage Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQm9EMkp4Z19vRG44T2pyU1NYeFFGcTlWZ0ZTaTJrY29ZM1JpRkxublpyQjNWbjhFRkgzRnJsSE5sdy04bzBTRW5uY3NoWUdYQUgtM1FTTk5RRzc5bGNhdG1zWTMxMGthUmlxSGhTRVRmX1RVbE84MWhPX0pnMmdQVUdZNEl6ZF85eng0dVJTT1pZSDJXc1IwaXV0aHRnSWJuTTd3eHFHeThJN1ZYTFBmTw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "StanChart suffers digital outage while upgrading security systems - Financial Times",
+     "desc": "StanChart suffers digital outage while upgrading security systems Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU290eFA3OEo1Uzgxcy14dEE2bmlrQndkbE5xTEQwdndJUzM5UGtiRFNhYXdyNDBLS0JLd1dEWWlmUjNDLXk0RFJvejVFLUoxYzF2Qkh4eC15YUM4NmR1cHh1MHhKUk9SNUtzUjdPbk8zaDU0RVBNUFQxdzVjMDUyYVFUQkw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-15",
+   "title": "欧州、カリーニングラード封鎖の意図を否定",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+     "desc": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of Russia losing the Baltic Sea exclave in a phone call as Kremlin \"propaganda\".",
+     "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Europe has 'no intention' of blockading Kaliningrad, French FM says",
+     "desc": "\"We will not let the Kremlin rewrite history by trying to portray us as aggressive or belligerent countries. We are not, we want peace,\" Barrot said during a visit to Lithuania.",
+     "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-17",
+   "title": "南ア国営Transnet、サイバー事件で不可抗力宣言",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
+     "desc": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack - Bloomberg",
+     "desc": "South Africa’s Transnet Declares Force Majeure After Cyberattack Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObV96Q2NMOG9hODkwcFpFc0hZZlJzYVFmRDV4WUxER1IzMlQ0STFMc0ZnczZIQ0NrZTY3MXRFamd1UUJBc3RUYWdXMmY0VU9IOXdOOGVFSUwyZTV6OG81TVRLbHBKTlRxRmZweEdncTJxOFNINUZuN2hWenZMUE5LMDRoR0Z4ZnFEQ1V6elEtOXdQT1VxWjBka2JuOTFZVk1aNkdZbk9UTHRoamJBa2NtNENSMWZoZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-18",
+   "title": "米政府機がモスクワに寄航、事前発表なし",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US-registered government plane lands in Moscow without announced visit, flight data show",
+     "desc": "The plane, operated by the US Department of Justice, landed at the capital’s Vnukovo airport.",
+     "url": "https://www.straitstimes.com/world/europe/us-registered-government-plane-lands-in-moscow-without-announced-visit-flight-data-show",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US-registered government plane leaves Moscow after brief stop, flight data show - Reuters",
+     "desc": "US-registered government plane leaves Moscow after brief stop, flight data show Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-19",
+   "title": "EU外交トップ、クシュナー氏の対露認識に言及",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+     "desc": "BRUSSELS, Dec 6 - European Union foreign policy chief Kaja Kallas has said Jared Kushner, US President Donald Trump's son-in-law and Ukraine envoy, has \\\"taken in\\\" all of Russia's narratives.",
+     "url": "https://www.straitstimes.com/world/europe/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+     "desc": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-20",
+   "title": "ゼレンスキー氏、英国を訪問し首相と会談",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
+     "desc": "Ukrainian President Volodymyr Zelensky said on Sunday he was in the United Kingdom for a visit aimed at “strengthening” cooperation with London. Zelensky’s Facebook account posted a video of him disembarking a plane and embracing UK defence minister Wes Streeting, as well as greeting other officials. “We are working on strengthening our cooperation and preparing very important decisions,” the post said. The surprise visit comes as Kyiv and its European allies seek to apply further pressure on...",
+     "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine’s Zelensky arrives in Britain for talks with PM, meeting of Crimea Platform",
+     "desc": "Zelensky said the two sides were working to conclude a “drone deal” on exchanging technology and production know-how.",
+     "url": "https://www.straitstimes.com/world/europe/ukraines-zelenskiy-arrives-in-britain-for-talks-with-pm-meeting-of-crimea-platform",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-21",
+   "title": "ゼレンスキー氏、米の対ロシア政策の変更を求める",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 14,
+   "jpCoverage": "1/6",
+   "gap": -8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Who is boss?’ Zelensky questions Trump’s resolve on Putin",
+     "desc": "Zelensky urged Trump to change course in his approach to Russia, saying Russia's attacks on civilian infrastructure demanded stronger sanctions.",
+     "url": "https://www.straitstimes.com/world/europe/who-is-boss-zelensky-questions-trumps-resolve-on-putin",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine's Zelenskiy urges US to change tactics on Russia - Reuters",
+     "desc": "Ukraine's Zelenskiy urges US to change tactics on Russia Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "ゼレンスキー氏、米に不満 対ロシア融和で「和平見えず」(共同通信)",
+     "desc": "【キーウ共同】ウクライナのゼレンスキー大統領は、ロシアとの和平を仲介する米国がロシアに融和的な対応を続けているとして不満を表明した。5日公開の米メディア、ニュースマックスのインタビューで「どのように和",
+     "url": "https://news.yahoo.co.jp/articles/b69dba9ab93a64536dd6230ec44c2bf0c066a343?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-22",
+   "title": "CIA長官、ウクライナ戦争は冬中に終結せずと",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+     "desc": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran - AP News",
+     "desc": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-23",
+   "title": "CIA、イランの石油収入が年末までに途絶と",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran&#039;s oil exports will dry out by the end of the year, CIA says",
+     "desc": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says - Bloomberg",
+     "desc": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-24",
+   "title": "メキシコで選挙制度改正に反対デモ",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thousands take to Mexico's streets to protest electoral rules",
+     "desc": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections, scheduled for June 2027. The tensions follow corruption allegations and accusations that current rules favour the ruling party, Morena.",
+     "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thousands flood Mexico streets in protest over election rules",
+     "desc": "MEXICO CITY, Dec 6 - Thousands of demonstrators marched in Mexico City and dozens of cities nationwide on Sunday in a show of force against electoral rules they say favor the ruling Morena party, escalating a dispute over the country's election authority ahead of key 2027 elections.",
+     "url": "https://www.straitstimes.com/world/thousands-flood-mexico-streets-in-protest-over-election-rules",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-26",
+   "title": "ブラジル最高裁、ボルソナロ氏の減刑法を支持",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+     "desc": "Brazil’s Supreme Court on Sunday moved closer to upholding a law that would reduce prison sentences for former president Jair Bolsonaro and others convicted over the 2022 coup attempt. A majority of justices voted to uphold the constitutionality of the law, passed in 2025, which reduces sentences and expedites the transition to lighter prison regimes for those who sought to prevent left-wing President Luiz Inacio Lula da Silva’s inauguration after his victory over Bolsonaro in the October 2022...",
+     "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Majority of Brazil's top court backs law that could reduce ex-president Bolsonaro's prison term",
+     "desc": "RIO DE JANEIRO, Dec 6 - A majority of Brazil's Supreme Court has voted to uphold a law that paves the way for a reduction in the sentence of former President Jair Bolsonaro, convicted of plotting a coup after losing the 2022 election against current President Luiz Inacio Lula da Silva.",
+     "url": "https://www.straitstimes.com/world/majority-of-brazils-top-court-backs-law-that-could-reduce-ex-president-bolsonaros-prison-term",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-29",
+   "title": "米NSA、AI利用の暗号研究に制限を検討",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+     "desc": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg",
+     "desc": "Bitcoin Steadies After Reassurances Over AI Encryption Threats Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-30",
+   "title": "米F16墜落、別の米軍機による誤射と判明",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 16,
+   "jpCoverage": "1/6",
+   "gap": -10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+     "desc": "CENTCOM said the jet&#039;s pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft.\"",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.97,
+     "title": "墜落F16戦闘機、別の米軍機が誤って捕捉(共同通信)",
+     "desc": "【ワシントン共同】米中央軍は6日、ホルムズ海峡付近で墜落したF16戦闘機を巡り、別の米軍機が誤って標的として捕捉したため、操縦士が緊急脱出したとX（旧ツイッター）で発表した。",
+     "url": "https://news.yahoo.co.jp/articles/71f338bbc6f8a0329c225a3d92f908ec1ebbd7e3?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-35",
+   "title": "米株の23時間取引が始まる",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 16,
+   "jpCoverage": "2/6",
+   "gap": -13,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "What 23-Hour Trading on Wall Street Means for Investors in Asia - Bloomberg",
+     "desc": "What 23-Hour Trading on Wall Street Means for Investors in Asia Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "米国株式市場「23時間取引」がスタート 日本の日中も売買可能に",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD505BWVD5ULFA031M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "［社説］米国株23時間取引 東京市場はマネー争奪で後れを取るな - 日本経済新聞",
+     "desc": "［社説］米国株23時間取引 東京市場はマネー争奪で後れを取るな 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ec21FVDFPdzhFWGlaWTBWTFlEUjV4TnNoWVVnRHRiM0ZNeHk5WDdxMWFlalE3d1VPdkRDbkZuLXVETUZGV0t5SHZWX1BRcEFNSnpNLTJxUk5EZDRNcjdiMmVoa1NXa0JKcWxRVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-31",
+   "title": "前橋市の住宅街でクマ2人襲う、緊急銃猟で駆除",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 52,
+   "jpCoverage": "5/6",
+   "gap": -52,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.82,
+     "title": "前橋市「クマの行動、想定外」 静かな住宅街に響き渡った5発の銃声",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD63R8LVD6UTNB00KM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "クマ騒動、3週間で収束 「本当に怖かった」住民は驚き 群馬",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261206/k00/00m/310/162000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "母グマか、緊急銃猟で駆除 前橋市住宅街、２人襲われけが",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120600159&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "前橋市のクマ巡る対応 専門家指摘",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "群馬・前橋のクマ、緊急銃猟で駆除 地下水路から脱出し男女2人負傷 - 日本経済新聞",
+     "desc": "群馬・前橋のクマ、緊急銃猟で駆除 地下水路から脱出し男女2人負傷 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41b3ZHWkJIcnZIZWI5VkRRcnIyTDVYRmx6M1BuVW9jZHNYNUllbXp5UHM0ZGRrWXk1VEIwbFhtUnVUM2pkbEQ0b2liSjA5elRHNEF3S2doaTBUc0s5VTAzZWVyV2VLTTJnWnRMVg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-32",
+   "title": "滝川クリステルさんの車が事故、子と警備員けが",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 45,
+   "jpCoverage": "5/6",
+   "gap": -45,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "滝川クリステルさんの車が警備員と息子に衝突 港区のスーパー駐車場",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD6323NVD6UEFT00LM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "滝川クリステルさん、駐車場で交通事故 長男と警備員が負傷",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261206/k00/00m/040/147000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "滝川クリステルさんが人身事故 ６歳長男と警備員重軽傷―警視庁",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120600304&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.4,
+     "title": "妻が事故 小泉進次郎氏「おわび」",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605302?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "滝川クリステルさん運転の車が事故 6歳息子と50代男性がけが - 日本経済新聞",
+     "desc": "滝川クリステルさん運転の車が事故 6歳息子と50代男性がけが 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySFJrVk41QlZWeTc5OTZrZ3kyUVVjeEpOY0lPaWFXUzhVb3NuTTZfYWFtZ2paOGFMMU1tclRwQ0tRREdPZUFLeWRNeHpvT3RBTDhSSFJPV2JNRVh3SjdNR3ZnOHctaU5oZ0w2NQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-33",
+   "title": "福岡の駐輪場刺殺、49歳男を再逮捕へ",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 31,
+   "jpCoverage": "3/6",
+   "gap": -31,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "凶器は駐輪場のはさみか、刺し傷50カ所 強殺容疑で再逮捕へ 福岡",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD43SQCVD4TIPE00FM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "福岡刺殺事件 強盗殺人容疑で再逮捕へ 馬乗り、はさみで襲撃",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261206/k00/00m/040/097000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "【独自】管理人室の現金なくなる ４９歳男を強盗殺人容疑で再逮捕へ―駐輪場刺殺・福岡県警",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120700123&g=soc&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261207-34",
+   "title": "原爆ドーム世界遺産登録30年",
+   "firstSeen": "2026-12-07",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-07": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「弱者の恫喝だった」 元外交官が語る原爆ドーム世界遺産への道",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261203/k00/00m/040/089000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「人類共通の平和の記念碑」 募金で保存、困難乗り越え―原爆ドーム、７日で世界遺産３０年",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120600182&g=soc&m=rss",
+     "via": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-07",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-06T21:34:36.246Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 13,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "4dd0aaec89f1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "headline": "ZOZO、取引先1506社の口座情報など追加漏えいを発表",
+      "originalTitle": "ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 88,
+      "tier": "must",
+      "pubDate": "2026-12-04T11:17:16.000Z",
+      "body": null,
+      "summary": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。11月27日に発表した最大594万人分の注文情報の漏えいの可能性に続き、その後の調査で追加の流出が判明した。新たに漏えいした可能性がある情報は、取引先の会社名や屋号、住所、電話番号、ファクス番号など3324社分で、そのうち1506社は金融機関コード、口座番号、口座名義といったZOZOからの支払先情報も含む。\n\n取引先の氏名が最大2万8000人分、従業員の氏名と社員番号が最大3万8000人分漏えいした可能性がある。同社が問題を検知したのは10月21日で、セキュリティ監視システムの異常検知を受けて調査したところ、ZOZOTOWNの開発環境と本番環境、ファッションサイト「WEAR by ZOZO」の検証環境に対する不正アクセスが確認された。\n\nZOZOTOWNでは、攻撃者が開発環境にあったシステムの脆弱性（セキュリティ上の弱点）を悪用してデータベースの情報を閲覧・取得した。さらに管理用ページにもアクセスし、本番環境で利用しているクラウドサービスの認証情報を入手したうえで、本番環境のデータベースからも情報を盗み出していたという。WEAR by ZOZOでは、攻撃者が検証環境に不正にアクセスして会員情報を閲覧・取得していた。\n\n開発環境のデータベースには、過去の本番環境のデータを複製してシステム開発に活用していた。ITmedia NEWSの取材に対し、同社は顧客の氏名や連絡先はマスキング（伏せ字化）していたが、取引先や従業員の情報は対象外だったと説明した。同社は11月27日の発表で開発・検証環境のデータの取り扱いを見直す方針を示しており、今後は顧客に加えて取引先と従業員の情報も対象にして再発防止を目指すとしている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+          "date": "2026-12-04",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "6d472b655c7b",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "headline": "109シネマズ、会員約170万件の情報漏えいの可能性 8、9日全劇場休館",
+      "originalTitle": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 84,
+      "tier": "must",
+      "pubDate": "2026-12-06T20:00:00.000Z",
+      "body": null,
+      "summary": "東急レクリエーションは12月5日、映画館チェーン「109シネマズ」のシネマポイントカード会員の情報約170万件（パスワード情報を含む）が外部に漏えいした可能性が高いと発表した。漏えいした可能性があるのは、会員番号、ログインID、氏名、生年月日、性別、住所、電話番号、メールアドレス、パスワードである。パスワードの暗号化やハッシュ化（元の文字列に戻せない形への変換）の有無は明らかにしていない。クレジットカード情報とその他の決済情報は含まれないとしている。\n\n同社は12月1日未明、公式Webサイトへの第三者による不正アクセスを検知し、チケット販売ページを含む全てのWebサービスを停止した。2日と3日は当日上映分のチケットを劇場窓口と自動券売機のみで販売し、4日から6日の上映分は全ての窓口で新規チケットの販売を停止した。7日は一部の上映を除き休館すると発表し、8日と9日は全劇場・すべての上映を止める。\n\n2日には、一部のWebキャンペーンに応募した顧客の個人情報最大9万1364件が漏えいした可能性があると発表しており、今回の会員情報の漏えいの可能性はこれとは別に判明したものである。影響範囲の調査とシステムの安全性確認・復旧に時間がかかるとしている。10日以降の営業とチケット販売は、方針が決まり次第告知するという。同社は外部専門機関の協力のもと、事実関係の確認と原因究明を進めている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+          "date": "2026-12-06",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "9f1ee723c778",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "headline": "Alibaba Cloud、Apache 2.0で新AIモデル「Qwen4-35B-A3B」を公開",
+      "originalTitle": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 78,
+      "tier": "must",
+      "pubDate": "2026-12-04T07:36:58.000Z",
+      "body": null,
+      "summary": "中国のAlibaba Cloudは12月4日（現地時間）、新たなAIモデル「Qwen4-35B-A3B」の重み（学習済みのパラメータの値）をApache 2.0ライセンスで公開した。同社は、性能が同社の「Qwen3.8-27B」を上回り、約3倍のサイズの「Qwen3.8-Flash-Next」と同等だとうたっている。Apache 2.0はオープンソースで用いられるライセンスの一つである。\n\nAlibaba Cloudは11月に「Qwen4」シリーズを発表し、フラグシップモデルとして「Qwen4-Max」のプレビュー版を同社サービス上で提供していた。Qwen4-35B-A3Bは同シリーズ第2弾のモデルとなる。同社はシリーズの特徴として、エージェント（AIが目標に向けて複数の作業を自律的に行う仕組み）として長時間稼働する性能やトークン（AIが文章を処理する単位）効率の向上を挙げている。本モデルも専門的なタスクにおけるエージェント性能や長文ドキュメントの分析で優れるとしている。\n\n同社が公開したベンチマークスコアでは、コーディングやナレッジワークにおいて約3倍のサイズのQwen3.8-Flash-Nextに匹敵する性能を示したという。一方、モデルの性能評価を手掛ける米Artificial Analysisは、Alibaba Cloudのベンチマークの総合指標で、Qwen4-35B-A3Bが1500億パラメータ（モデルの学習で調整される数値）未満のモデルで最も高い25ポイントだと評価した。ただし、同社が同等とうたうQwen3.8-Flash-Next（28ポイント）より3ポイント低いとしている。\n\nAPIでの利用価格は、100万トークン当たり入力0.06ドル、出力0.36ドルである。Qwen3.8-27B（入力0.5ドル、出力3ドル）より安いことから、Artificial Analysisはタスク当たりのコストがQwen3.8-27Bの約6分の1だと評価している。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+          "date": "2026-12-04",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "3a60597f214b",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "headline": "Chromeが2027年3月からP-256のCA証明書を信頼せず警告へ",
+      "originalTitle": "Chrome will stop trusting popular HTTPS certificates in March",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "it",
+      "score": 77,
+      "tier": "should",
+      "pubDate": "2026-12-04T20:09:20.000Z",
+      "body": null,
+      "summary": "Googleは、同社のブラウザChromeが2027年3月15日以降、ECDSA P-256と呼ばれる暗号方式を使った認証局（CA）の鍵を信頼しなくなると発表した。この日以降も、証明書チェーンにP-256のCAを含むHTTPS通信のサイトを開くと、Chromeが利用者にリスクを知らせる全画面の警告を表示する。ただし、実際のリスクの大きさはまだ明確ではないとしている。\n\nGoogleは、P-256を使う認証局に対し、新しい鍵の発行作業をただちに始めるよう求めている。推奨されているのは、米国家安全保障局が定めた暗号基準「CNSA 1.0」に準拠した方式である。記事によると、2026年11月に発行された新規TLS証明書の27.5％が、P-256の鍵を使う発行元CAによって直接署名されていたと推計されており、移行は大きな作業になるとみられている。Googleは、P-256に依存するすべての発行元に連絡し、変更を周知したという。\n\nGoogleは別途、Webサイト運営者に対しても、自社のサーバー鍵をECDSA P-256から移行するよう強く促している。また、ハイブリッド方式のML-KEM鍵合意の利用を提案しており、これにより将来の攻撃からサイトの通信を守れるとしている。今後の証明書チェーンについては、Googleは2月に支持を表明した「Merkle Tree Certificates（MTC）」への移行を進めている。MTCは、ツリーのルートの値を信頼の基点とする方式である。\n\n背景として、米国の連邦政府機関が耐量子暗号（ポスト量子暗号）への早期移行を公に求めている点が挙げられている。記事は、高性能な量子コンピューターが将来、Webを支える暗号を破る可能性があるとの見方を専門家が長く示してきたと伝えている。一方で、現時点で量子コンピューターはそこまで至っていないとされ、AI研究所が従来の暗号を回避する手法を見つけたのではないかという憶測も広がっているという。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "date": "2026-12-04",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "5ef26c85a07f",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+      "headline": "LINEヤフー、Yahoo!メールなど9アプリで利用者情報を外部送信",
+      "originalTitle": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 76,
+      "tier": "should",
+      "pubDate": "2026-12-06T20:00:00.000Z",
+      "body": null,
+      "summary": "LINEヤフーは12月4日、iPhone／iPad版「Yahoo!メール」アプリのウィジェット経由で開封されたメールの情報が、利用者の端末から外部の広告効果測定サービスに送信されていたケースがあったと発表した。さらに「Yahoo!メール」「Yahoo! JAPAN」など9アプリでは、一定の条件下で、メールアドレスや電話番号などを含むトークン情報が同じサービスに送信されていたという。原因は設定上の不備であり、不正アクセスによるものではないと説明している。社内の自主点検で判明し、設定変更や修正版の配信によって送信を止めたとしている。\n\nウィジェット問題の対象は、2021年2月から2026年10月までの約5年8カ月間にiPhone／iPad版でウィジェット機能を使った利用者で、他社メールアカウントをYahoo!メールアプリで使っていた人も含まれる。ホーム画面またはロック画面のウィジェットからメールをタップすると、受信メールの件名、メッセージID、送信者の表示名とメールアドレス、受信者の識別情報（Yahoo! JAPAN IDやメールアドレス）が送信されていたという。送信内容はアプリの利用状況によって異なる。\n\nトークン情報の外部送信は、「Yahoo! JAPAN」「Yahoo!天気」「Yahoo!ニュース」「Yahoo!フリマ」「Yahoo!マップ」「Yahoo!メール」「Yahoo!オークション」「スポーツナビ」「スポナビ野球速報」の9アプリで確認された。期間はアプリにより異なり、最長で2019年10月から2026年10月までの約7年間に及ぶ。Yahoo! JAPAN IDでログインした状態で、外部のリンクやボタンから各アプリに遷移した際、ログイン状態を保つためのトークン情報が広告効果測定サービスに送られていた。トークンは5分間で無効になるという。\n\n送信先の企業は、情報を受信後最長14日間保管してから削除したとしており、同社内での利用や第三者への共有などの二次被害は確認されていないという。影響を受けた利用者には順次個別に通知しており、個別通知が難しい場合は今回の公表で代えるとしている。LINEヤフーは、不審なメールやメッセージが届いた際にはリンクを開かず、個人情報を入力しないよう呼びかけている。影響を受けた利用者数や、送信先サービスの名称は明らかにされていない。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+          "date": "2026-12-06",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "99bbdb6c3c7d",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+      "headline": "YouTube、完全AI生成楽曲を収益分配の対象外に 歌声模倣の検出ツールも",
+      "originalTitle": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 72,
+      "tier": "should",
+      "pubDate": "2026-12-05T00:29:59.000Z",
+      "body": null,
+      "summary": "YouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中で人間のアーティストを守るための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声を模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信そのものは禁止せず、収益分配やおすすめ表示などで扱いを分けるとしている。\n\n収益分配の変更により、利用者が支払うサブスクリプション料金のうち人間のアーティストに還元される分を増やすという。この変更は既に段階的に導入されているが、具体的なスケジュールや対象地域は明らかにされていない。歌声の検出ツールは、取り組みに参加するアーティストとその代理人向けに提供される。YouTube上のコンテンツを自動的にスキャンし、歌声を模倣したものを検出する。見つかった場合、アーティストは削除を申請するか、そのまま残すかを選べる。YouTubeは、歌声を対象とする検出技術は業界初だとしている。\n\nおすすめ表示では、人間のアーティストによる質の高い楽曲を優先し、低品質なAI生成楽曲の拡散を抑える。既存のスパム対策の仕組みを音楽のおすすめ表示にも活用する。AIが制作で大きな役割を果たした楽曲には、YouTubeとYouTube Musicでラベルを表示するようになった。YouTube Musicでは10月からラベル表示を始めていた。ユニバーサル・ミュージックのマイケル・ナッシュCDO（最高デジタル責任者）は、完全AI生成楽曲を収益分配の対象から外す措置を「非常に意味のある一歩」と評価したという。\n\n親会社のGoogleは音楽生成AI「Lyria」を提供しており、2月には「Lyria 3」を「Gemini」アプリに搭載、3月には最長3分の楽曲を生成できる「Lyria 3 Pro」を発表している。今回の発表ではLyriaには触れていない。競合各社も対応を進めており、Spotifyは2025年9月に過去12カ月間で7500万曲以上のスパム楽曲を削除したと発表し、2026年4月には実在するアーティストを示す認証バッジを導入した。TIDALは11月、12月9日から完全AI生成と判断した楽曲の受け付けを停止し、配信済みの楽曲も削除すると発表した。同社によると、過去90日間に納品された楽曲の43％が完全AI生成と判定されたという。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+          "date": "2026-12-05",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "de9e873ad996",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "headline": "AppleがAIエージェント搭載アプリの新構想を検討か、Bloomberg報道",
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 65,
+      "tier": "should",
+      "pubDate": "2026-12-06T19:11:59.000Z",
+      "body": null,
+      "summary": "The Vergeは、Bloombergのマーク・ガーマン記者の報道を紹介している。Appleは音声アシスタントのSiriを、利用者に代わって作業を実行するAIエージェント型のチャットボットに作り替える取り組みを進めており、サードパーティ製サービスとの連携も目指している。サードパーティ拡張機能はApp Storeに専用の区画を設けるとの見方があったが、ガーマン記者は、Appleが独自のAIエージェントを組み込んだアプリをまとめて提供し、Siriがそれに接続できるようにする可能性を示唆している。\n\nこの方式なら、成功してきたApp Storeのモデルを完全に捨てずにAI時代へ対応できるとされる。ただしガーマン記者は、それだけでは競合に追いつくには不十分かもしれないとし、これを「旧来型のソフトウェアの手法」と呼んでいる。\n\nガーマン記者は、家庭向けとされるHomeViewを例に挙げ、Appleが先進性に欠けていると指摘している。HomeViewがAIエージェントを中心に作られていれば、一日を通じて役立つ情報を先回りして伝え、周囲の状況を感知しながら利用者に代わって用事を片付ける自律的な家庭の管理役になり得たという。しかし実際のOSは、iOS、tvOS、CarPlayを組み合わせたもので、アプリやウィジェットを並べたホーム画面やiPhoneに似たタッチ操作の画面が中心になっていると述べている。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "date": "2026-12-06",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "1d0781313883",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "headline": "衛星の超低軌道（VLEO）で大気を推進剤に使う推進機の開発競争が進む",
+      "originalTitle": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "science",
+      "score": 63,
+      "tier": "should",
+      "pubDate": "2026-12-04T10:00:00.000Z",
+      "body": null,
+      "summary": "超低軌道（VLEO）は、地表から約400キロメートル上空から100キロメートルまでの、低軌道（LEO）のうち最も低い領域である。周辺は混雑が少なく、地表に近いことで高速な通信網や鮮明な地表画像につながるとして、利用を広げたい企業が増えている。ただ、大気による抵抗（大気抵抗）が大きな課題で、抵抗を受けた衛星は次第に高度を下げ、大気圏で燃え尽きてしまう。\n\n現在、従来型の推進機で数百機の衛星がVLEOにとどまっているが、燃料が尽きれば運用は終わる。米国防高等研究計画局（DARPA）のマイケル・マルクイーン氏が率いる「Otter」計画は、周囲の大気を推進剤として使う空気吸い込み型の電気推進エンジンの開発と実証を目指し、衛星がVLEOで無期限に運用できるようにすることを狙っている。一般的な衛星が使うイオンエンジン（ホール効果スラスタ）は、キセノンなどの推進剤をイオン化して電気的に加速させる仕組みで、推力はわずかだが長期間作動できる。ただし推進剤の補給が必要になる。\n\n空気を推進剤とする方式は、窒素と酸素を使うため推進剤の供給が無制限になる。電力あたりの推力はキセノンより小さいが、RALのアンディ・ヴィック氏は、太陽電池が故障するまで上空に留まれると述べている。ただし大気を取り込む機構は空気抵抗も増やすため、抵抗を上回る十分な効率の推進機を作ることが最大の課題だとマルクイーン氏は話す。\n\n開発はDARPAの計画だけではない。Otterでは、米Redwire（フロリダ州）がDARPAの契約で900ポンドの小型衛星「SabreSat」を開発し、試験打ち上げを2027年、長期飛行を2028年に予定している。スペインのKreios Spaceは2021年創業の新興企業で、NATOイノベーション基金から900万ドルの投資を受け、今年打ち上げの認可を得たと説明している。インドのBellatrixは2028年の打ち上げを計画しており、中国も今年VLEOを国家的な科学的優先事項に指定したという。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+          "date": "2026-12-04",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "b8e96b092294",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "headline": "AirTrunk、日本のデータセンターに約3兆円投資 地方にも新拠点",
+      "originalTitle": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "it",
+      "score": 62,
+      "tier": "should",
+      "pubDate": "2026-12-04T04:30:00.000Z",
+      "body": null,
+      "summary": "オーストラリアのデータセンター事業者AirTrunkは12月4日、日本国内のデータセンター開発に約200億ドル（約3兆円）を投じると発表した。首都圏と大阪、地方に新拠点を整備し、クラウドやAIインフラの需要を取り込む狙いだという。同社は、クラウドやAI向けの大規模データセンターを展開する事業者（ハイパースケーラー）で、2017年から日本で事業を展開し、東京都内、千葉県印西市、大阪府などで運営している。ロビン・クーダ創業者兼CEOは、日本を長期的に重要な市場と位置付けている。\n\n今回の投資は、同社が掲げる約300億ドル（約4兆5000億円）の対日投資計画の一環である。新規開発分を含めると国内の拠点は7カ所以上になり、電力容量は合計1.4ギガワットになる見通しだ。日本データセンター協会の計算を基にすると、これは一般家庭の約46万世帯分に相当するという。内訳は、東京圏キャンパスが約100億ドル（約1.5兆円）で電力容量360メガワット以上、大阪キャンパスが約40億ドル（約6000億円）で130メガワット以上、地方は初期フェーズとして約60億ドル（約9000億円）で約400メガワットを予定している。\n\n東京と大阪のキャンパスは計画段階で、顧客への提供は2029年以降を見込んでいる。地方の具体的な立地は、パートナーが決まり次第発表するとしている。政府は、地方の再生可能エネルギーや原子力などの脱炭素電源を生かして脱炭素と経済成長の両立を目指す「GX（グリーントランスフォーメーション）戦略」に基づき、データセンターの地方分散を掲げており、AirTrunkはこの方針に応える姿勢だ。経済産業省は9地域（北海道、秋田県、宮城県、栃木県、茨城県、富山県、香川県、福岡県、鹿児島県）を「GX戦略地域」として挙げており、同社はこのいずれかで開発に乗り出すとみられると伝えている。\n\nAirTrunkは新設により、建設関連で数千人規模、運用人材で数百人規模の雇用が生まれるとしている。一方で、データセンター建設については自然環境や地域住民への負担を懸念する声もある。これに対し、同社の松下典弘日本代表は、早い段階から地域の声に耳を傾け、立地ごとの影響を透明性をもって伝えるとともに、共有資源を責任をもって管理すると説明している。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+          "date": "2026-12-04",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5"
+    },
+    {
+      "id": "e60bd22b534c",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "headline": "US official: China tested a new kind of space weapon nobody else has",
+      "originalTitle": "US official: China tested a new kind of space weapon nobody else has",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 37,
+      "tier": "should",
+      "pubDate": "2026-12-05T20:24:32.000Z",
+      "body": null,
+      "summary": null,
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "date": "2026-12-05",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": null
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "ITmedia NEWS",
+      "ITmedia AI+",
+      "Ars Technica",
+      "The Verge",
+      "MIT Technology Review"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った1件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 10,
+      "essays": 0,
+      "chars": 7396
+    },
+    "text": "候補77件から10件を掲載。本文が取れず不採用0件。"
+  }
+}
