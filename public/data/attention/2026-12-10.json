@@ -1,0 +1,2726 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-09T21:27:28.582Z",
+ "measured": {
+  "world": 16,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "euronews",
+   "name": "Euronews",
+   "error": "HTTP 406"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261209-01",
+   "title": "極右AfD、独東部州で州政権発足",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 46,
+    "2026-12-10": 36
+   },
+   "peak": 46,
+   "worldScore": 36,
+   "worldCoverage": "10/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 28,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+     "desc": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Why has the far-right won power in Germany?",
+     "desc": "AfD to govern eastern state after voters reject centrist parties.",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.97,
+     "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+     "desc": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "AfD takes power in Saxony-Anhalt",
+     "desc": "A first for Germany: Ulrich Siegmund has become the first #AfD premier of the eastern state of #SaxonyAnhalt. Marcus Böick tells #F24Spotlight how Germany’s political centre is losing ground while parties on the margins gain.",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.38,
+     "title": "A far-right party will lead a German state for the first time since the Nazi era",
+     "desc": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Far-right party to govern German state for first time since Second World War",
+     "desc": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis.",
+     "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Germany&#039;s far-right AfD wins state leadership post for first time",
+     "desc": "For the first time since WWII, a German state will have a far-right leader, as the AfD&#039;s Ulrich Siegmund secures the Saxony-Anhalt premiership.",
+     "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Germany's political mainstream prepares for life with the AfD",
+     "desc": "BERLIN, Dec 9 - Germany's rattled political mainstream on Wednesday was left weighing how to respond to the historic appointment of a far-right government in the eastern state of Saxony-Anhalt, in what Chancellor Friedrich Merz called \\\"a turning point for our country\\\".",
+     "url": "https://www.straitstimes.com/world/europe/germanys-political-mainstream-prepares-for-life-with-the-afd",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis - AP News",
+     "desc": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHB6OGRoa19aTjQyWEVsTjJNTVNuYzlEd1Vjd0pmUG0tX2d1NXFKZnQtWm8tSTh3cDF1c3RRR0Z6RmhqQmx6VVlfLWhxZVdHVHlsMExJdWlDeDJEc1pQVFRuUUZqeGlNNHRydS14dmRoOS00SzZqLU54dTBhdWxSQm9ZX0hZeGxZd2pZd25UVDNZVUtzeEJFc2szSGxHdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt - Financial Times",
+     "desc": "‘More Bismarck, less Hitler’: How AfD plans to govern in Saxony-Anhalt Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWJTdFNlYlZYcW95TmhyTTEzSHhXMUdZSWVFVk9lMlowdFhGZ0Q3QmdlSFVIN3F6U1FYLTVSZ1VCMUhBSGR4aE8xYmZfMU5JY0F1a2lJZ3BTb2F5Rm1FNl83RWRsSXhfSTdPZ0JCM0IyNTJZZG14RHE3dklFVEhPeUNnQjk?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "戦後ドイツ「防火壁」揺らぐ 極右AfDの州首相誕生、他党から造反 - 日本経済新聞",
+     "desc": "戦後ドイツ「防火壁」揺らぐ 極右AfDの州首相誕生、他党から造反 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbVZfZWx2ZTd4RUsyeFYzU0RORndBVVFNdU43SzhtSGI1VExDdFkzdzZ4YU10N2t4ekxsNnI2d2c2YzdOcHJ0V0E3dnozMzhzSkE1aWZUZWZqNXBWSmUwZkNwemNiaTUyVDEtOQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-06",
+   "title": "フーシ派、リヤドの高層ビルを無人機で攻撃",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 33
+   },
+   "peak": 33,
+   "worldScore": 33,
+   "worldCoverage": "9/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 33,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "desc": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+     "desc": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+     "desc": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+     "desc": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
+     "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+     "desc": "As Houthi strikes on Saudi Arabia intensify, misleading videos are spreading widely on social media, with some even making their way into international news coverage. From AI-generated footage of Riyadh’s Al Faisaliah Tower on fire to recycled images of a market explosion and video game footage of a plane crash, misleading images are being used to both exaggerate and downplay the damage caused by the attacks. FRANCE 24’s Vedika Bahl examines the viral claims in this edition of Truth or Fake.",
+     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.84,
+     "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+     "desc": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthi attack on Riyadh&#039;s Kingdom Tower wounds 13",
+     "desc": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news - AP News",
+     "desc": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news AP News",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13 - Financial Times",
+     "desc": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13 Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmF3bFd6UTJPdHVmRGpwRFBRUUU5NjJWcXFWUzJfTDVPYTVleWRZbHB4bVEwa2R2Ujl4bFUwcjRROG9TZmJyVzlZUll2LV9TbF9hY2R5M2ZiX2hYcDJaMm5JVmQwY1ZzY3J3Um9SV2NBdERzZXdYNUU3TGtpUmcydWVoMHo?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261123-18",
+   "title": "アイゼンコット氏、超正統派政党と連立合意",
+   "firstSeen": "2026-11-23",
+   "daysSeen": 9,
+   "history": {
+    "2026-11-23": 8,
+    "2026-11-30": 50,
+    "2026-12-01": 13,
+    "2026-12-02": 15,
+    "2026-12-03": 14,
+    "2026-12-04": 18,
+    "2026-12-07": 47,
+    "2026-12-09": 18,
+    "2026-12-10": 30
+   },
+   "peak": 50,
+   "worldScore": 30,
+   "worldCoverage": "7/16",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": 13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "desc": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+     "desc": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+     "desc": "Israel's ​ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition deal on Wednesday with an ultra-Orthodox Jewish party to join his emerging government. France 24's Noga Tarnopolsky has the latest.",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
+     "desc": "Israeli opposition leader Gadi Eisenkot struck a deal with an ultra-Orthodox party that significantly increases the odds that his bid to become prime minister succeeds. Eisenkot plans to ask the country’s parliament to approve his proposed government on Thursday, a bid that, if successful, would mean he replaces Benjamin Netanyahu as the country’s leader. For weeks, Eisenkot had courted United Torah Judaism and its seven parliamentary seats. A long-time ally of Netanyahu, the party agreed on...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.9,
+     "title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+     "desc": "Israel's Gadi Eisenkot has sealed a coalition deal with United Torah Judaism (UTJ) for the alliance to join his emerging government, his Yashar party has said.",
+     "url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu - Reuters",
+     "desc": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Gadi Eisenkot strikes vital coalition deal - Financial Times",
+     "desc": "Israel’s Gadi Eisenkot strikes vital coalition deal Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkcyV0FnYmQ5V3ltWHRUWlJxZ3hTLXlXelBTb1ZoQ2R2VjkxQXRBdW5xazhLblUyRXNNUzFNOGo3QmtsQ1U5RE1tVkQyR1VINFAyYnd2V1pESklHQmd4MjQyY01JMGVlYTN0V19IbmJvOWF4OF92YUJoM0xzMmhPSk5WcEE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イスラエル、１０日に新政権信任投票 ネタニヤフ氏退陣の可能性",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120900296&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イスラエル国会、10日にアイゼンコット新政権の信任投票 超正統派も連立合意 - 日本経済新聞",
+     "desc": "イスラエル国会、10日にアイゼンコット新政権の信任投票 超正統派も連立合意 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55R1VQWmI4WGVKRHBsVXZyVmZhaFdKbGdqTTJzZ2J0bGh6TTAteGx1ZnczbXZpS0lMcDBqTEhyU3M5N2pBakNCdlI2dUdfbmFoR0dBT3ZCeFlnc3dEZHB1dzlDWHpRMzY2aG9WWg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-04",
+   "title": "イラン、燃料不足で政府機関を閉鎖",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 28
+   },
+   "peak": 28,
+   "worldScore": 28,
+   "worldCoverage": "7/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 28,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Iran in public shutdown over flu outbreak and gas shortages",
+     "desc": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+     "desc": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+     "desc": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country, the US has championed it as a sign their sanctions and blockade against Iran are working.",
+     "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran shuts government to conserve fuel as war strains energy supplies",
+     "desc": "Iran declared a one-day government shutdown on Wednesday to conserve fuel as the Middle East war strains energy supplies, with US officials claiming Tehran had been brought “to the brink” by American economic pressure. The impromptu public holiday, which was also imposed in previous winters, comes after Iranian officials warned of substantial natural gas shortfalls in the sanctions-hit nation, which has long suffered shortages despite being a major producer. The United States has been waging...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Iran government shutdown over 'gas shortage and flu outbreak'",
+     "desc": "Iran closed all its government buildings and schools over what officials said was due to a flu outbreak and heating gas shortages.",
+     "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran orders nationwide shutdown to save energy amid fuel shortages",
+     "desc": "Iran ordered a nationwide shutdown in an effort to conserve gas, as a U.S. naval blockade and sanctions hit its economy.",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran May Extend Office Closures Until Dec. 21 to Conserve Energy - Bloomberg",
+     "desc": "Iran May Extend Office Closures Until Dec. 21 to Conserve Energy Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPczZzZ3E0WXJOeWZ0QTk0WEVySXhraXI3aTRuWWFzYXNrQ2dmZHhLeFdoRE5qTVNCMFI4ekZybmVxZWdNbGJ0YXpIbzh4UG9TVF9MZnkwa0xsa0J6T01CMDZpWFFha29JVWNjcEdPZmZVZ2kyZTZJQkx4M1Y4ME03Z1RORzVaZzBETWhFUEU2U0VYUzFJcFRTclFvTjREeG5YREk5cXZ3MDVPSnJzOWV5XzdSZHc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-04",
+   "title": "Megaspeed関連、Nvidia製AI半導体の密輸を起訴",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 40,
+    "2026-12-10": 28
+   },
+   "peak": 40,
+   "worldScore": 28,
+   "worldCoverage": "8/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 28,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "desc": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+     "desc": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+     "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
+     "desc": "Megaspeed said on Wednesday that it never authorised Chinese businessman ⁠Shuwei Shao, whom the ⁠US Justice Department has accused of ⁠working with the Singaporean firm to divert Nvidia technology to China, to act on its behalf in any capacity. Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm, Megaspeed said, adding that Shao is ‌not, and has never been, an employee of the company. The DOJ on Tuesday alleged that Megaspeed facilitated the...",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Three charged with conspiring to divert Nvidia technology to China",
+     "desc": "Three people, including one believed to have business links to the Chinese military, have been charged with ​conspiring ⁠to ⁠divert Nvidia chips to China, the US justice department has said.",
+     "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Executive charged with diverting Nvidia tech to China",
+     "desc": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Megaspeed says it never authorized Chinese businessman Shuwei Shao to act on its behalf - Reuters",
+     "desc": "Megaspeed says it never authorized Chinese businessman Shuwei Shao to act on its behalf Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOENWeV8yUW8zaVpZMDN6TFBZRXZIYXVNNTFhWHVtaVR5OUF3enN6Xzhnb3dOM2NodmhHcjZZRlJHeWU3LW1WZXhUakRWazVTVHo4cmlNbm5LcWpTMERyc0dnTmxvbFVkUktpakwtRHVTMWt6eVFONmxZYk9OaUNzRnlKSzg1NHdCaVZOQzIzTE1FMVl5MTJnamNoLTlqYjRYNnNCS0ZXajNmMGZza2tmNXJ2clNKTTg1cmw2Vg?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
+     "desc": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Megaspeed Says It Never Authorized Sam Shao to Act on Its Behalf - Bloomberg",
+     "desc": "Megaspeed Says It Never Authorized Sam Shao to Act on Its Behalf Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3hXenp2Z25CdnpFcFpjMnYyZVU3c3JkUnNQQWlDb0hsOXQ2aDV4dDA4ZFdRMzhGeXY1LTZ6RVlCNzNhMzVaRDdaSWhTVnpqSU00Vjc4T1RtZjNMX1NMUWpqSUN4LUhiUzlzUnUxNU1CeXVmLWZwZkNNUzQ4RjR6REw2WFo2dHVsQWlIQnROLUs2VEdVMFNlZGM3MTZEc29GTGQ4SDZrbkVPUG8xSU81NGJDNWl5dw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-07",
+   "title": "テイト氏、英で新たな性犯罪容疑で起訴",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 22
+   },
+   "peak": 22,
+   "worldScore": 22,
+   "worldCoverage": "7/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 22,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+     "desc": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.56,
+     "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+     "desc": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+     "desc": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate faces 42 counts in the UK including for rape, prostitution and extreme pornography.",
+     "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Andrew Tate charged in UK with 4 new counts of sexual activity with girl, 15",
+     "desc": "British prosecutors charged social media manosphere influencer Andrew Tate on Wednesday with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and sex-trafficking charges he already faces in the UK. The Crown Prosecution Service said the new counts were over offences alleged to have taken place in 2012. Andrew Tate and his brother Tristan are in jail in Miami, fighting extradition to Britain to face charges of sex and violence. In addition to the four new...",
+     "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Andrew Tate charged with sexual activity with 15-year-old girl",
+     "desc": "British police charged Andrew Tate with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and sex trafficking charges he already faces.",
+     "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK prosecutors charge influencer Andrew Tate with sexual acts with underage girl",
+     "desc": "Tate already faced 42 criminal charges in Britain, including 10 counts of rape.",
+     "url": "https://www.straitstimes.com/world/europe/andrew-tate-faces-further-sex-offence-charges-in-uk-prosecutors-say",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Andrew Tate faces further sex offence charges in UK, prosecutors say - Reuters",
+     "desc": "Andrew Tate faces further sex offence charges in UK, prosecutors say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHEwaVdTYUdvVXJva29nWUpTOFZfOWpRQ1ZDUExMbWxqejNzR1pkZlB3bzZyUWxtV21VdFd1T0VRM25sbjFnaGVxSDNGcGNyaU5hVVFCVWVQb3dJbXhtLU4zcWUwUngtRnRKUTRpUXo0QzYzOG5vM2swTUNOV1pmbTh4Y2lLTHhqQkpzQjBHaEdqVjQ0Tm1VN09iNzdNN2h3ZDlOclNB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-26",
+   "title": "FRB、0.25%利上げ 来年も2回の利上げ見通し",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "6/16",
+   "jpScore": 58,
+   "jpCoverage": "6/6",
+   "gap": -38,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Federal Reserve raises interest rates in final meeting of the year",
+     "desc": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+     "desc": "The US Federal Reserve increased interest rates ⁠by a quarter of a percentage point on Wednesday and signalled borrowing costs will rise further in 2027, as US central bank policymakers ignored President Donald Trump’s call for a rate cut and pressed ahead with efforts to bring down persistently high inflation. The hike, which pushed the central bank’s overnight interest rate to the 4.00 per cent to 4.25 per cent range, was approved unanimously by a central bank united in the need for higher...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Live: ASX set to slip after US central bank hikes rates",
+     "desc": "The US Federal Reserve has voted to increase interest rates in the world's largest economy for the second time this year, flagging two more rate hikes in 2027. Follow live.",
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fed policymakers see two more rate hikes in 2027, forecasts show - Reuters",
+     "desc": "Fed policymakers see two more rate hikes in 2027, forecasts show Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - AP News",
+     "desc": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming AP News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027 - Bloomberg",
+     "desc": "Fed Raises Rates, Projects Two Additional Hikes in 2027 Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "FRB、政策金利を0.25%幅引き上げ 9月会合に続き今年2回目",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD953B1VD9UHBI006M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "FRB、0.25％利上げ 3カ月ぶり インフレ勢い収まらず",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/020/053000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "米ＦＲＢ、２会合ぶり利上げ 来年は２回上げ想定―インフレ抑制に全力",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121000187&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.48,
+     "title": "【速報】米FRBが政策金利を0.25％引き上げ 来年は2回分の利上げ見通し(テレビ朝日系（ANN）)",
+     "desc": "アメリカのFRB＝連邦準備制度理事会は政策金利を0.25％引き上げることを全会一致で決めました。 FRBは9日、中東情勢に伴うエネルギー価格の高止まりなどを受けて、インフレ再加速への警戒感が強まる中政",
+     "url": "https://news.yahoo.co.jp/articles/dd93ceddd44a17f994c4d25e36c565a7d1e6c17b?source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "米FRBが0.25%利上げ 今年2回目",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "FRB、2会合ぶり0.25%利上げ インフレ抑止へ27年も2〜3回見通し - 日本経済新聞",
+     "desc": "FRB、2会合ぶり0.25%利上げ インフレ抑止へ27年も2〜3回見通し 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rY2NrNVlLdDk2T0IxNmtFYUprWC1kNUd2NjVuRWliZEZCUDRla2dBMzkxbk5EeFQ2Y0FLaVFVYWMzNkFJYmZRVmJva0wxYThzdktkSlVyWEpkaTJhMlNzbnNMNEZIU0N4bThqdA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-05",
+   "title": "ダイアナ妃の「復讐のドレス」、競売で落札",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 18
+   },
+   "peak": 18,
+   "worldScore": 18,
+   "worldCoverage": "5/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 18,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+     "desc": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Princess Diana’s iconic ‘revenge dress’ sells for US$7.2 million at auction",
+     "desc": "Princess Diana’s striking “revenge dress” has sold at auction for nearly US$7.2 million. The little black dress was worn by the late Princess of Wales on the day her estranged husband publicly admitted adultery in 1994. It has sparked global fascination ever since, even nearly 30 years after her death. The garment was auctioned at Sotheby’s in New York on Wednesday. The dress sold for a US$5.8 million high bid, but the total was closer to US$7.2 million with auction fees. The buyer was not...",
+     "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Princess Diana&#039;s iconic \"revenge dress\" sold for nearly $7.2 million",
+     "desc": "Video shared​ by Sotheby&#039;s New York shows the auction audience bursting into applause as Princess Diana&#039;s \"revenge dress\" was sold.",
+     "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Diana’s ‘revenge dress’ sells for record US$7.2 million at New York auction",
+     "desc": "The final sale price far surpassed the US$150,000 to US$300,000 expected by auction house Sotheby’s.",
+     "url": "https://www.straitstimes.com/world/europe/dianas-revenge-dress-sells-for-us5-8-million-at-new-york-auction",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction - Reuters",
+     "desc": "Princess Diana's 'revenge' dress sells for record $7.2 million at auction Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-20",
+   "title": "ウールワースなど豪企業、サイバー攻撃相次ぐ",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 8,
+    "2026-12-10": 17
+   },
+   "peak": 17,
+   "worldScore": 17,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 17,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "desc": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+     "desc": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
+     "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.7,
+     "title": "Australian bank and supermarket hit in AI-fuelled cyber attacks",
+     "desc": "One of Australia's major banks and the country's largest supermarket have been targeted by hackers using Artificial Intelligence to disrupt their services.",
+     "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Live: Woolworths investigation ongoing as cyber attacks continue",
+     "desc": "Woolworths is still investigating the two cyber attacks that forced it to take its platforms offline as NAB announces it has also been targeted. Follow live.",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-01",
+   "title": "ルビオ氏、ゼレンスキー氏の発言を「恩知らず」と批判",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/16",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": 4,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "desc": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+     "desc": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump &#039;ungreatful&#039;.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Top US diplomat Rubio raps Ukraine’s Zelensky for ‘ungrateful’ comment, urges gratitude",
+     "desc": "US Secretary of State Marco Rubio was speaking at a year-end news conference.",
+     "url": "https://www.straitstimes.com/world/europe/top-us-diplomat-rubio-raps-ukraines-zelenskiy-for-ungrateful-comment-urges-gratitude",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude - Reuters",
+     "desc": "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVlwbGdyaXBPMWdyT0JpdFV3a0pBN2hnVGk5QmFpYVg5UUdTRUxhY2NFR3BJMk1nVmxRbVlTd1NfYklMelhPSUJ2VGYwSW1iU0EtVmZ3ZFFWa0dXbGtXSWRyUTJtcGRHLVhXVUo2QndKNmp5S3gta2YtNjBKMlJObTI0eWpMT000ek9yNC1KUEo0NmxZQi04ek9mQ1VPSzRKdWY5RE1mU2hFT0luM1llT3UtVE14N3Y3MXB6SXdVQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.65,
+     "title": "ゼレンスキー氏の発言を「恩知らず」と批判 FBI長官はモスクワ訪問(テレビ朝日系（ANN）)",
+     "desc": "アメリカのルビオ国務長官はウクライナのゼレンスキー大統領がアメリカからの支援に不満を示したことについて、「恩知らずだ」と批判しました。 ウクライナのゼレンスキー大統領は8日、ニュースサイト「ポリティコ",
+     "url": "https://news.yahoo.co.jp/articles/b353c96f40bd750d1b5315933fa92530b4b06f68?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261208-04",
+   "title": "NY地下鉄で中国人シェフ殺害、警戒強まる",
+   "firstSeen": "2026-12-08",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-08": 14,
+    "2026-12-09": 19,
+    "2026-12-10": 12
+   },
+   "peak": 19,
+   "worldScore": 12,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+     "desc": "New York has expanded its police and National Guard presence in the city’s subway system following the beating fatal beating of a Chinese chef, officials announced Tuesday as anger and sympathy over the killing reverberated across the globe.",
+     "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.46,
+     "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+     "desc": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jacky Liang’s death revives Stop Asian Hate pain: 6 years on, has anything changed?",
+     "desc": "Six years after the Stop Asian Hate movement emerged in the US, another violent attack on an Asian-American has reignited a national outpouring of grief and calls for safety and justice. Jacky Liang Jiecai, a 42-year-old Chinese immigrant chef, died after being brutally assaulted in a New York subway station. Three minors were arrested in connection with the attack, which has prompted vigils and calls for accountability across the country. His death has revived painful memories of pandemic-era...",
+     "url": "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef - AP News",
+     "desc": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-10",
+   "title": "Anthropic、Claudeの暗号突破への利用を制限",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+     "desc": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.39,
+     "title": "A.I. Encryption Alarm Bells",
+     "desc": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+     "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Anthropic bars Claude use for new methods to break encryption",
+     "desc": "Anthropic said on ​Tuesday it is barring the use of its Claude AI models to develop ​new ‌or improved methods for ⁠breaking widely used cryptography, and has expanded cyber ‌safeguards to enforce the ban. The move ⁠comes as AI models grow more capable at advanced mathematics, raising ​concern among security researchers ‌that they could eventually help crack the encryption that protects banking, messaging and ‌government communications.",
+     "url": "https://www.france24.com/en/video/20261209-anthropic-bars-claude-use-for-new-methods-to-break-encryption",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-08",
+   "title": "エストニア、NATOの対露防衛準備に疑問",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 8,
+    "2026-12-10": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+     "desc": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "British troops dig trenches on Estonia's border to counter possible Russian attacks",
+     "desc": "British troops are digging trenches along Estonia's border with Russia that would be used to slow a Russian attack in the event of war, the Estonian defence minister has said.",
+     "url": "https://news.sky.com/story/uk-troops-dig-trenches-on-estonias-border-to-counter-possible-russian-attacks-13621621",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-02",
+   "title": "米国防総省、政府閉鎖時の欧州駐留軍撤収を準備",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 7,
+   "jpCoverage": "1/6",
+   "gap": 2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.48,
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "desc": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+     "desc": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+     "desc": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and for some troops to be redeployed from Europe if the U.S. government shuts down.",
+     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.42,
+     "title": "米長官、トランプ氏駐留軍撤収示唆を正当化(共同通信)",
+     "desc": "【ワシントン共同】ルビオ米国務長官は9日、トランプ氏が政府機関閉鎖に追い込まれた場合に海外の駐留米軍撤収を示唆したことに関し「なぜ他国の防衛に資金を提供しなければならないのか」と正当化し、野党民主党を",
+     "url": "https://news.yahoo.co.jp/articles/bb1479bf848ccf36f21d3f5ec2b57f97e99c9fa8?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-03",
+   "title": "米下院、政府閉鎖回避の暫定予算案を可決",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House passes stopgap funding bill as government shutdown looms",
+     "desc": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to avert shutdown, as Senate struggles to align on a strategy",
+     "desc": "The US House of Representatives on Wednesday overwhelmingly approved a spending bill to avert a weekend government ‌shutdown, but the Senate postponed its own vote as lawmakers struggled to assemble a contrasting package that would wrap in other items. The different approaches in the two chambers, both controlled by Republicans, raised questions about whether Congress would be able to keep the government running past a midnight Friday deadline or stumble into the fourth shutdown since ⁠US...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+     "desc": "US House votes to avert shutdown as Senate struggles to align on strategy Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261208-35",
+   "title": "アサド政権崩壊から2年、シリアの課題",
+   "firstSeen": "2026-12-08",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-08": 10,
+    "2026-12-09": 19,
+    "2026-12-10": 9
+   },
+   "peak": 19,
+   "worldScore": 9,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Two years after Assad, optimism gives way to realism in Syria",
+     "desc": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.92,
+     "title": "Syrians celebrate the anniversary of the fall of a dictator",
+     "desc": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-12",
+   "title": "米、2027年に宇宙兵器の試験を計画",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US plans space weapon test in 2027, Air Force chief says",
+     "desc": "The ⁠US plans to test a space-based ⁠missile interceptor next year, accelerating a key element of President Donald Trump’s Golden Dome programme weeks after China fired a projectile from orbit in a world first, Air Force Secretary Troy Meink ‌said on Wednesday. Meink said the Pentagon is making great progress on its Golden Dome programme, which involves an array of missile-tracking sensors and a constellation of satellites capable of firing missiles from orbit, known as space-based...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US plans space weapon test in 2027, Air Force chief says",
+     "desc": "China is said to have conducted a test in October that involved firing a projectile from a satellite in orbit.",
+     "url": "https://www.straitstimes.com/world/united-states/us-plans-space-weapon-test-in-2027-air-force-chief-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US plans space weapon test in 2027, Air Force chief says - Reuters",
+     "desc": "US plans space weapon test in 2027, Air Force chief says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODJ1dDdnVHhBTHVzYldlV1I5TERpWlZLalJ1NVVSLXJFWWJ2eUVJR1B3WFViNzI2Q1duc0FmTVVEWGdHRkQtWWdtcUNqOHdlaUxuc1Z0eVRoTVRTcEFJZ2RuamRMRWwxRzZDNTJjV21FR3RyUUE4ei1pZkU2eFVYVlQ5UnRCRlNId1ZDbU5KbGVVYTU4dXZ4bUx1NDlIWmFjOW9MVTJZdDFBcTcwejZ2c3oxaHJMUQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-25",
+   "title": "米既存住宅販売、16年半ぶり低水準",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US existing home sales tumble to nearly 16-1/2-year low in November - Reuters",
+     "desc": "US existing home sales tumble to nearly 16-1/2-year low in November Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmtmNGdOLW1ZRUZ6Zl9ibzU4ZF9hajZMQnl5bTF0NmNoZUh2c0hER2kyaVE5cGEyYlpHNDBYcnJSVnkzRE1oT2czbTMwM1lLd2dnaHF6TUxnNDk3RTdyXzNNODhCOWJFWjAzZVlLMTl4MlI1NXNaRURIQmdFVy1EbTRaaHoyb2x2X1d2TVY3dmdGSHQzTTFycFFTQ2NkdkRJWTgyRU1B?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Existing Home Sales Plunge to Second Lowest on Record - Bloomberg",
+     "desc": "US Existing Home Sales Plunge to Second Lowest on Record Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjAtZEdPV2xRazJOdy12QVB0NkxlVXNFNHdKNF9CcW90Q2dfWnpaZ3lKVGkwSGh1VHJmUUlEcWgzLXRIT0ZqUjlVQ3NmaWZZZDNoMTIxSjl0MEh5ZFBSSWFDVnd1Q3Z3Zm9SSzNQUXJKbTU1U0otNVlPZkRWZ0NOZmpVT1NTTVJjUlZzVzg5OWhJZFk4d0ZmZDRVRjlzR1NyN0lweFNBbVhTUWs?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US existing home sales hit 16-year low in sign of housing market stress - Financial Times",
+     "desc": "US existing home sales hit 16-year low in sign of housing market stress Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPODhHdktwYUtMaUVnTUtETG00U2ctVExOX0lqaVlXa0dUbjd5ejV5TkN4SFdTLW9DSzNNdGN1cVZ6X0RMcENVWVVLblFtcEdLQUM1aDRIZnM0dUs1Si1XSUNTenpfVWZ1dWZ2cWgyOGpfWU9oZU1XTXd2dXYzby04M3RRYlE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-29",
+   "title": "パテルFBI長官、モスクワを訪問し露側と協議",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 12,
+   "jpCoverage": "1/6",
+   "gap": -3,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Kash Patel traveled to Russia on unannounced trip",
+     "desc": "Patel&#039;s trip marked the first visit to Russia by an FBI director since Robert Mueller traveled there in 2013.",
+     "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US FBI director Kash Patel travelled to Moscow and met Russian officials, Axios reports",
+     "desc": "The visit would be the first to Russia by the head of the most prominent US law enforcement agency since 2013.",
+     "url": "https://www.straitstimes.com/world/united-states/us-fbi-director-patel-traveled-to-moscow-and-met-russian-officials-axios-reports",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US FBI Director Patel traveled to Moscow and met Russian officials, Axios reports - Reuters",
+     "desc": "US FBI Director Patel traveled to Moscow and met Russian officials, Axios reports Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaERWQ0tJUXRLck1nUWtxekNwcGl0TF9LTHB5RzlaYlFZQlZmemNJbGNNRFFnYUU3UThQVW1nQkdkMEtSTjRWQVpNX2dlcHVlNjUzZjRDTHFyV0NTMUVLLXM2YktYRGowTGdPZWNQTEpaNHhEUWZVRVZ3bDRHSEhtVU9PeXh0LXhacTE4WGYwTERSeE1OUGhxYjc2TGpPbC1NV3JncnBjdnNNbzUySGYzRG8xSnpGZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.71,
+     "title": "米FBI長官がロシア訪問 モスクワで高官協議、報道(共同通信)",
+     "desc": "【ワシントン共同】米ニュースサイト、アクシオスは9日、連邦捜査局（FBI）のパテル長官が6日にロシアのモスクワを訪問し、連邦保安局（FSB）のボルトニコフ長官と会談していたと伝えた。訪問目的は不明。ロ",
+     "url": "https://news.yahoo.co.jp/articles/67aa5d96bd079b5e1cc84e5200316debe3e52a63?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-16",
+   "title": "米の第三国送還、最高裁が審理",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 6,
+    "2026-12-10": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+     "desc": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+     "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Supreme Court questions Trump’s 24-hour deportations to third countries - Financial Times",
+     "desc": "Supreme Court questions Trump’s 24-hour deportations to third countries Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnViQ2pQVFNtSTZvNXBFTG8zRzJHTkNOc2c5dl9qVEtwemlYaFVpTXhmTm1KcEVPbXppdWlzUV9zNzJqdzNGdzU0RFJnSS1OTVpZMm40anloMzNubHR2S0ZrWTA2TGtzUWFaSXlhNmFSVTFuS2hWMzlHdmVaMmN4eWRhZGY?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261202-15",
+   "title": "レバノンでヒズボラ支持者が抗議、政府と対立",
+   "firstSeen": "2026-12-02",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-02": 6,
+    "2026-12-03": 11,
+    "2026-12-09": 9,
+    "2026-12-10": 8
+   },
+   "peak": 11,
+   "worldScore": 8,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+     "desc": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+     "desc": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?",
+     "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-08",
+   "title": "古代ヒト族が象の死骸を解体した痕跡を発見",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.85,
+     "title": "Elephant grave offers rare glimpse into life of early humans",
+     "desc": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+     "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+     "desc": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
+     "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-30",
+   "title": "豪、TikTokに罰金 若者SNS規制違反で初",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.77,
+     "title": "TikTok first company to be fined under Australia's social media ban",
+     "desc": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
+     "desc": "Australia’s regulator fined social media company TikTok A$364,000 (US$240,000) on Wednesday, the first penalty issued under the country’s social media age ban, which Prime Minister Anthony Albanese called a “clear message” to tech giants. The world-first ban on children aged under 16 using social media in Australia took effect a year ago, with the regulator conceding on Wednesday more needs to be done for it to work. TikTok was fined for failing to comply with compulsory document-gathering...",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-29",
+   "title": "ケニア高裁、米との保健協定を違憲と判断",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 9,
+    "2026-12-10": 7
+   },
+   "peak": 9,
+   "worldScore": 7,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+     "desc": "The court found the Kenyan government in breach of public participation and data protection rules.",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Kenyan High Court Voids Health Deal With U.S.",
+     "desc": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+     "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-09",
+   "title": "AOC氏、2028年の上院選出馬を表明",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 22,
+    "2026-12-10": 7
+   },
+   "peak": 22,
+   "worldScore": 7,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.56,
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "desc": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void? - AP News",
+     "desc": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void? AP News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-09",
+   "title": "サウスポート襲撃の7歳少女に英勲章",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
+     "desc": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Young girl wounded in U.K. knife attack gets top award for bravery",
+     "desc": "A girl who was seriously wounded as she tried to protect younger children from a knife-wielding attacker has received Britain&#039;s highest civilian honor for bravery.",
+     "url": "https://www.cbsnews.com/news/uk-southport-stabbing-attack-wounded-girl-george-cross-award-bravery/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-11",
+   "title": "ピレイ氏、イスラエルを批判 平和賞授賞式欠席",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 16,
+   "jpCoverage": "2/6",
+   "gap": -10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+     "desc": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "South Africans see Nobel Peace Prize as 'a win over Trump', laureate Pillay says",
+     "desc": "OSLO, Dec 9 - Nobel Peace Prize laureate Navi Pillay said on Wednesday that people in her native South Africa have described her award as a victory over US President Donald Trump, who has long coveted the prize and often said he deserved it.",
+     "url": "https://www.straitstimes.com/world/europe/south-africans-see-nobel-peace-prize-as-a-win-over-trump-laureate-pillay-says",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "国際法「平和の必須条件で基盤」 ピレイ氏のノーベル賞受賞は最適(共同通信)",
+     "desc": "【オスロ共同】今年のノーベル平和賞にピレイ元国連人権高等弁務官を選出したノルウェー・ノーベル賞委員会のフリードネス委員長は9日「国際法が恒久平和の必須条件で基盤であるというメッセージを伝えるには、ピレ",
+     "url": "https://news.yahoo.co.jp/articles/46627169f36bc899be90dae6fd9b63fcfc535855?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ノーベル平和賞ピレイ氏、イスラエルは「悪名高い国」 授賞式欠席で - 日本経済新聞",
+     "desc": "ノーベル平和賞ピレイ氏、イスラエルは「悪名高い国」 授賞式欠席で 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GS1NKeW0yQ29aSE5uVnhpQ3BuVFQ0RF9sZTk0Um01SndYZFlkMkR2X3k1d012cmY4ZDItZ0Z6dXhXSWJndmJFenBVeXRYa3kzY2Rteld6UnFFTUVGNFV2Q0xpeTBMMWx3VEgzcg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-13",
+   "title": "グリーンランド、NATO任務を要請",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greenland seeks NATO mission as US yet to give timeline for new bases",
+     "desc": "COPENHAGEN, Dec 9 - Greenland is working to bring a NATO mission to the island, its prime minister said on Wednesday, as Washington has yet to say when it will build two new US bases there, as allowed for under a September security deal.",
+     "url": "https://www.straitstimes.com/world/europe/greenland-seeks-nato-mission-as-us-yet-to-give-timeline-for-new-bases",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
+     "desc": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-14",
+   "title": "国連事務総長選、候補擁立で膠着",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN at stalemate in race to replace Guterres",
+     "desc": "The UN Security Council is holding an 11th informal poll this week in its effort to choose the next head of the world body after Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in a vote last week. Britain, one of the five countries which wields a veto, has opposed Nusseibeh amid concerns over the UAE's role in the Sudan war. The Security Council is working against the clock to agree on a successor to Secretary-General Antonio Guterres, who ends his 10-year stint at the end of the month.",
+     "url": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UAE’s Nusseibeh gains ground in race to become UN chief despite Sudan concerns",
+     "desc": "Dec 9 - Emirati diplomat Lana Nusseibeh has emerged as a leading contender to be the next head of the United Nations despite concerns about her country's alleged role in Sudan's civil war.",
+     "url": "https://www.straitstimes.com/world/uaes-nusseibeh-gains-ground-in-race-to-become-un-chief-despite-sudan-concerns",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-15",
+   "title": "ロシア・タガンログへの攻撃、8人死亡",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 15,
+   "jpCoverage": "1/6",
+   "gap": -9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says",
+     "desc": "Dec 9 - A Ukrainian missile and drone attack killed eight people and wounded 78 on Wednesday in the southern Russian city of Taganrog, regional governor Yuri Slyusar said.",
+     "url": "https://www.straitstimes.com/world/europe/eight-killed-in-ukrainian-attack-on-russias-taganrog-governor-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says - Reuters",
+     "desc": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjZqMzk1ZW5VRThDLUdscWJLNGoyWW5pR0VLUXpFTEVkdndRVUdUSURDcWs3NWpsd1Q2a2N4d0ptTkU0eDkxa0NOYllqOGtSdno1WkRZTWpncXJGVUJlWmZRVDV0MWVQanQtM0dvenZjamV0bk5kLXYwX1JxZzhEWlpBdFVqaGFSa1ZNUDlQZ244M2lBRmJSUmdqQm9nZy1qLVBNVw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "ロシア南部に攻撃、8人死亡 ウクライナ軍がミサイル(共同通信)",
+     "desc": "【モスクワ共同】ロシア南部ロストフ州のスリュサリ知事は9日、ウクライナ国境に近い同州西部タガンログにウクライナ軍による大規模なミサイルと無人機の攻撃があり、8人が死亡、治療を必要とする人が78人に上っ",
+     "url": "https://news.yahoo.co.jp/articles/6eff447c41810d8e28aa3f58a1a3463082b9555c?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-16",
+   "title": "英、メタのWhatsApp AI制限を調査",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK probes Meta’s AI dominance on WhatsApp, exclusion of third-party agents",
+     "desc": "Britain's competition regulator noted that Meta has withdrawn “previously available access for some agents”.",
+     "url": "https://www.straitstimes.com/world/europe/uk-probes-metas-ai-dominance-on-whatsapp-exclusion-of-third-party-agents",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Britain probes Meta over access for rival AI agents on WhatsApp - Reuters",
+     "desc": "Britain probes Meta over access for rival AI agents on WhatsApp Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWY0UzFwd2RYNVVmX1MxQi1kTWtYOHEwTTNNVXMwSTBNLUJMenBXcVBJcXJSc3NDQUE0ZlNjYnhLZ3BDMVpqYmZ0SVI0R2ctbVlEb2YwNmJtMUEwTVI0VzhNckJ6NXpreFBXYS0xNk9EdU5qS3VVQVhPRVFadDFtd2NJV253N0t3eEZLV0tBY2c5T193N3FYVDkwdGE0RTBuanlsd2ZaUjRZc3NDLVJB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-17",
+   "title": "イラン原油業者、英で活動再開と批判",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK lawmaker calls for action against Iran oil trader",
+     "desc": "LONDON, Dec 9 - A UK lawmaker has called for the government to take action against a British-Iranian man who has handled tens of millions of dollars’ worth of petroleum shipments for the Islamic Republic, responding to the findings of a Reuters investigation.",
+     "url": "https://www.straitstimes.com/world/europe/uk-lawmaker-calls-for-action-against-iran-oil-trader",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
+     "desc": "Iran’s sanctions-busting oil trader is off death row and back in business in London Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-18",
+   "title": "パラグアイの嵐で11人死亡、断水も",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+     "desc": "President Pedro Alliana declared a 30-day emergency in the nation&#039;s capital and surrounding area.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Storm kills at least 11 in Paraguay, knocks out power across country - Reuters",
+     "desc": "Storm kills at least 11 in Paraguay, knocks out power across country Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-19",
+   "title": "2026年の世界の報道自由度、低下",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Press freedom is your right to know,' says Reporters Without Borders chief Thibaut Bruttin",
+     "desc": "On the day that Reporters Without Borders revealed that its figures show 35 journalists were killed worldwide in the past year because of their work, the organisation's head told FRANCE 24 that everyone should stand with journalists.",
+     "url": "https://www.france24.com/en/tv-shows/perspective/20261209-press-freedom-is-your-right-to-know-reporters-without-borders-head-thibaut-bruttin",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Global press freedom falls in 2026 even as fewer journalists killed - AP News",
+     "desc": "Global press freedom falls in 2026 even as fewer journalists killed AP News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkhmaWdNM19iRDhvQ0NwbzQxLTZrd1VVZzd3dmt4WkYxMjVlNlhPVzI0WmNhbVNYX1dGeUZ6WVd3TTAtc20wLUxzTWl3a1NObWtmMkpRMjBKWFJKSU4waW8xRm9fcVBNNlZmY19oN1kycV9xSmY0T2ZBU2s2R3BkX2NXb1M5cnRsc3RVdEpUZjdYcXU2eUllOXAyRU5JR3pvd0Y1X19R?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-21",
+   "title": "米議会、対イスラエル軍事連携条項を削除",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+     "desc": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Congress drops plan for closer Israel military ties",
+     "desc": "WASHINGTON, Dec 9 - US lawmakers unveiled annual defense policy legislation that includes record-high military spending but drops plans for closer US-Israeli military ties amid growing opposition to support for Israel, while also rejecting President Donald Trump's effort to rename the Pentagon \\\"the Department of War.\\\"",
+     "url": "https://www.straitstimes.com/world/united-states/us-congress-drops-plan-for-closer-israel-military-ties",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-22",
+   "title": "インド南部でニパウイルス感染、死者5人",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nipah virus outbreak kills five people in southern India",
+     "desc": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "India races to curb Nipah virus outbreak",
+     "desc": "Authorities have quarantined over 400 people in southern India to contain the spread of the Nipah virus, launching sanitation drives and stepping ​up ‌testing after an outbreak in one district resulted in ⁠at least four deaths from the infection. Commonly spread to humans from infected bats or fruit contaminated by them, the Nipah ​virus can cause fever and brain inflammation and has a ​fatality rate of between 40% and 75%.",
+     "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-23",
+   "title": "ホロコースト生存者コリンカさん死去",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+     "desc": "",
+     "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ginette Kolinka, 101-year old French survivor of Auschwitz, passes away",
+     "desc": "PARIS, Dec 9 - Ginette Kolinka, one of the last, few remaining survivors from the Nazi concentration camp of Auschwitz-Birkenau, has died at the age of 101, said French President Emmanuel Macron on Wednesday as he paid tribute to her in a post on X.",
+     "url": "https://www.straitstimes.com/world/europe/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-24",
+   "title": "ASML、米の対中規制法案に警告",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ASML warns on US bill that could curb its China sales - Reuters",
+     "desc": "ASML warns on US bill that could curb its China sales Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs - Bloomberg",
+     "desc": "ASML Warns Chip Industry to Face Knock-On Effect From US Curbs Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-27",
+   "title": "トランプ氏側近、FRBへのメールで利下げ要求",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Warsh Says He Did Not Receive Emails From White House - Bloomberg",
+     "desc": "Warsh Says He Did Not Receive Emails From White House Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGRwcDNCWktxdmV5SG0xR0VPU0w4MTE4X21UWFRhcS1udEtrMzM1ZlFURVlvSkdmR2YxUldacXZkdTRKZnE5M21Ld0pEc3QxaW5uaVhxSUtsWHpHc0pwVXRQZjl0OGdmVlVtNHgwajctbW9GSFROZ3RlcGlHaFlXUUpSNldSOWh2a0hfdm9wZTNoR2ZxNXpabEVEWUt1bWFDOVhZT0FHcw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut - Financial Times",
+     "desc": "Trump aide Natalie Harp emailed Fed officials to demand rate cut Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "トランプ氏、側近通じメールで利下げ要求 FRB理事に - 日本経済新聞",
+     "desc": "トランプ氏、側近通じメールで利下げ要求 FRB理事に 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QTFlfalRFQm9QNGtHaS1LVmpWdG8wbGM1N0JaNC01b3hnMHBicVd4cWdteE93X1hGblpPNk94MVlDWTRhVWs4TE5MR2toWDZFdl9DTzQ2bnJCRnU1UFZjenNGZkRpUVZjR2FqOQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-28",
+   "title": "カナダ中銀、政策金利を0.25%引き上げ",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bank of Canada hikes rates, says it is well placed to manage risks - Reuters",
+     "desc": "Bank of Canada hikes rates, says it is well placed to manage risks Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemduaVV3d2FJMkhCSHVRWEh6ZjNuX2NJTUlIR09lRG00ZzVvVHp1RDBMSWswMmYxdFB6V3lfTVZ2OVRwaWhKVjRPXzdiODFTR3JBUlI5Tm0tVEgtbUZMenNad0JpUGJua0tkUkhjNEtfM2tmcDB0c29iZE9BQXpUS09xeURUU3BPUkI0QzNLUFYtbU1QeUZQQ1UxeDhvekplQW1wb2hUcHg5Zw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Stocks Climb in Toronto After ‘Dovish Hike’ From Bank of Canada - Bloomberg",
+     "desc": "Stocks Climb in Toronto After ‘Dovish Hike’ From Bank of Canada Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHNSMWdGMHhQbDZTbTN3Mm9RTXhXMXlqSFlwOFRhUjZyMTc1NjJENUpkYy1VTkNqQXdSSmdBUlZuZjdOdzFabS1PSkt2eXhzRDNVZ095N0hQUmM2NXdiV0xKaDgyVDNWMGxGRk45dnRQYnF1eVQyanQ0cXZqS01nVjVCT1poYXFnbG5NOHc3VFFGdVNDUHZZLUVEYi01OG5TR3M2dUxQVXpXOFdIYS0yYWp3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "カナダ中銀、０．２５％利上げ ２会合連続、インフレ抑制",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121000240&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-20",
+   "title": "北朝鮮、弾道ミサイル発射の可能性",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
+     "desc": "North Korea&#039;s latest missile test comes days after Kim Jong Un met with China&#039;s Xi Jinping in Beijing, and before Xi meets Trump in Florida.",
+     "url": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "北朝鮮が弾道ミサイル発射の可能性 防衛省発表 - 日本経済新聞",
+     "desc": "北朝鮮が弾道ミサイル発射の可能性 防衛省発表 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfM0RENXJCa0hldFdBdW5kLUpIbzFlRTFFcVd1Y2NRa0o5TFp1UzNYYTdLYUJfSG13MFo5MDhZYWc0Qm5nTkxSUnFkV1RJLWhNSVM3LW5pQ1ZZZXhZNlJoWGdDT0dsa0s1bVNnNQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-31",
+   "title": "広島の歯科医院で発砲、2人死亡",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -23,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "歯科医院で院長が撃たれ死亡 患者の85歳、発砲後に自殺か 広島",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD90FVNVD9PITB001M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "広島市の歯科医院で発砲、２人死亡 ８５歳患者が院長撃ち自殺か―「撃たれた」と通報・県警",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120900508&g=soc&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-32",
+   "title": "横浜で6歳男児がマンションから転落死か",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -22,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "6歳の男の子がマンションから転落か 歩道に倒れて死亡 横浜市中区",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD93FZTVD9ULOB01GM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.6,
+     "title": "8階から誤って転落したか 6歳死亡",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-33",
+   "title": "俳優の北村総一朗さん死去",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 22,
+   "jpCoverage": "3/6",
+   "gap": -22,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」で署長役",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/200/292000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "俳優の北村総一朗さん死去、９１歳 「踊る大捜査線」シリーズ",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026120901330&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.3,
+     "title": "北村総一朗さん死去 追悼の投稿",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605648?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261127-29",
+   "title": "ロシア拘束の道新記者、勾留3カ月延長",
+   "firstSeen": "2026-11-27",
+   "daysSeen": 4,
+   "history": {
+    "2026-11-27": 0,
+    "2026-12-03": 3,
+    "2026-12-09": 0,
+    "2026-12-10": 0
+   },
+   "peak": 3,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 38,
+   "jpCoverage": "4/6",
+   "gap": -38,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ロシアで拘束の北海道新聞記者 3カ月の勾留延長決定",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261210/k00/00m/030/001000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "道新記者、スパイ容疑否定 ロシア",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121000204&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.39,
+     "title": "ロシアで拘束の北海道新聞記者 3月13日までの勾留期限延長決定 モスクワの裁判所(テレビ朝日系（ANN）)",
+     "desc": "ロシアで拘束されている北海道新聞の今井裕紀記者が法廷で妻と娘に「パパは元気だと伝えて」と話し、日本で支援する人々への感謝を述べました。今井裕紀記者「元気です。ありがとうございます。がんばります。妻と娘",
+     "url": "https://news.yahoo.co.jp/articles/19fa79c33309156bb80c851a295c291c227899ed?source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.9,
+     "title": "道新記者 3/13まで勾留延長決定",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-34",
+   "title": "政府、緊急時の核持ち込み容認を検討",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -22,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "政府、緊急時に核の「領域通過」容認を検討 自民党内には異論も",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/010/321000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "三原則 緊急時の核持ち込み容認へ",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-12",
+   "title": "陸自3尉死亡、私的訓練でむち使用か",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-09": 0,
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 45,
+   "jpCoverage": "4/6",
+   "gap": -45,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.97,
+     "title": "私的訓練「精神力鍛えるため」指導役が説明か 警察がむちや竹刀押収",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD94QQHVD9OXIE03NM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "【独自】死亡３尉、「訓練」は連日連夜か 山中で４日間、暴行も―自衛隊私的訓練",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121000210&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.7,
+     "title": "私的訓練 3尉の遺族ら「つらい」",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "死亡の陸自隊員、過去に私的訓練で骨折 家族に「やめたい」 - 日本経済新聞",
+     "desc": "死亡の陸自隊員、過去に私的訓練で骨折 家族に「やめたい」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zZ2JtRXVyUkE3bExELUpwdS1kLUFGOGVaWk1iX29IaFliTExrZ0ZHR05MZGRVN2VKWVhadXc1UHh5QVJsS0xJa0FreUh3em1rNDlnRks1RHJNTmQyeDRtSnl2cFNhWUZyaVV0Rg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261113-30",
+   "title": "防衛費増額の要求、与党保守派や米から",
+   "firstSeen": "2026-11-13",
+   "daysSeen": 6,
+   "history": {
+    "2026-11-13": 0,
+    "2026-11-19": 0,
+    "2026-11-26": 0,
+    "2026-12-03": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 15,
+   "jpCoverage": "2/6",
+   "gap": -15,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.42,
+     "title": "強まる防衛費の増額要求、米国からも 自民から「80兆円規模」提言",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD94525VD9UTFK00JM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "防衛費上積み、首相の支持基盤も要求 保守団結の会「80兆円を」 - 日本経済新聞",
+     "desc": "防衛費上積み、首相の支持基盤も要求 保守団結の会「80兆円を」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McXYyTG1mYWFFd3RYM0ZtN1dZU1N0WWd2N2ktMS1XcW84R0pPejI1RGlJS05jODMxNkFDazVLdnkwekxndmp5c3ZTVXFXbm5kVk01SURaUy1wVUZpTzlzdE1wOXhNYzh2TXktYQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261208-38",
+   "title": "消費減税法案、与野党の攻防激化",
+   "firstSeen": "2026-12-08",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-08": 0,
+    "2026-12-09": 0,
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": -14,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.36,
+     "title": "消費減税法案は半世紀ぶりの逆転可決？ 会期延長は不可避の公算大",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD93RKCVD9UTFK00HM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "消費税法案巡り攻防激化 与党11日採決提案も野党は強く反発",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/010/323000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261208-39",
+   "title": "年収の壁対策の支援金、政府が方針",
+   "firstSeen": "2026-12-08",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-08": 0,
+    "2026-12-10": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 16,
+   "jpCoverage": "2/6",
+   "gap": -16,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.48,
+     "title": "「年収の壁」対策で支援金を1人最大年2万円加算 政府方針",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVD9326PVD9ULFA015M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "新給付、配偶者の年収2000万円以上なら対象外 29年度から適用 - 日本経済新聞",
+     "desc": "新給付、配偶者の年収2000万円以上なら対象外 29年度から適用 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rOXlBZWVEdmhwRkxnRUI0THpXNG1nY3ZlUmRXNHNfb1JxeFRTcUhYWnNnckFaRm9vOEl2b1BrXzlBU25pV25DTFlxRV8tT1VDX195MGU3UW1WQnN6d3BlNk9UaHdUNjRXVTcycw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  }
+ ]
+}
