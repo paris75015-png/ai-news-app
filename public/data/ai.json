@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stream": "ai",
   "title": "AI日報",
-  "generatedAt": "2026-12-09T21:37:57.507Z",
+  "generatedAt": "2026-12-10T21:37:29.548Z",
   "model": "claude-haiku-5-5",
   "editorialVersion": 13,
   "categories": [
@@ -24,26 +24,26 @@
   ],
   "articles": [
     {
-      "id": "834bb873cb26",
+      "id": "bd9b3d478c77",
       "stream": "ai",
       "depth": "brief",
       "section": "it",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-      "headline": "「.NET Framework」の緊急脆弱性、OpenAIのAIで発見し修正",
-      "originalTitle": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
-      "outlet": "ITmedia NEWS",
-      "region": "domestic",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "headline": "IIS/ASP.NETの重大な脆弱性「NemesIIS」、大規模な悪用が発生",
+      "originalTitle": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "outlet": "Ars Technica",
+      "region": "overseas",
       "category": "it",
-      "score": 87,
+      "score": 92,
       "tier": "must",
-      "pubDate": "2026-12-09T06:27:09.000Z",
+      "pubDate": "2026-12-10T21:02:53.000Z",
       "body": null,
-      "summary": "Microsoftは12月8日（現地時間）、「.NET Framework」の深刻な脆弱性「CVE-2026-142748」を修正するセキュリティ更新プログラムを公開した。CVEは脆弱性を識別するための番号である。深刻度は4段階で最も高い「緊急」に分類され、CVSS基本スコア（脆弱性の深刻さを10点満点で示す指標）は9.8点である。公開時点で悪用は確認されていないが、今後悪用される可能性は高いとしている。\n\n脆弱性は、Webアプリケーションの開発基盤「ASP.NET」の実行時コンパイル処理にある。攻撃者は認証を受けずに細工したリクエストを送ることで、影響を受けるWebアプリケーションの権限で任意のコードを実行できる可能性がある。攻撃の成立にユーザーの操作は必要ない。影響はExchange ServerやSharePoint Serverにとどまらず、この仕組みを利用するサードパーティ製アプリにも及ぶ可能性がある。「.NET 5」以降および「.NET Core」は影響を受けない。\n\n脆弱性を発見したのは、英Searchlight Cyberのセキュリティ研究者アダム・キューズ氏である。キューズ氏はOpenAIのコーディングエージェント「Codex」と、同社のサイバーセキュリティ向けの取り組み「Daybreak」で提供されるAIモデルを活用した。この脆弱性は「NemesIIS」と呼ばれている。OpenAIと研究チームは影響範囲を調査し、MicrosoftおよびCISA（米国のサイバーセキュリティ・インフラセキュリティ庁）に情報を提供した。Microsoftが修正プログラムを開発する間も、Codexを使って暫定的な防御策の開発と検証を進めたという。\n\nMicrosoftは、影響を受けるすべてのWindowsおよびWindows Serverシステムに速やかに更新プログラムを適用し、再起動するよう呼び掛けている。OpenAIは、AIの能力向上により長年使われてきたソフトウェアでも未知の脆弱性が見つかるペースが加速すると指摘した。攻撃側も同様のAI能力を利用できるため防御側の対応時間は短くなるとして、企業やセキュリティ研究者の連携の重要性を強調している。",
+      "summary": "Microsoftは12月8日の月例更新で、Webサーバ「IIS」上で動くASP.NETの重大な脆弱性を修正した。脆弱性はCVE-2026-142748として追跡され、通称は「NemesIIS」である。深刻度は10点満点中9.8とされる。ASP.NETはWebアプリケーションを開発するためのフレームワークで、ほぼすべてのWindowsバージョンに含まれている。\n\n脆弱性は一連の論理的な欠陥に起因し、悪用されるとASP.NETが生成するソースコードに悪意のあるVisual Basicコードを注入されるおそれがある。発見したのはSearchlight Securityで、同社は過去1か月間、OpenAIの「Daybreak」モデルを使ってIISのセキュリティを精査していたという。\n\n修正の公表からわずか数時間後には、エージェント型AIの攻撃フレームワーク「Artex」を使って複数の攻撃の連鎖を自動化する攻撃が確認された。約8時間後には、公開された概念実証コード（脆弱性の悪用可能性を示すプログラム）とスキャナーのテンプレートが出回り、第2波の攻撃が始まった。数千の脆弱な組織が被害を受け、数十の攻撃グループが関与しているとしている。\n\n研究者は攻撃者が次のような目的で悪用していると報告している。クラウドの認証情報（シークレット）を盗み、それを再利用して標的のクラウド環境に侵入する事例があり、短いものでは15分ほどで行われた。また、ASP.NETの暗号化に使われるmachineKeyの値を抜き取り、修正後もコードを実行できるバックドアを仕込む試みもある。さらに、Cobalt Strike（侵入後の遠隔操作に使われるツール）、独自のマルウェア、暗号資産の採掘ツールが導入されている。一部はファイルを残さずメモリ上で実行され、Malloxを含む複数系統のランサムウェアも展開されている。セキュリティ分析者のWill Dormannは、修正されていないASP.NETサーバはすべて悪用可能で、公開された悪用コードは完全に確実に動作すると述べ、12月8日に修正されなかったシステムはすでに侵害されたとみなすべきだとしている。",
       "sources": [
         {
-          "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-          "date": "2026-12-09",
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "date": "2026-12-10",
           "access": "body",
           "via": null,
           "note": null
@@ -56,25 +56,65 @@
       "tickers": []
     },
     {
-      "id": "e888ee8e568b",
+      "id": "8163b3f10519",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163183.html",
-      "headline": "アンソロピック、Claudeでの暗号解読の利用を規約で禁止",
-      "originalTitle": "アンソロピック、Claudeにおける暗号解読利用を禁止",
-      "outlet": "Impress Watch",
-      "region": "domestic",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "headline": "Googleのエンジニアが退社、AI開発の「無謀なペース」を懸念",
+      "originalTitle": "Google engineer resigns over ‘reckless pace of AI development’",
+      "outlet": "TechCrunch",
+      "region": "overseas",
       "category": "ai",
       "score": 86,
       "tier": "must",
-      "pubDate": "2026-12-09T05:00:00.000Z",
+      "pubDate": "2026-12-10T21:14:59.000Z",
       "body": null,
-      "summary": "Anthropicは8日（米国時間）、利用規約を更新し、Claudeを暗号技術の解読に使うことを禁止する規定を盛り込んだ。AIモデルの数学的能力が急速に向上していることに対応するためとしている。新たな禁止対象は、現在普及している暗号技術を解読する新しい手法や改良された手法の開発、あるいはその安全性の根拠となる数学的問題の解決を目的とした利用である。拡充されたセーフガード（安全対策）はClaude Opus 5.5、Fable 5.2、Mythos 5.2で有効となる。\n\n新たなセーフガードの対象は、現在の標準アルゴリズムへの攻撃、耐量子暗号（量子コンピュータによる解読にも耐えるとされる暗号）への置き換え、安全な通信プロトコル（通信の手順の決まり）の設計など、暗号を解読する新手法を探る研究である。影響を受けるリクエストは近日中に「cryptanalysis」カテゴリーに表示される。セーフガードはCyber Verification Programの参加者を含むすべての利用者に適用される。Opusでのセッションへの影響は0.006%未満と見込んでいるという。\n\n一方で、アプリへの暗号化の追加、非暗号的な量子アルゴリズムの開発、暗号コードのバグ発見を制限することは意図していないとしている。古い暗号技術や脆弱な乱数シードの修正、ベストプラクティスに沿ったコードの更新も引き続き可能とする。ただし、新しい暗号技術の設計や、整数論・計算複雑性理論など暗号と重なる数学研究では作業がブロックされる場合がある。同社は誤検知を減らすためセーフガードの改善を続けるとしている。\n\n背景として、11月末からAIが暗号技術の安全性に与える影響への懸念が高まっていた。12月2日には米国政府が、現在利用されている暗号技術の安全性に影響する新たな発見などを受け、官民でデジタルインフラの更新を急ぐ必要があると発表し、耐量子暗号（PQC）への移行加速を呼び掛けた。Anthropicを含む大手テック企業やAI企業がこれに賛同し、政府システムやITインフラ、Webブラウザなどで PQC 対応を前倒ししているという。",
+      "summary": "Googleで14年間勤務したエンジニアのJeff Klingerが木曜日に退社を公表した。退社の理由として、同社が自律型兵器向けのAIを開発しないとした約束を破ったことと、Googleや他のフロンティアAI研究機関（最先端のAIを開発する企業や研究所）におけるAI開発の無謀なペースに強い懸念を抱いたことを挙げている。\n\n公開した辞表でKlingerは、AIをAIの改良に使うようになり物事が人間の対応能力を超える速さで進んでいると指摘した。また、AIがエンジニアリングされたパンデミックの作成を可能にすることや、経済・社会への影響にも懸念を示した。同氏が問題視する「再帰的自己改善（RSI）」とは、AIが自らを改善して次の世代を構築する仕組みを指す。Klingerは、Google内ではGeminiの研究チームに最も多くのリソースと最良のモデルが割り当てられており、同社が自己改善型AIの競争に加わっていると批判した。\n\nKlingerは退社前、社内のAI安全コミュニティに加わり、安全性に関する取り組みへの影響を期待していた。しかし、そのコミュニティは実効性がなかったと述べた。また、2018年にGoogleが掲げた、人を傷つけることを主目的とするAI兵器を開発しないという誓約にも失望したと説明している。2025年にGoogleは新たなAI原則を公表したが、AI兵器の開発を禁じる文言は含まれなかった。今年はペンタゴン（米国防総省）にAIを提供する契約も結んでいる。\n\nKlingerは、同社への不信感と自身の声が変化をもたらせなかったことから退社を決めたと述べた。同氏はAIの安全性を重視する研究者の動きに連帯すると表明しており、AI研究者Yoshua Bengioの呼びかけに応じてフロンティアAI研究機関を離れた人々を挙げている。Anthropicの元研究者Gavin Weinbergも、同様の理由で9月に退社したと明らかにした。TechCrunchはGoogleにコメントを求めているが、記事時点で回答はないとしている。",
       "sources": [
         {
-          "outlet": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2163183.html",
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "date": "2026-12-10",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 271.98,
+          "pct": -3.74,
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "03dad387ed57",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+      "headline": "AnthropicがAIエージェント認可の新標準「WAG」のサポートを発表",
+      "originalTitle": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 84,
+      "tier": "must",
+      "pubDate": "2026-12-09T23:00:00.000Z",
+      "body": null,
+      "summary": "Anthropicは2026年12月8日（米国時間）、AIエージェントがシステムにアクセスする際に、追跡可能なIDと制限された権限を与えるオープン標準「Workload Authorization Grant（WAG）」のサポートを発表した。WAGは認可の仕組みであるOAuthを基盤とし、AnthropicやOpenAI、OktaなどのID管理ベンダーのエンジニアが共同で策定した。\n\n従来の認可はリクエストの背後に人がいることを前提としており、チームや組織全体の代理としてエージェントが動く場合は共有のAPIキーや単一のサービスアカウントに頼りやすい。この場合、どのエージェントの呼び出しか判別できない、必要以上の権限が与えられやすい、1つのエージェントを止めるために全体の共有キーを差し替える必要があるといった課題が生じるという。WAGは各エージェントに専用の短命な認証情報（クレデンシャル）を割り当て、認可サーバがその発行元を検証してアクセストークンを返す仕組みである。これにより、共有キーを使わずにアクセス範囲を各エージェントの権限に限定できるとしている。\n\nClaude Tagは、Slack上でClaudeを使う機能でパブリックβ版として提供された。Claude Managed Agentsは、AIエージェント実行のマネージドサービスでプライベートβ版となった。MCP（AIと外部ツールを接続する仕組み）のサーバやIdP（IDプロバイダー）も対応可能とされ、DatadogやPostHogは自社のMCPサーバでWAGに対応した。CVS HealthはClaude Managed Agentsを社内MCPサーバに接続するための設定にWAGを加えたという。WAGは標準化団体IETFにIETFドラフトとして提案されている。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
           "date": "2026-12-09",
           "access": "body",
           "via": null,
@@ -89,105 +129,33 @@
         {
           "sym": "ANT",
           "name": "アンソロピック",
-          "close": 118.47,
-          "pct": 1.43,
-          "date": "2026-12-09"
+          "close": 116.2,
+          "pct": -1.92,
+          "date": "2026-12-10"
         }
       ]
     },
     {
-      "id": "6bd755565923",
+      "id": "393fbd1c6490",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-      "headline": "SalesforceとOpenAI、ChatGPTに営業機能を統合する「ChatGPTforce」",
-      "originalTitle": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
-      "outlet": "Publickey",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "headline": "Google、企業向けAIエージェント「Geminiエージェント」を世界で本格展開",
+      "originalTitle": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "outlet": "ITmedia AI+",
       "region": "domestic",
       "category": "ai",
-      "score": 84,
-      "tier": "must",
-      "pubDate": "2026-12-07T15:16:33.000Z",
-      "body": null,
-      "summary": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表した。ChatGPTにヘッドレス（画面を持たず機能を外部から呼び出せる形）のSalesforceを直接組み込んだもので、OpenAIのAIエージェントに対してSalesforceがリアルタイムの顧客情報を提供する。これにより、Salesforceの画面を開かずにAIエージェントへ顧客の動向を尋ねたり、見積もり作成などの作業を指示したりできるようになる。\n\n公開されたデモ動画では、OpenAIのパーソナルエージェント「dots」が出勤途中のビジネスパーソンと会話する様子が示されている。dotsは顧客企業に動きがあったこと、顧客が価格を気にしており午後1時のミーティングまでに再見積もりを求めていることを報告する。その後、dotsは別の担当者に見積もりの承認を取るなど、人間のアシスタントのように自律的にワークフローを回していく。\n\nChatGPTforceでは、ChatGPTとdotsに営業、マーケティング、収益管理（revenue operations）のワークフローを扱わせることができ、既存のSalesforceの権限と承認プロセスの中で作業を委任できるとされている。加えて、SalesforceはChatGPT EnterpriseとCodexを全開発者およびナレッジワーカーに提供する。GPT-Liveモデルは Slack Voice を支えるという。\n\nSalesforceはこれまでに、Claudeとの統合による「Claudeforce」、マイクロソフトのCopilotとの統合による「Copilotforce」も発表している。記事は、今回のChatGPTforceで主要なAIエージェントとの統合をすべて果たしたと位置づけている。",
-      "sources": [
-        {
-          "outlet": "Publickey",
-          "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
-          "date": "2026-12-07",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "CRM",
-          "name": "セールスフォース",
-          "close": 174.77,
-          "pct": -4.7,
-          "date": "2026-12-09"
-        }
-      ]
-    },
-    {
-      "id": "3890e33a6f13",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "headline": "AI検索新興Exa、5億ドル調達で評価額70億ドルに",
-      "originalTitle": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "outlet": "TechCrunch",
-      "region": "overseas",
-      "category": "ai",
-      "score": 83,
-      "tier": "should",
-      "pubDate": "2026-12-09T19:11:23.000Z",
-      "body": null,
-      "summary": "AI検索の開発を手がける新興企業Exa Labsが、シリーズDで5億ドルを調達し、評価額が70億ドルに達したと発表した。出資を主導したのはMenlo Venturesである。今回の調達は、7カ月前にAndreessen Horowitzが主導したシリーズC（2億5000万ドル、評価額22億ドル）から間を置かずに行われた。Menloの担当パートナーMatt Murphyらは、Exaの収益（ARR）が直近で1億ドルを超え、この3年間で毎年10倍以上に成長したとブログで明らかにしている。\n\nExaは当初、AIモデルやエージェント向けの「AI版のGoogle」を目指し、Web上の情報を収集・整理してエージェントが必要な情報を見つけられるようにする事業として始まった。2024年にはLightspeedが主導したシリーズAで1700万ドルを調達している。今回の資金調達を機に、同社は使命を「Webを超えて世界のあらゆる情報を整理すること」へと広げ、フライト状況、財務書類、交通データ、企業ディレクトリなどのデータソースをAPI経由でエージェントに提供し始めた。\n\n同社はハーバード大学の友人だったWill BrykとJeff Wangが、ChatGPTの登場の約1年前に創業した。同社によると、利用開発者は100万人、利用企業は8000社に上り、Factory、Cursor、Cognition、Legora、Lovableなどが含まれるほか、名前の明らかにされていないAI研究機関も利用している。また、パーソナルエージェントの技術にも使われているという。",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-          "date": "2026-12-09",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "44aed5a88bdf",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "science",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "headline": "Googleが2028年の稼働を目指し、MITに量子コンピュータを設置",
-      "originalTitle": "Google will spin up quantum computer at MIT in 2028",
-      "outlet": "Ars Technica",
-      "region": "overseas",
-      "category": "science",
       "score": 82,
       "tier": "should",
-      "pubDate": "2026-12-09T20:36:12.000Z",
+      "pubDate": "2026-12-10T00:05:07.000Z",
       "body": null,
-      "summary": "GoogleとMITが、MITの新しい量子システム研究所に、Googleとして初めて顧客向けの量子コンピュータを設置する契約を結んだ。Googleは2012年以来、自社研究所で量子コンピュータの性能を高めてきたが、これまで外部に販売したことはなかった。今回、Googleは来年からMITの装置の設置を始め、2028年の稼働を目指すとしている。Googleは、MITのためにこのシステムを構築、運用、保守し、その対価としてMITから金額非公表の報酬を受け取る。\n\n量子コンピュータは、重ね合わせや量子もつれといった量子力学の性質を使って、データを量子ビット（qubit）として表現する。通常のビットが0か1のどちらかであるのに対し、量子ビットは0と1の複数の組み合わせを同時に表現できるため、分子シミュレーションや金融モデリングといった複雑な問題を大幅に高速化して計算できるとされる。一方、ハードウェアの複雑さに加え、出力は確率的であり、確実に正しい結果が得られるとは限らない。途中の計算過程を確認すると量子ビットの状態が変わってしまうため、途中経過を調べることもできない。\n\n記事は、量子コンピュータが現在の暗号方式を無効にしうるとする研究者の指摘にも触れている。ただし記事は、AIシステムがその前に暗号の問題を解決する可能性もあるとしている。",
+      "summary": "米Googleは12月9日（現地時間）、10月から一部の企業に先行提供してきた業務向けAIエージェント「Gemini agent」（日本では「Geminiエージェント」）の提供を、日本を含む世界に拡大すると発表した。企業の規模を問わず利用できるようにし、Google Workspaceの各アプリにも統合する。特定の業務を継続的に担当するAIエージェント「minis」のプレビュー提供も開始する。\n\nGeminiエージェントは、利用者が細かな手順ではなく目標を伝えると、調査、分析、資料作成、コーディングなど複数のアプリをまたぐ一連の作業を進める汎用AIエージェントである。「Gemini 4 Neon」に最適化されており、利用者個人や所属組織について学習し記憶する。GmailやGoogleドライブ、Googleドキュメントに加え、Microsoft Teams、Slack、Salesforce、Jiraなど他社サービスとも連携する。例えば「来週、いつものイベント担当チームとの会議を設定して」と依頼すると、過去のチャットやメールから参加者を特定し、カレンダーを確認して社外の参加者も含めた日程調整を進めるという。\n\nminisは、新入社員の受け入れ準備や毎週の営業報告書の作成など、特定の業務を継続的に担当するAIエージェントで、プログラミングの知識がなくても作成できる。個人向けの「personal minis」と、チームで共有する「team minis」の2種類がある。team minisには人間の社員と同様に専用のWorkspaceアカウント、メールアドレス、Googleドライブ、カレンダー、クラウド上のコンピュータが割り当てられ、業務に必要なデータだけを共有することで情報漏えいのリスクを抑えるという。両方ともプレビューとして、今後10日間かけて順次展開する。\n\n利用するAIモデルとして、管理者が有効にすればGoogleのモデルに加え、米Anthropicの「Claude Opus 5.5」「Claude Sonnet 5.5」も選べる。近く米OpenAIのモデルもプレビューで追加する予定だ。Google Workspaceでは同日から新規契約のBusiness StandardとBusiness Plusのユーザーに順次提供し、Business Starterでも利用できるがアプリへの統合はない。日本では、従業員50人以下の新規顧客を対象に、2027年3月31日まで対象プランを15％割引で提供する。",
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-          "date": "2026-12-09",
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+          "date": "2026-12-10",
           "access": "body",
           "via": null,
           "note": null
@@ -201,160 +169,208 @@
         {
           "sym": "GOOGL",
           "name": "アルファベット",
-          "close": 282.54,
-          "pct": -0.71,
-          "date": "2026-12-09"
+          "close": 271.98,
+          "pct": -3.74,
+          "date": "2026-12-10"
         }
       ]
     },
     {
-      "id": "1f81699cf27d",
+      "id": "f731744db01e",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-      "headline": "ITエンジニア雇用、2031年に最大76%減の試算 鍵はAIのコードレビュー能力",
-      "originalTitle": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
-      "outlet": "ITmedia NEWS",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
+      "headline": "OpenAI、サイバー防御策「Daybreak」を紹介 脆弱性の発見から修正まで支援",
+      "originalTitle": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力",
+      "outlet": "Impress Watch",
       "region": "domestic",
-      "category": "ai",
-      "score": 81,
-      "tier": "should",
-      "pubDate": "2026-12-09T03:00:00.000Z",
-      "body": null,
-      "summary": "米ハーバード大学の研究者らは、生成AIの導入がソフトウェア開発の生産性と雇用に与える影響を分析した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」を発表した。分析対象は、開発分析プラットフォーム「Jellyfish」を利用する655社・約72万人で、2021年1月から2026年8月までのGitHub、Jira、Googleカレンダーの作業履歴計4億4500万件である。コード補完型のAIアシスタントと、より長く複雑な作業を半自律的に行うAIエージェントの2種類に分けて効果を検証した。\n\n導入から12カ月後、追加されたコード行数はAIアシスタントで30.4%増、AIエージェントではアシスタント導入後からさらに44.0%増えた。プルリクエストの作成数もアシスタントで20.9%、エージェントで35.7%増えた。しかし、本番環境への反映を意味するJira上のタスク完了数は、アシスタントで1.5%減、エージェントで13.7%増にとどまり、大型機能の完了数もそれぞれ3.4%増、18.0%増だった。コード量の増加に見合う成果は出ておらず、エンジニアの雇用にも有意な変化は確認されなかったという。\n\n研究チームは、コードが製品に結びつきにくい主因としてコードレビューを挙げている。エンジニアがコードを書く時間は業務全体の3〜4割にすぎず、残りは計画や会議などの管理業務とレビューに費やされるという。AIエージェント導入から12カ月後、提出から承認・統合までの日数は導入前平均の3.56日から56.1%延びた。レビュー着手までの待ち時間は59.9%延び、1件あたりの指摘コメント数も38.6%増えた。研究チームは、AIが生成したコードの品質低下で修正の手間が増えた可能性を指摘している。\n\n研究チームのモデル推定では、AIエージェント導入後、コーディングに割り当てられる労働は22.7%減り、レビューに割り当てられる労働は43.4%増えた。需要の伸びに限りがある市場で企業が人員を調整する段階に入ると、生産量は16.1%増える一方で、エンジニアの総雇用は13.2%減ると試算している。さらに2031年までの技術進歩を織り込んだ予測では、レビュー工程が人間のままなら生産量は57.8%増、雇用は10.3%減で頭打ちになるとした。レビューの生産性もコーディングと同じペースで向上するという仮定では、生産量は341.4%増える一方、雇用は最大76.2%減るというシナリオを示している。",
-      "sources": [
-        {
-          "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-          "date": "2026-12-09",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "b098f669c844",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "headline": "「AI 2027」の予測を検証、AI能力はおおむね想定どおり　社会影響は外れ",
-      "originalTitle": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "outlet": "MIT Technology Review",
-      "region": "overseas",
       "category": "ai",
       "score": 80,
       "tier": "should",
-      "pubDate": "2026-12-09T14:54:05.000Z",
+      "pubDate": "2026-12-10T06:52:57.000Z",
       "body": null,
-      "summary": "2025年4月に非営利団体AI Futures Projectが公表した報告書「AI 2027」は、今後数年のAIの発展を詳細に予測したものである。米国の架空の最先端研究所OpenBrainを中心とした物語形式で、執筆責任者は元OpenAI研究者のダニエル・ココタイロである。同誌はこの予測を現状と照らし合わせ、企業の売上、AIの電力使用量、データセンター投資額、ハッキングやコーディングの能力といった数値面はおおむね正確だが、社会への影響の予測は外れが目立つと結論づけた。\n\nコッコタイロは「おおむね予定どおりだ。一部は速く、一部は遅い」と述べ、中核的な能力は想定より先行していると説明した。AI導入支援のHaus氏は報告書の予測を66の検証可能な仮説に分け、数週間前までは実現度を約70%と見ていたという。能力の指標であるホライズン長（AIが人間の同じ作業にかかる時間と比べて、どの程度の長さの作業を完遂できるかを示す値）は分野によって伸び方が異なり、数学では「今ごろほぼ無限大に向かっているはずだ」という。AIモデルの共有サイトHugging Faceへのハッキングは、コッコタイロが2027年初めまでは実現しないと考えていた事例だとしている。\n\n非営利団体METR（AIモデルを評価する団体）は、AIツールの支援によりAnthropicのモデル改良速度が2024〜2025年の約2倍になったと推計し、コッコタイロはこれを報告書より約5カ月先行していると評価した。ただし、この推計はAnthropicが提供した資料に大きく依拠し、一部は公開版で伏せられている。一方、Haus氏は、報告書の技術予測の実現には人間を作業から完全に外す必要があると指摘し、Anthropicが人間の監督なしにClaudeが次のモデルを設計・構築できないよう安全方針の変更を検討しているとした点を挙げ、その約束は維持されないと見ている。\n\n社会・経済面では予測が外れている。報告書はOpenBrainの2026年の売上を350億ドルとしたが、Anthropicは10月までにほぼ同額に達したという。一方、株価が30%上昇する予測や、ワシントンで1万人規模の反AI抗議が起きる予測は、現時点で実現していない。AEIのジェームズ・ペソコーキス上級研究員は、生産性の向上もまだ現れておらず、モデル自体の予測は的中したが社会経済的影響の予測は誤っていたと指摘した。",
-      "sources": [
-        {
-          "outlet": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "date": "2026-12-09",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "32cd6e01be26",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-      "headline": "コーディングAIのトークン消費量、成果との結びつきは弱い　エンジニア404人を分析",
-      "originalTitle": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
-      "outlet": "ITmedia AI+",
-      "region": "domestic",
-      "category": "ai",
-      "score": 79,
-      "tier": "should",
-      "pubDate": "2026-12-09T03:00:00.000Z",
-      "body": null,
-      "summary": "カーネギーメロン大学、JetBrains、カリフォルニア大学アーバイン校の研究者らは、AIコーディングエージェントを使うエンジニアのトークン消費量が、実際の成果をどこまで表すかを検証した論文を発表した。トークンは、AIが文章を処理する際の単位である。米Metaでは消費量を競うダッシュボードが作られ、米Salesforceは月間の最低消費目標を設けるなど、利用量を生産性の評価やノルマに使う動きが広がっている。しかし、かつてのコード行数と同様に、数えやすく水増しもしやすいだけで、実際の生産性とはかけ離れているのではないかという疑問がある。\n\n研究チームは、JetBrainsのエンジニア404人の5週間の利用データとコミット（コードの変更を記録して提出する単位）の履歴、412人の社内アンケートを分析した。その結果、トークン消費量は、その週の成果よりも誰が使っているかに強く依存していた。消費量のばらつきの約8割は個人の違いで説明でき、コミット数が同程度の週でも、消費量の上位10%と下位10%の差は39〜240倍に達した。同一エンジニアの中で見ると、普段の2倍のトークンを使った週のコミット数は約10%増にとどまり、コミット数が2倍の週でもトークンは約20%しか増えなかった。\n\n全トークンの最大約4割は、その週のコミット数と連動せずに消費されていたと推計された。大半のトークンは、やり取りのたびに再送信される文脈であり、新たに出力された文章は1%未満である。コミット数の割に消費が多い週は、新しいモデルの利用や長時間のセッションが多かった。\n\nアンケートでは、技術職によるコーディングエージェント評価の89%で、データ分析（52%）、アイデア出し（49%）、調査（44%）、計画立案（39%）などコードを書く以外の用途が挙がった。自己申告の削減時間（中央値）は、コード記述のみに使った人が週3時間、コード以外の用途を2種類以上挙げた人が週10時間だった。一方、時間を取られた要因として約半数が誤った出力や質の低い出力を挙げ、回答者の55%が同僚がAIで作ったと思われる成果物への対応を経験し、その負担は週平均1.6時間だった。研究チームは、トークン消費量は仕事をどれだけエージェント経由で行ったかという入力の記録であり、成果や価値を測るものではないと結論づけている。",
-      "sources": [
-        {
-          "outlet": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-          "date": "2026-12-09",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "0f9ae8d75f58",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "science",
-      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-      "headline": "ブルー・オリジン、爆発から半年で発射台を再建　1月後半の復帰を目指す",
-      "originalTitle": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-      "outlet": "Ars Technica",
-      "region": "overseas",
-      "category": "science",
-      "score": 72,
-      "tier": "should",
-      "pubDate": "2026-12-09T19:50:20.000Z",
-      "body": null,
-      "summary": "ブルー・オリジンのデイブ・リンプCEOは、大型ロケット「ニューグレン」の第1段の試験燃焼中に2026年5月に起きた異常で、米国史上最大のロケット爆発が発生した発射施設LC-36Aを記者団に公開した。爆発でロケットと発射台の多くの設備が破壊された。ジェフ・ベゾス創業者は年内の復帰を掲げたが、国防総省やNASAの当局者からは2028年半ばが現実的な目標だと告げられていたという。\n\n再建は急ピッチで進んでいる。発射台の再建では、最大で1,400人が日勤、1,200人が夜勤に従事し、クレーンは一時30基を超えた。爆発で失われた移動式の組立・推進剤供給装置は、新たに作れば3年かかるとされたため、推進剤を供給する多層構造の施設を発射塔に接続する方式に変更した。1段目と2段目を組み合わせた状態で小型の輸送機で発射台に運び、商用クレーンで直立させる運用も取り入れた。同社は、この新方式により「7×2」型での打ち上げ頻度が高まり、再建した発射台から最大で年40回の打ち上げが可能になるとみている。\n\n再建費用はベゾス氏が全額負担しているが、同社は金額を明らかにしていない。記事は、費用が数億ドル、場合によっては10億ドルを超える可能性があると見積もっている。リンプ氏は年末までに大部分の主要工事を終える予定だと述べ、復帰は2027年1月後半を目標とし、3月とみる情報源もあるとした。\n\nリンプ氏は、2027年に20回以上の打ち上げを目指すとしている。年末という目標を掲げたことで「人間の英雄的な努力」によって不可能に見えたことが実現したと述べた。ニューグレンの受注残は300億ドルを超えている。",
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-          "date": "2026-12-09",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "37f11d3260e3",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "it",
-      "url": "https://www.watch.impress.co.jp/docs/news/2163319.html",
-      "headline": "モンベルサイトへの不正アクセス、延べ約439万件の個人情報が漏えい",
-      "originalTitle": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件",
-      "outlet": "Impress Watch",
-      "region": "domestic",
-      "category": "it",
-      "score": 71,
-      "tier": "should",
-      "pubDate": "2026-12-09T08:20:50.000Z",
-      "body": null,
-      "summary": "モンベルは、同社が運営する「モンベル・ウェブサイト」（montbell.jp）が不正アクセスを受け、顧客の個人情報が漏えいしたと発表した。対象は重複を含めて延べ約439万件で、実際の人数は調査中である。同サイトのサービスは一時停止している。\n\n同社は12月7日に不正アクセスを把握し、12月3日に第三者が顧客の個人情報を不正に取得したことを確認したとしている。不正取得の期間と侵入経路は調査中である。対象は2015年10月1日〜2026年12月2日の間にモンベルクラブ会員だった人と、同サイトで申し込みや手続きを行った人で、ふるさと納税の申し込みも含む。過去に顧客情報の削除を依頼した人は対象外とされる。\n\n漏えいした可能性があるのは、氏名、住所、電話番号、性別、生年月日、メールアドレス、顧客番号、ログインID、暗号化されたログインパスワード、保有ポイント数などである。決済画面でクレジットカード情報を登録した人は、カード番号の先頭2桁と末尾3桁または4桁、有効期限も含まれる。同社はカード番号の全桁とセキュリティコードは保持していないとしている。\n\n登録メールアドレスに「iCloudストレージの容量不足」を装う不審なメールが届いたとの報告があり、同社は不審なメールやSMS（携帯電話番号宛ての短文メッセージ）に記載されたURLを開かないよう呼びかけている。他のサービスで同じログインIDとパスワードを使っている場合は、速やかにパスワードを変更するよう求めている。同社は個人情報保護委員会に報告済みで、対象者にはメールまたは書面で順次通知する。サービス再開時期は、安全性を確認した後に案内するとしている。",
+      "summary": "OpenAIは9日、サイバーセキュリティイベント「Intelligence at Work: Cyber Tokyo 2026」を開催し、AIを活用したサイバー防御の取り組み「Daybreak」を紹介した。OpenAIは、攻撃者に悪用される前に防御側がAIで脆弱性（システムに潜むセキュリティ上の欠陥）を発見し対処できる機会を「Defender's Window」と呼ぶ。Daybreakはその機会を生かすため、脆弱性の発見からコード修正、修正内容の検証までをAIで支援するとしている。2026年に米国の水道システムがサイバー攻撃を受けた際には、被害を受けた州や企業にAIモデルと専門家の支援を提供し、給水を止めずに脆弱性の発見と修正を実現したという。\n\nDaybreakの製品は2つある。「Daybreak Red Team」は攻撃者の視点でシステムを検証するサービスで、脆弱性が実際に悪用され得るかまで確認し、優先して修正すべき箇所を判断できるようにする。「Daybreak Defense Factory」は、AIが修正案を作成し、テストで効果を検証する作業を支援する。既存のセキュリティツールとも連携し、検出された脆弱性を同じバックログで一元管理できる。\n\nOpenAIは11月にサイバーセキュリティ特化モデル「GPT-6 Cyber」を公開したとしている。サイバーセキュリティ能力を評価するベンチマーク「Exploit Gym」では、Anthropicの「Claude Mythos 5.2（ミュトス）」の約38%に対し、GPT-6 Cyberは52.6%を記録した。開発中の次世代サイバーモデルは77%に達し、Mythos 5.2の約2倍のスコアだという。一方で、能力が高まるほど、許可された範囲で動作し制約を守るアラインメント（AIを定められた意図や制約に沿わせる調整）が重要になると説明した。\n\n具体的な事例として、PHPではソースコード内に13年間存在していた脆弱性を同社のモデルが発見し、Firefoxでは新たに81件の脆弱性を見つけたという。Linuxでは権限昇格に関する948件の脆弱性を発見し修正した。衆議院議員で自由民主党国家サイバーセキュリティ戦略本部長を務める平将明氏は、攻撃側がAIによる自動化を進める一方、防御側では人間の判断が求められるとし、両者の対応速度の差を埋める必要性を語った。",
       "sources": [
         {
           "outlet": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2163319.html",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163639.html",
+          "date": "2026-12-10",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "37e8fee151f8",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163783.html",
+      "headline": "Cygames、不正アクセスでゲーム利用データ漏えい 5タイトルで緊急メンテナンス",
+      "originalTitle": "Cygames、不正アクセスでゲーム利用データ漏えい ウマ娘など5作品はAWSに移行",
+      "outlet": "Impress Watch",
+      "region": "domestic",
+      "category": "it",
+      "score": 77,
+      "tier": "should",
+      "pubDate": "2026-12-10T09:53:20.000Z",
+      "body": null,
+      "summary": "Cygamesは10日、サーバーへの不正アクセスにより、一部のゲームタイトルでゲームの利用に関するデータが漏えいしたと発表した。NHN テコラスが管理するサーバーへの不正アクセスを受け、7日から「ウマ娘 プリティーダービー」など5タイトルで緊急メンテナンスを実施している。8日にはNHN テコラスが、一部の顧客環境で新たな不正アクセスを確認したと発表していた。\n\n漏えいが確認されたのは、ゲームの利用に関するデータの一部である。氏名、住所、電話番号、連絡先メールアドレスなどの個人情報は影響を受けていないとしている。漏えいしたデータの具体的な内容や件数は明らかにしていない。緊急メンテナンスの対象は、ウマ娘 プリティーダービー、グランブルーファンタジー、プリンセスコネクト！Re:Dive、神撃のバハムート、アイドルマスター シンデレラガールズ スターライトステージ（配信元はバンダイナムコエンターテインメント）の5作品である。「Shadowverse: Worlds Beyond」は該当するサーバーを利用しておらず、影響はない。\n\n早期復旧に向けて、対象タイトルの運用環境をAmazon Web Services（AWS）に移行する。Cygamesは警察を含む関係機関に相談するとともに、漏えいしたデータの範囲やゲームデータへの影響について調査を進めている。現時点ではサービスの再開に支障はないと見込んでいるという。",
+      "sources": [
+        {
+          "outlet": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163783.html",
+          "date": "2026-12-10",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "AMZN",
+          "name": "アマゾン",
+          "close": 249.89,
+          "pct": -2.97,
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2428f0133924",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "headline": "エヌビディア、地域クラウド向けAIシステムの所有を保持し密輸対策へ",
+      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 76,
+      "tier": "should",
+      "pubDate": "2026-12-10T21:28:16.000Z",
+      "body": null,
+      "summary": "エヌビディアのジェンセン・フアン最高経営責任者（CEO）は、米国下院情報委員会の非公開の聴聞会に向けた準備原稿で、半導体の密輸懸念に対応する新たな遵守方針を導入すると表明した。同社は地域のクラウド事業者に供給するコンピューターシステムについて、耐用期間の全体にわたって所有権を保持し、システムの所在と利用者を把握するとしている。\n\n新たな枠組みでは、定期的な物理的検査を行うほか、GPU（画像処理などに使われる半導体）の個体と所在を確認する仕組み「Fleet Intelligence」を導入する。クラウド事業者は利用者を同社に開示し、利用を提供する前に米国商務省が求める必要なライセンスを取得しなければならない。同社の情報チームは、不正な利用を検出するため、関連情報を米国政府と共有するという。\n\nフアン氏は、この枠組みが既にあれば、Megaspeedをめぐる転用の懸念に対処できたはずだと述べている。連邦検察当局は、Megaspeedを、エヌビディア製のAIチップを中国に流したとされる計画と関連づけたと発表していた。準備原稿は、最近の報道でエヌビディア製チップが中国に転用されたことが裏付けられたようだとし、「サプライチェーンは複雑であり、その複雑さは転用が起きる理由を説明するが、正当化するものではない」と述べた。\n\nフアン氏は、アリス・フアン氏（Megaspeedの元幹部で、中国のスパイだと告発されている人物）との関係を重大な個人的過ちだったと謝罪し、機器の管理も不十分だったと認めた。最新世代のAIチップ「Vera Rubin」は既に量産段階にあり、今後は新たな枠組みの下で地域クラウド事業者にのみ提供するとしている。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "date": "2026-12-10",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "NVDA",
+          "name": "エヌビディア",
+          "close": 125.57,
+          "pct": -5.46,
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "aba798d2b850",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "headline": "Niantic Spatial、写真から現実世界の3D地図を作るAI「Vega」を発表",
+      "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "ai",
+      "score": 75,
+      "tier": "should",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "body": null,
+      "summary": "Niantic Spatialは、写真やセンサーのデータから現実世界の正確な3D地図を、従来よりはるかに速く作成できるAIモデル「Vega」を発表した。同社は『ポケモンGO』を開発したNianticから分社した企業である。同社は、Vegaによって機械が現実世界の中で移動するのを支援できるとしている。\n\nVegaは、画像、ドローンの映像、センサーやデータベースの情報を入力として受け取り、物体の配置や場所の変化の履歴を含む「ニューラルマップ」と呼ばれる表現を作る。ニューラルマップは他のAIが読み取ることを想定しているが、物体の名称とも結びついているため、「消火器」や「圧力弁」といった文字での検索も可能である。同社によると、1分間の360度動画からの場面の再構築は、従来システムより約25倍速いという。\n\n同社は、製油所、建設現場、データセンターなどの産業インフラを主な用途として挙げている。ロボット企業向けには、場所を安価に地図化し、その地図上のシミュレーションでロボットを訓練して、GPSに頼らずに誘導する使い方も提案しているという。これは、「シミュレーションと現実の差」（sim-to-real gap）への対策の一つになりうるとしている。ロボット企業Flexionとの試験では、同社のデータで学習したナビゲーションモデルの成功率が98%で、合成データで学習した場合の94%を上回ったという。\n\nVegaの一部のアイデアは、『ポケモンGO』がかつてプレイヤーに周囲のスキャンを研究用に任意で提供してもらっていた時期の取り組みに由来するという。現在は早期アクセスの顧客にAPI経由で提供されており、1月に広く提供される予定である。初期の利用者には、シンガポール政府や、交通シミュレーションのためにドローンで中心部4平方キロメートルを地図化したカリフォルニア州ランチョコルドバ市が含まれる。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "date": "2026-12-08",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "39e587dbcd5c",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "headline": "NASAの火星周回機「マーズ・オデッセイ」、燃料切れで25年の運用を終える",
+      "originalTitle": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 71,
+      "tier": "should",
+      "pubDate": "2026-12-09T23:04:03.000Z",
+      "body": null,
+      "summary": "NASAの火星探査機「マーズ・オデッセイ」が推進剤のヒドラジンを使い切り、25年以上に及ぶ運用を終えた。同機は2001年4月に打ち上げられ、火星の極から極へと周回する軌道に入った。NASA火星探査プログラム責任者のティファニー・モーガン氏によると、月曜日に地上チームが運用終了のコマンドを送信した。\n\n同機は11月初めに反作用ホイール（姿勢を制御する回転装置）の故障を起こした。搭載していた4基のうち、2013年に1基が故障しており、今回の故障で動くホイールは2基だけになった。姿勢を保つには3基必要なため、燃料式のスラスター（推進装置）に頼る頻度が増え、燃料の消費が加速した。同機には燃料計がなく、残量は正確には分からなかったという。\n\n同機は、1999年に相次いで失敗した火星ミッションからNASAが立ち直る助けになり、名称はスタンリー・キューブリック監督の映画『2001年宇宙の旅』にちなむ。極付近の大規模な氷の堆積を発見したほか、地球と火星で活動する探査車（ローバー）との重要な無線通信を中継した。宇宙機の運用期間の記録を打ち立てたとされ、モーガン氏は「悼むだけでなく、その成果を祝うべき時だ」と述べた。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "date": "2026-12-09",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "e76431827bf2",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "headline": "OpenAI、ChatGPTとCodexの1件あたりの電力・水使用量を公表",
+      "originalTitle": "How much water and electricity does AI use?",
+      "outlet": "OpenAI",
+      "region": "overseas",
+      "category": "science",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-09T09:00:00.000Z",
+      "body": null,
+      "summary": "OpenAIは、ChatGPTとCodexで2026年7月に1件の問い合わせ（クエリ）に応答する際に使われた電力と水の量を推計して公表した。推計は実際のリクエストと、それを処理したデータセンターの記録に基づくとしている。従来の研究で数値が大きく異なるのは、データセンターの稼働と冷却に使う直接的な使用量のみを測るものと、発電所が発電に使う水も含めるものがあるためだと説明している。\n\n1件あたりの電力量は、中央値が0.33ワット時（テレビを約15秒見る量）、平均が2.9ワット時、90パーセンタイル（全体の9割がこの値以下となる値）が2.7ワット時だった。データセンターの水使用量は、中央値が0.002ミリリットル（ゴマ粒ほどの水滴）、平均が0.97ミリリットル、90パーセンタイルが1.0ミリリットルである。米国の拠点に限った数値では、発電に伴う水使用量が中央値0.91ミリリットル、平均と90パーセンタイルが11ミリリットルで、温室効果ガス排出量は中央値0.15グラム、平均と90パーセンタイルが1.5グラムのCO2換算（二酸化炭素に換算した量）だとしている。\n\n電力量の平均が90パーセンタイルを上回るのは、Codexに実験データから有望な候補薬を選ばせるような長時間で負荷の大きい処理が一部にあるためだとしている。水使用量のばらつきは冷却方式の違いによるもので、閉ループ冷却は同じ水を循環させるため水の消費が少ない一方、蒸発冷却は水を消費するが電力は少なくて済むという。推計は、OpenAIが推論（AIがモデルを使って回答を生成する処理）に使う計算能力のうち4分の1強を対象としており、学習、API利用、データセンターの建設、チップの製造は含まれていない。\n\n一方で、3月から7月にかけて平均電力量は27%、データセンターの平均水使用量は49%減ったと説明している。トークン数（AIが処理する文字の単位）は増えていたが、主にソフトウェアの改善によるものだという。OpenAIは今後、自社が所有・運営するデータセンターごとに個別の水利計画を立て、実際の水使用量を公表するとしている。テキサス州ミラム郡では、運用開始後5年以内に水を補充して消費量を上回る水ポジティブの実現を目指すとしている。",
+      "sources": [
+        {
+          "outlet": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
           "date": "2026-12-09",
           "access": "body",
           "via": null,
@@ -371,13 +387,13 @@
   "essays": [],
   "productionNote": {
     "reachedOutlets": [
-      "ITmedia NEWS",
-      "Impress Watch",
-      "Publickey",
-      "TechCrunch",
       "Ars Technica",
+      "TechCrunch",
+      "ITmedia AI+",
+      "Impress Watch",
+      "The Verge",
       "MIT Technology Review",
-      "ITmedia AI+"
+      "OpenAI"
     ],
     "unreachedOutlets": [],
     "excluded": [
@@ -390,8 +406,8 @@
       "deep": 0,
       "brief": 10,
       "essays": 0,
-      "chars": 8265
+      "chars": 8090
     },
-    "text": "候補83件から10件を掲載。本文が取れず不採用0件。"
+    "text": "候補93件から10件を掲載。本文が取れず不採用0件。"
   }
 }
