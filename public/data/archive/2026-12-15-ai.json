@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-15",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-14T21:40:58.479Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 13,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "5ea1f20fcb27",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "headline": "OpenAI、リーマン予想などの証明を主張しAI生成の論文原稿12本を公開",
+      "originalTitle": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 92,
+      "tier": "must",
+      "pubDate": "2026-12-14T02:31:32.000Z",
+      "body": null,
+      "summary": "OpenAIは12月12日、AIによる数学の研究成果を公開しているGitHubリポジトリ「openai/math」に、リーマン予想やabc予想、シャヌエル予想などの難問を証明したとする論文原稿12本を追加した。成果を生んだのは名称非公表の未公開の社内AIモデルである。OpenAIは、これらを完成された学術論文ではなく生の研究データとして位置付けている。\n\nリーマン予想は素数の分布に深く関わる難問で、1859年に提唱された。クレイ数学研究所がそれぞれ100万ドルの懸賞金を設定した「ミレニアム懸賞問題」の一つでもある。今回の原稿は、リーマン予想を一般化した「拡張リーマン予想」を証明したとしている。OpenAIは、古典的なリーマン予想についてもLean（証明の正しさをコンピュータで検証するツール）による証明ができたとしている。\n\nabc予想は、a＋b＝cを満たす互いに素な正の整数と素因数の関係についての予想である。2012年に京都大学の望月新一氏が証明を発表したが、数学界で広範な合意には至っていない。OpenAIの原稿は、abc予想をより一般的な数の体系である数体にまで拡張して証明したとしている。シャヌエル予想などには、11月24日に同社が発表したテンソルの幾何学的理論を発展させた「算術的テンソル幾何」を用い、ネイピア数eと円周率πの間に整数係数の多項式で表せる代数的関係が存在しないことなどを示したとしている。\n\n背景として、Anthropicの数学者レベント・アルポーゲ氏は11月20日にリーマン予想の証明と形式的検証の完了を発表していた。同氏は12月7日には同僚とともに「Claude」を使い、今回の対象と重なる複数の問題で成果を得たと発表しており、OpenAIはこれにも言及している。クレイ数学研究所は12月4日に声明を出し、この発表を歴史的に極めて重要な出来事と評価した。一方で、人間が証明を厳密に理解するには困難な道のりがあるとの認識を示し、証明の正しさだけでなく数学界での幅広い受容を時間をかけて評価する原則は有効だとしている。\n\nリポジトリは10月の公開以降、AIによる成果を随時追加しており、掲載原稿は現在748本に上る。主要な成果の約42％についてLeanによる形式化が完了しているが、検証の状況は成果ごとに異なる。10月には符号の誤りを理由に3本の原稿を撤回した経緯もある。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "250fe17bbcbb",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://openai.com/index/meet-skydive",
+      "headline": "OpenAI、音声や文字で画面を操作する新機能Skydiveを公開",
+      "originalTitle": "Meet Skydive",
+      "outlet": "OpenAI",
+      "region": "overseas",
+      "category": "ai",
+      "score": 86,
+      "tier": "must",
+      "pubDate": "2026-12-14T18:00:00.000Z",
+      "body": null,
+      "summary": "OpenAIは、音声または文字で指示すると、コンピュータ上で作業を実行する新しいインターフェース「Skydive」を、macOS版ChatGPTデスクトップアプリで提供開始した。同社は、既存のChatGPTのコンピュータ操作機能より10倍以上速いとしている。画面を見ながらクリック、入力、アプリの操作を行い、利用者は作業の様子を見て、途中でフィードバックを与えたり方向を変えたりできる。\n\n提供対象は、欧州経済領域（EEA）・英国・スイス以外のProユーザーと、全世界のBusiness Premiumユーザーである。Windows版や、EEA・英国・スイスのProユーザーへの提供は近く行うとしている。性能面では、同じモデル（GPT-6.1 Terra）を使う既存機能と比べ、応答速度がDefaultティアで17倍、Fastestティアで26倍速いと測定したとしている。デスクトップソフトの作業を評価するベンチマーク「OSWorld 2.1」では、正答率は既存機能とほぼ同等だったが、1タスクあたりの所要時間は約2分で、従来の約11分から5倍以上速くなったとしている。報告されている人間の中央値は1タスク1.6時間だという。\n\n技術面では、従来のコンピュータ操作が「スクリーンショットを撮って送る」処理を繰り返していたのに対し、Skydiveはデスクトップ全体のライブ映像を連続してモデルに送る方式に改めたとしている。音声も音声トークンとしてモデルに直接送られる。画像、映像、音声は保存されないが、安全確認で懸念が検出された場合は、指示や画面内容の要約、操作の記録が残ることがあるという。安全対策はリアルタイムで行われ、危険と判断された応答や操作は実行前に止められるとしている。\n\n利用者はマウスを動かすことでいつでも操作の主導権を取り戻せ、メッセージ送信やファイルの完全削除などの前には、確認のため数秒間停止するという。利用量はChatGPTとCodexの利用上限を共有する。上限を全て使い切った場合の目安は、Pro 100で週5時間、Pro 500（Default）で週25時間、Pro 500（Fastest）で週2.7時間、Business Premiumで週5時間とされている。アプリやWebサイトの応答速度によって速度が制約される場合があり、同社は今後も改良を続けるとしている。",
+      "sources": [
+        {
+          "outlet": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "1bea0156f764",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "headline": "Google、無料のAIエージェント「Gemini Agent」をGeminiアプリで提供開始",
+      "originalTitle": "The free Gemini Agent begins rolling out in Gemini app today",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "ai",
+      "score": 84,
+      "tier": "must",
+      "pubDate": "2026-12-14T17:00:04.000Z",
+      "body": null,
+      "summary": "Googleは、利用者に代わって複数の手順を実行するAIエージェント「Gemini Agent」の提供を、Geminiアプリで米国、カナダ、オーストラリア、韓国から始めた。複数のアプリをまたいだ多段階の作業を重視した設計だとしている。Googleは以前「Spark」というエージェントを投入していたが、記事はこれを機能が限定的だったと評し、数カ月後にGeminiアプリの「Tasks」の項目に作り直されたと伝えている。Googleは今後チャットとタスクを統合し、文脈から指示の意図を理解するとしている。\n\nGemini Agentは、Googleのサービス連携機能「Personal Intelligence」を利用できる。連携は任意で、利用者が許可すれば、設定を追加しなくてもメールの読み取りと送信、Driveのファイルへのアクセス、カレンダーの管理が可能になる。Androidでは、ベータ版のGoogleメッセージとも連携し、テキストの内容を文脈として得てメッセージを送信できるという。\n\nログイン画面に遭遇した場合は、利用者に確認したうえでGoogleパスワードマネージャーの認証情報を使える。指示に従ってGoogle Payで購入することや、価格が設定した水準まで下がった時に購入することもできるとしている。エージェントの処理はGoogleのAgent Compute Engineによる安全な仮想マシン内で行われ、AI学習へのデータ利用を拒否できる既存の設定が適用されるという。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 266.59,
+          "pct": -0.84,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9a0a7636d37d",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+      "headline": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は調査中",
+      "originalTitle": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 82,
+      "tier": "should",
+      "pubDate": "2026-12-14T06:16:05.000Z",
+      "body": null,
+      "summary": "Microsoftは12月14日（日本時間）、クラウドサービス「Microsoft Azure」で発生していた世界規模の障害が復旧したと公式ステータスページで発表した。障害は日本時間の同日午前2時20分ごろに発生し、午後1時30分に復旧した。約11時間10分にわたる障害となった。\n\n障害では、複数のリージョン（地理的に分けられたデータセンター群の地域単位）で、ストレージサービス「Azure Storage」の基盤の一部が利用できなくなった。これに依存する仮想マシン（VM）やデータベースなどのサービスにも影響が及び、ストレージへのアクセスの失敗や遅延、断続的な利用不能が起きた。ただし、影響を受けたリージョンの全ストレージリソースで障害が起きたわけではないとしている。\n\nMicrosoftは、Azure Storageのサーバを管理するソフトウェア「Host Agent（RDAgent）」でのメモリ破損が障害の一因だったとしている。障害の引き金となった処理は特定して停止させたが、どのような変更がメモリ破損を引き起こしたのかは引き続き調査中である。初期調査ではサイバー攻撃によるものだと示す証拠は見つかっていないとしている。\n\n障害発生の約3時間後には、サーバ全体を再起動せずに復旧させる手順を確立していたが、復旧ツールやアクセス権限の問題で作業の自動化が遅れた。午前8時46分には複数のストレージ基盤で並行して復旧作業を進められるようになり、午前9時28分までに影響を受けたストレージノードの約97.8％が復旧した。午後1時30分には残りの基盤にも復旧手順を適用し、関連サービスの復旧と新たな障害の発生率が通常水準に戻ったことを確認した。Microsoftは、完全復旧から72時間以内に暫定的な障害事後報告書（PIR）を公開し、最終報告書で詳しい分析結果と再発防止策を示すとしている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "MSFT",
+          "name": "マイクロソフト",
+          "close": 428.19,
+          "pct": -2.66,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "84ba1eb00f30",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "headline": "Perplexity、企業価値350億ドルで資金調達 Nvidiaが支援",
+      "originalTitle": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 80,
+      "tier": "should",
+      "pubDate": "2026-12-14T20:41:52.000Z",
+      "body": null,
+      "summary": "Perplexityのアラビンド・スリニバスCEOは、12月14日（月曜）朝のLinkedInへの投稿で、同社が評価額350億ドルの資金調達ラウンドを完了したと明らかにした。投稿では、Nvidiaから「大きな支援」を受けたとしている。一方で、調達額は公表されていない。\n\n同社は2025年9月にも、200億ドルの評価額で2億ドルを調達していた。投稿によると、売上の48％は法人向け事業によるもので、F100（Fortune 100社）のうち52社を顧客に含む。年初からの処理量は1000兆トークン超で、そのうち74％はAIエージェント（指示を受けて複数の作業を自律的に進めるAI）によるタスクだという。トークンは、AIが文章を処理する際の単位である。\n\n記事は、AIブラウザ市場への関心が薄れ、同社が懐疑的に見られていたと伝えている。そのうえで、法人向けAIエージェントには今も多くの資金が流れており、同社はその一部を獲得しつつあるとしている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "NVDA",
+          "name": "エヌビディア",
+          "close": 123.62,
+          "pct": -3.07,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "568ba423a4c2",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "headline": "Apple、Siri RecapとLive Rewindの一般公開を延期 改良続ける",
+      "originalTitle": "Apple is delaying Siri Recap and Live Rewind",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 77,
+      "tier": "should",
+      "pubDate": "2026-12-14T18:16:12.000Z",
+      "body": null,
+      "summary": "Appleは、Apple Watch Series 12とUltra 4で利用できる「Siri Recap」と「Live Rewind」の一般公開を延期すると発表した。両機能は今年中の提供を予定していたが、利用者やコミュニティからのフィードバックに対応しながら改良を続けるためとしている。Apple広報担当のニッキ・ロスバーグは、The Vergeへの声明でこの方針を述べた。両機能は開発者向け・一般向けベータ版では引き続き利用できる。\n\n両機能は「Audio Intelligence」と呼ばれる機能群に含まれる。Siri Recapは会話のAI要約を生成し、Live Rewindは直近15秒の文字起こしをApple Watchに表示する。いずれも利用者が有効にした場合のみ動作し、最新機種が必要となる。Appleのプライバシー保護は、S11チップにのみ搭載される隔離された安全な実行領域（exclave）に依存している。\n\nAppleは、Siri Recapの要約から発言者の情報を除き、Live Rewindには起動を示す音とアニメーションを設けたとしている。音声ファイルは処理後すぐに削除される。一方で、Flockカメラなどの監視技術やスマートグラスへの反発を背景に、プライバシーをめぐる議論が起きていた。The Vergeの検証では、Siri RecapがTikTokの放送音声を会話と誤認して要約することがあり、Live Rewindの音とアニメーションは騒がしい場所では気づきにくいという。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "AAPL",
+          "name": "アップル",
+          "close": 332.67,
+          "pct": -1.77,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "841bfb967b9d",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "headline": "出版社ら、Metaが数百万冊の書籍をスキャンしAI学習に使う計画だったと主張",
+      "originalTitle": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 76,
+      "tier": "should",
+      "pubDate": "2026-12-14T15:27:04.000Z",
+      "body": null,
+      "summary": "Politicoの報道によると、Metaは著作権侵害の懸念を避けるため、紙の書籍を数百万冊購入して産業用スキャナーで読み取る計画を立てていた。スキャンの過程で書籍が破棄される可能性もあったという。この計画は「Project Vellum」と呼ばれ、一時は数か月以内に最大2,000万冊を購入・スキャンする構想が含まれていた。内部文書は、出版社と数百人の作家がMetaを相手取って起こした著作権訴訟の過程で明らかになったものである。\n\n原告の出版社と作家は、Metaが海賊版の書籍で同社のAIモデル「Muse Spark」を学習させたことや、紙の書籍を許諾なしにスキャンしたことを著作権侵害だとして訴えている。同種の事例として、404 Mediaは8月にAmazonが希少本を購入してAIモデル学習のためにスキャンし、その過程で破棄していたと報じた。さらにxAIを所有するイーロン・マスク氏は7月、チームに希少本を背表紙を切ってスキャンするのではなく、手間のかかる方法で読み取るよう指示したと述べている。\n\n内部文書の社内資料には、「海賊版サイトからの学習はNG、本を購入して背表紙を切りページをスキャンするのはOK」と記されていた。この資料は、昨年の「Bartz v. Anthropic」判決に言及している。同判決では、Anthropicが学習用に書籍を購入したことはフェアユースに当たる一方、海賊版の利用は当たらないと判断された。別の文書では、Metaの社員が2週間で100万冊、最大8,000万ドルを書籍の購入に充てる案を示し、この取り組みが世界のスキャナーの供給に影響し始めていると指摘されていた。\n\nただし、Project Vellumで実際にスキャン後の書籍を破棄したかは明らかではない。Metaの広報担当Emil Vasquez氏は、The Vergeへの声明で「裁判所はこの慣行をフェアユースと認定しており、Anthropicの事例にもそれが表れている」と述べた。さらに、オープンソースのAIモデルが個人や企業の革新や生産性、創造性を支えているとし、著作物のフェアユースはこの技術を構築するための重要な法的枠組みだと主張した。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "META",
+          "name": "メタ",
+          "close": 659.14,
+          "pct": -4.1,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9e8863d4cbef",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "headline": "SpaceX、次期Starship飛行を日曜に設定 ブースター回収に向け変更",
+      "originalTitle": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 74,
+      "tier": "should",
+      "pubDate": "2026-12-14T21:28:02.000Z",
+      "body": null,
+      "summary": "SpaceXは、大型宇宙輸送機Starshipの次回試験飛行「Flight 16」を日曜に設定した。打ち上げ可能時間は75分間で、テキサス現地時間の午後3時（米東部時間午後4時、協定世界時21時）に開始する。今回は、第1段ブースター「Super Heavy」を捕獲（キャッチ）して回収するため、変更が加えられる。搭載衛星の数が少ない点について、SpaceXはブースター回収との関係を明言していないが、記事は可能性が高いとみている。\n\nFlight 16では主エンジンの停止時刻（MECO）が、Flight 15より1秒早い打ち上げ開始後2分18秒になる。ブースターは帰還噴射と着陸噴射に使う推進剤を残す必要があり、マスク氏はFlight 15後にX上で、Raptor（SpaceXのロケットエンジン）3の燃焼を1秒早く止めていれば、捕獲を試みるのに十分な推進剤が残っていたと述べた。全33基のRaptorが全開で燃焼すると毎秒約25トンの推進剤を消費するため、1秒の差も大きいという。\n\nマスク氏は、ブースターは残りの推進剤がわずかな状態で着陸する設計だとしたうえで、エンジン性能と安定性の改善（Raptor V3.2で進行中）と、ソフトウェア調整による主エンジン停止の1秒前倒しで対応すると説明した。記事は、この変更からSpaceXが、Starlinkの軌道上での接続性の段階的な向上よりもブースター回収を優先していることがうかがえるとしている。再利用こそStarshipの目的であるため、これは驚きではないとも述べている。\n\n12月21日と22日にも追加の打ち上げ機会があり、その後は米国の年末休暇期間のため運用を休止する。打ち上げの再試行が必要な場合は、1月4日に再開される予定である。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "SPCX",
+          "name": "スペースX",
+          "close": 146.95,
+          "pct": 1.51,
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6af685b932d8",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "headline": "ClickHouse、シリーズEで5億ドル調達 企業価値250億ドル",
+      "originalTitle": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "it",
+      "score": 69,
+      "tier": "should",
+      "pubDate": "2026-12-14T19:20:57.000Z",
+      "body": null,
+      "summary": "AIエージェント向けのデータベースなどを提供するスタートアップClickHouseは、シリーズE（資金調達の段階の一つ）で5億ドルを調達し、企業価値が250億ドルに達したと発表した。出資はGoldman Sachs Alternativesのグロース・エクイティ部門が主導した。\n\n同社は2026年1月に、Dragoneer主導のシリーズDで4億ドル（企業価値150億ドル）を調達していた。その後、LLM（大規模言語モデル）の観測（オブザーバビリティ）を行うオープンソースのプラットフォームLangfuseを買収した。Langfuseは、AIエージェントの動作を追跡・監視・評価する仕組みである。\n\n同社は、マネージド型のPostgresデータベースサービスと、オブザーバビリティおよびセキュリティ関連のサービスを提供している。同社によると、数ペタバイトのデータを保存でき、数十億行のデータを毎秒走査してミリ秒単位でクエリに応答できる。多数のAIエージェントが同時にアクセスする場合でも、従来のデータベースやビッグデータシステムのごく一部のコストで実現できるという。\n\n同社は2026年5月、TechCrunchに対し年換算売上高（ARR）が2億5,000万ドル、顧客数が4,000社だと明かしていた。同社によると、12月時点の顧客は5,000社を超え、Cisco、Lovable、Meta、Ramp、Sierra、Tesla、Visaなどが含まれるという。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "2c1b12bc3e93",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "headline": "ロンドンの会議で、体外受精へのAI導入は効果が確認されていないと指摘",
+      "originalTitle": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "science",
+      "score": 63,
+      "tier": "should",
+      "pubDate": "2026-12-11T10:00:00.000Z",
+      "body": null,
+      "summary": "ロンドンで開かれた英国の慈善団体Progress Educational Trustの年次会議では、体外受精（体外で卵子と精子を受精させ、受精卵を子宮に戻す不妊治療）へのAI導入が主題となった。精子や卵子の選別、受精の補助、治療の個別化などにAIや自動化を使う取り組みが広がり、「ロボットによって受胎した」とされる赤ちゃんもすでに誕生している。企業Conceivable Life Sciencesは体外受精の工程のほぼ全体を自動化することを目指しており、同社のジャック・コーエン最高科学責任者は、メキシコのクリニックで成果があったとする一方、AIや自動化が成績を改善するという期待は「いずれもまだ証明されていない」と慎重な姿勢を示した。\n\nギリシャのアリストテレス大学のクリストス・ヴェネティス教授（産婦人科医）は、2010年代に受精卵の評価AI「Ivy」を開発したチームの一員だったと説明した。Ivyは受精卵の発育動画と妊娠の有無のデータで学習し、当初は胚培養士を上回る精度で妊娠を予測して「疑わしいほど良い」と評された。しかし、1,066人を対象とした無作為化比較試験（対象者を無作為に群分けして比べる試験）では、Ivyを使った群の妊娠率が46.5%、使わなかった群が48.2%で、成績は向上しなかった。AIは判断が速かったものの、結果が人間より優れていたとはいえないとヴェネティス氏は述べている。\n\nヴェネティス氏は、新しい方法が既存の方法に劣らないことを示す非劣性（同等以上を示す基準ではない）の考え方で比較したが、それも示せなかったと明かした。「非劣性は同等を意味しない」と指摘し、わずかに劣るAIを次々に採用すると性能が少しずつ低下していく「バイオクリープ」が起きかねないと警告した。さらに、未発表の研究では、患者を装って15種類のAIチャットボットに年齢と凍結卵子数から妊娠の確率を尋ねたところ、根拠のない数字が示されたという。同氏は「ハルシネーション（もっともらしい誤情報の生成）率は85%だった」と述べた。\n\n英国のユニバーシティ・カレッジ・ロンドン（UCL）の生殖遺伝学者ヘレン・オニール氏は、約100万人の女性の健康データなどを基に女性の健康障害を診断するAIを開発中だと説明し、自身のAIは作り話をしないと述べた。オニール氏によると、女性の健康症状について尋ねた比較研究では、MistralとAnthropicのClaudeがそれぞれ59%と83%の割合で根拠のない証拠を挙げたという。英国の医療制度NHSでAIの活用を検討するアレックス・デン氏は、AIはあくまでツールで限界があり、「AIが治療そのものになることはできない」と述べた。また、英国の医師がAIによる診療記録の作成後に結果を十分に確認していなかったとして調査を受けているという噂に言及したが、詳細は明かさなかった。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "date": "2026-12-11",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "ITmedia AI+",
+      "OpenAI",
+      "Ars Technica",
+      "ITmedia NEWS",
+      "TechCrunch",
+      "The Verge",
+      "MIT Technology Review"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った3件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 10,
+      "essays": 0,
+      "chars": 7904
+    },
+    "text": "候補75件から10件を掲載。本文が取れず不採用0件。"
+  }
+}
