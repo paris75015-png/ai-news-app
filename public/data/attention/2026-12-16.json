@@ -1,0 +1,2788 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T21:28:27.427Z",
+ "measured": {
+  "world": 16,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "sky",
+   "name": "Sky News",
+   "error": "更新が止まっている（新しい見出し 2件）"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261216-01",
+   "title": "露・ウクライナ、戦争最大規模の捕虜交換",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 37
+   },
+   "peak": 37,
+   "worldScore": 37,
+   "worldCoverage": "10/16",
+   "jpScore": 14,
+   "jpCoverage": "1/6",
+   "gap": 23,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "desc": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia and Ukraine free 1,000 prisoners of war",
+     "desc": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Russia and Ukraine Swap Record Number of POWs",
+     "desc": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "desc": "Ukraine and Russia on Tuesday both confirmed they had exchanged 500 prisoners of war each in the largest ever prisoner swap since the start of the almost five-year ⁠war. US President Donald Trump, who brokered the deal, said on Friday that around 1,702 prisoners would be swapped by each side ‌this week.",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+     "desc": "Scenes of jubilation and anxious anticipation marked the return of 500 Ukrainian servicemen from Russian captivity on Tuesday. The exchange, which also saw Kyiv release 500 Russian prisoners of war, marked the first phase of a landmark agreement between the two countries.",
+     "url": "https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia and Ukraine undertake major prisoner swap in Belarus",
+     "desc": "Russia and Ukraine exchanged at least 500 prisoners of war each on Tuesday, the defence ministry in Moscow said. Ukrainian authorities did not immediately confirm the swap, which was agreed at US-mediated talks in Abu Dhabi last month. The exchange, which is expected to be completed on Wednesday, is expected to be the biggest prisoner exchange of the nearly five-year-old war. The ministry said 500 servicemen from each side were exchanged in a border region of Belarus. Russia’s state TV...",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Prisoner swap begins between Russia and Ukraine",
+     "desc": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over.",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Christmas home-coming: Russia, Ukraine exchange 1,000 PoW's in major swap",
+     "desc": "Russia and Ukraine exchanged 1,000 prisoners Tuesday in the first phase of a swap negotiated during US-mediated talks. The exchange was expected to conclude Wednesday, potentially marking a record for prisoner swaps since Russia invaded Ukraine in 2022. Zelenskyy confirmed that some Ukrainians returning home had been held since 2022, while Russia said each side exchanged 500 servicemen.",
+     "url": "https://timesofindia.indiatimes.com/world/europe/christmas-home-coming-russia-ukraine-exchange-1000-prisoners-in-first-phase-of-major-swap/articleshow/136766710.cms",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "1,000 prisoners of war swopped, in first day of Ukraine-Russia exchange",
+     "desc": "Both the United Arab Emirates and the United States played a mediating role in the swop.",
+     "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-swop-500-pows-each-in-first-day-of-major-exchange",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - AP News",
+     "desc": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.82,
+     "title": "ロシアとウクライナ捕虜交換 500人ずつ、最大規模(共同通信)",
+     "desc": "【スキトク、モスクワ共同】ロシアとウクライナは15日、ベラルーシとウクライナの国境地帯で500人ずつの捕虜交換を実施した。交換は16日にも継続される。トランプ米大統領が明らかにしていた1702人ずつの",
+     "url": "https://news.yahoo.co.jp/articles/cd72c8ff633b064f4a9abf5730bded25a3ee027d?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-22",
+   "title": "G20でプーチン氏が映像参加、欧州がロシア批判",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 9,
+    "2026-12-15": 28,
+    "2026-12-16": 29
+   },
+   "peak": 29,
+   "worldScore": 29,
+   "worldCoverage": "8/16",
+   "jpScore": 25,
+   "jpCoverage": "3/6",
+   "gap": 4,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+     "desc": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 1,
+     "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+     "desc": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+     "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "European leaders confront Putin over Ukraine war at G20 summit",
+     "desc": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
+     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Europe Tonight: European leaders confront Putin at G20 as Kallas seeks Israel reset",
+     "desc": "European leaders confronted Vladimir Putin over Ukraine during a tense G20 video link in Miami, while the EU’s Kaja Kallas visited Jerusalem to reset ties with Israel’s new government. Meanwhile, MEPs in Brussels voted to reverse the bloc’s planned 2035 ban on new combustion engine cars.",
+     "url": "https://www.euronews.com/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.61,
+     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "desc": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "European leaders criticize Putin at G20 over Ukraine war",
+     "desc": "European leaders gathering at President Trump&#039;s Doral, Florida, golf resort for the G20 summit lashed out at Russian President Vladimir Putin over the Ukraine war. President Trump refused to criticize the leader, saying it \"takes two to tango.\" Ed O&#039;Keefe reports.",
+     "url": "https://www.cbsnews.com/video/european-leaders-criticize-putin-at-g20-over-ukraine-war/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard - AP News",
+     "desc": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard AP News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vladimir Putin steals Donald Trump’s thunder at G20 - Financial Times",
+     "desc": "Vladimir Putin steals Donald Trump’s thunder at G20 Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHVoZ3ZkTkQtS1lqNXpMNEk0dmxDX3ZYX0YzZ3UxR1JDVzQ1YTFpbGxyRWF6a0RoTHhJYUNWbFdJNk5KOXFfaVJaN2VKUG1MWlVxUkNtNWp3VHJVd2k4cnhObnFqRURlejNLUkltYkROb1RMYThlMUtWTWE2ekdoc2JJMm4?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「持論」展開のプーチン氏と「関税」自賛のトランプ氏 G20開幕",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261215/k00/00m/030/262000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「最大の貢献は戦争を終わらせること」G20でロシア批判 日米首脳会談“模索”続く(テレビ朝日系（ANN）)",
+     "desc": "G20の首脳会議が始まりました。舞台は、トランプ大統領の一族が経営するフロリダ州にあるゴルフリゾート。【画像】G20首脳会議ロシア批判相次ぐG20サミットは、記念撮影から始まりました。トランプ大統領の",
+     "url": "https://news.yahoo.co.jp/articles/ee59ea767c19272abfe4ce90d8f5ced3ba4d095c?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "欧州首脳、G20サミットでロシア批判 プーチン氏は侵略の意図否定 - 日本経済新聞",
+     "desc": "欧州首脳、G20サミットでロシア批判 プーチン氏は侵略の意図否定 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZTB6QmpSdWtBVXBKQUFkVTVyWXBnMm1nZzdiZU54OGN4eDlwVlcyRmNCa3NWMmt4eDhrSjZNMHBRSGJOR3lVeVVSU1V1MTIwRWhhcTN5Rm9CS05ZOTVvSHcwU1BaODZtZzk3OA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261208-04",
+   "title": "NY地下鉄の中国系シェフ殺害、少年を成人扱いへ",
+   "firstSeen": "2026-12-08",
+   "daysSeen": 7,
+   "history": {
+    "2026-12-08": 14,
+    "2026-12-09": 19,
+    "2026-12-10": 12,
+    "2026-12-11": 20,
+    "2026-12-14": 17,
+    "2026-12-15": 13,
+    "2026-12-16": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "6/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 20,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
+     "desc": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+     "desc": "A 17-year-old has been charged with murder and will be tried as an adult over the fatal beating of Chinese immigrant Jie Cai Liang in New York. Surveillance footage released by the Metropolitan Transport Authority shows the confrontation between Liang and three teenagers on a subway train.",
+     "url": "https://www.euronews.com/video/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.77,
+     "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+     "desc": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+     "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jacky Liang killing spurs New York to install more subway fare gates, amid safety fears",
+     "desc": "New York will install new fare gates in subway stations across the city, expanding an existing programme after the fatal beating of Chinese immigrant Jacky Liang Jiecai raised worries over safety in the transit system, officials announced on Tuesday. The state will add the tall, double-door gates to 50 additional stations, with the goal of having the more modern gates in 200 subway stops by the end of the decade. Previously, officials planned to put the new gates in 150 stations, replacing metal...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jacky Liang 'escalated' fatal subway confrontation, lawyer for 15-year-old girl charged in case Yana Jackson claims; says client did nothing wrong",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/us/jacky-liang-escalated-fatal-subway-confrontation-lawyer-for-15-year-old-girl-charged-in-case-yana-jackson-claims-says-client-did-nothing-wrong/articleshow/136770249.cms",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says - AP News",
+     "desc": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-01",
+   "title": "セルビア軍需工場の爆発、弾薬不足に影響",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 38,
+    "2026-12-15": 24,
+    "2026-12-16": 16
+   },
+   "peak": 38,
+   "worldScore": 16,
+   "worldCoverage": "5/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+     "desc": "Saturday's deadly blast in Baric has exposed the vulnerabilities of Serbia's defense industry and the challenges facing a country whose longtime rulers have been voted out but whose new leaders have yet to take power.",
+     "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+     "desc": "Massive blasts at an explosives factory near Belgrade on Saturday killed 14 people and destroyed hundreds of homes. The cause of the explosions is still unknown but officials warn that the disaster risks putting pressure on an already tight TNT supply across the region.",
+     "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbian factory held explosives above permitted limit before deadly blast",
+     "desc": "The cause of the explosion is still unknown and the Serbian authorities have not ruled out sabotage.",
+     "url": "https://www.straitstimes.com/world/europe/serbian-factory-held-explosives-above-permitted-limit-before-deadly-blast",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbian factory held explosives above permitted limit before deadly blast - Reuters",
+     "desc": "Serbian factory held explosives above permitted limit before deadly blast Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3RSNkJzYkpITlR3VjBqczF4NXc4WUFXc1E4X3Y4ck82MjFJMExKNXRqSWNEamNoMnE5X1BzakVzSGxYWFZxNHpGLXotLWFJc1AycThpejJNZkUzS3ZzM2V1cUlpdzA2TnpJb1UwdU0yQkdXS0g5SVpqb2NMb054TGtCR213REhMWHd5WTlTWlh3UFdyNkFaMXBBSTRXYmV2Qk9rU2V3SWx5eVBWa3RGTERSdm9HMWF1aWZBNExUU1U1ZjZGQWZ3TkNHME9heUN0WFE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia blast intensifies Europe’s ammunition shortage - Financial Times",
+     "desc": "Serbia blast intensifies Europe’s ammunition shortage Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMFJSaDZWWWYyU1lrTW9GREt4bC1tQmgxb0hSRW9saTFBZDBKOHJhbG5RRXBBRXQ3Z25VSUFibHk0TU9TQ2pWY1UyUERHNjJybnhrRXJONUVEMV85d0ZkU2tYZ1pTZ2JCNURIUTRsS2M5M3BBMGtrcU9wenVMV2F3N3ZXWnY?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-04",
+   "title": "インド炭鉱で爆発、多数が閉じ込め",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 16,
+    "2026-12-16": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "desc": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+     "desc": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.65,
+     "title": "Dozens of Miners Missing After Deadly Blast in India",
+     "desc": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.84,
+     "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "desc": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+     "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-08",
+   "title": "ミネアポリス射殺事件、移民当局者を起訴",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "5/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+     "desc": "In a statement, Minneapolis Mayor Jacob Frey said Pretti had \"dedicated his life to caring for others and died trying to protect his Minneapolis neighbors.\"",
+     "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+     "desc": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests. Jesus Ochoa, 44, was charged in Hennepin County with second-degree murder in Pretti’s killing, the second fatal shooting of US citizen by federal authorities in Minneapolis in less than three weeks. His death magnified growing national concerns that the...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Border Patrol agent charged with murder in Alex Pretti killing - Reuters",
+     "desc": "US Border Patrol agent charged with murder in Alex Pretti killing Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis - AP News",
+     "desc": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis AP News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Border Patrol Agent Charged in Minnesota Killing of Alex Pretti - Bloomberg.com",
+     "desc": "Border Patrol Agent Charged in Minnesota Killing of Alex Pretti Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0wyR3NFR2lsQkpiU180UW8xaGJWZzJZQmNXZW9KY2dsNkJDWnZjRnZuQmJ2azM5N0JET1JWbkpHTTVHZGFLNXRCLU9lRURRLTZMYTdXeXBQamtQZzJwamluZVY4a2xuaFlwcEVyTkhqdHVseWh2aUprbzBidzNnNGRDQWdoemh4a01YUUQ4S0VON0dKc1gwNnVNVWxIQjZrWFYyOTMwNE9ITm1ubVdpVkdRMXQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-17",
+   "title": "駐米英大使のトランプ氏評価メモが流出",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "4/16",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+     "desc": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.65,
+     "title": "UK ambassador called Trump 'more angry bird than lame duck' in memo to PM",
+     "desc": "Downing Street launches an inquiry into the leaking of Christian Turner's briefing note for UK PM Andy Burnham.",
+     "url": "https://www.abc.net.au/news/2026-12-16/uk-ambassador-trump-memo-leak-andy-burnham/107504594",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK describes Trump as more ‘angry bird’ than ‘lame duck’ in leaked memo, Times reports",
+     "desc": "The Times cited a leaked pre-G20 summit memo by Britain's ambassador to the US.",
+     "url": "https://www.straitstimes.com/world/united-states/uk-described-trump-as-more-angry-bird-than-lame-duck-in-memo-the-times-reports",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports - Reuters",
+     "desc": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG54Y2EwNWhnVk8yLUhaWkUtQk5DZ0h2cmRRQWFFb28tMU84Ykx4RHNDTndLd0lzSHpPTFhKOWtFZ3BtVGhvUlh0SkJtTnVJSzA3WWlDckRVMkF0WFEyVG1SWnNzelVFbDhsemkxb0kzcmxqQ0pjZ2EwSWRyLUp2SXNOTHNreExaQXhMcm94VWxwZlhWQzE0UTNQTkREajE2T0o4eDltSWhrT29sTEhF?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.68,
+     "title": "トランプは｢レームダックでなくアングリーバード｣ 駐米英大使→英首相のメモ流出(テレビ朝日系（ANN）)",
+     "desc": "「トランプ大統領はレームダックというよりアングリーバード」。駐米イギリス大使がバーナム首相にあてたメモが流出し、イギリス政府が調査を始めました。【画像】トランプは「レームダックでなくアングリーバード」",
+     "url": "https://news.yahoo.co.jp/articles/ebade740b65370177ec2c829de1307f83331d124?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-02",
+   "title": "トランプ氏、BBC名誉毀損訴訟で宣誓証言へ",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+     "desc": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+     "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+     "desc": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+     "desc": "A US federal judge on Tuesday scheduled President Donald Trump to sit for a deposition starting January 19 in his US$10 billion defamation lawsuit against the BBC. Federal Judge Jeffrey Kuntz signed off on the plan in court during a 15-minute hearing, after lawyers for both sides agreed on the date. The location of Trump’s January deposition was not announced. In an order issued after the hearing, Kuntz said the deposition would occur January 19-20. The order also said the parties agreed that...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC - AP News",
+     "desc": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC AP News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-05",
+   "title": "ベネズエラ、政治犯含む千人超に恩赦",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Venezuela pardons more than 1,000 people detained over political protests",
+     "desc": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+     "desc": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+     "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+     "desc": "Venezuela’s Interim President Delcy Rodriguez pardoned about 1,200 people on Monday – including hundreds held in custody – in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro.",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people - AP News",
+     "desc": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people AP News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTl1MVdiYXFXdWxSeFdjSnAzb3pncTFzaVVSM1dKRHduT3hjMU9LYjAyQWE0MllYaHM5elY3QXZnal93TXdhdS00dzZVQllqR005eUgxcFhzTzBuWUhKZS1FbFEzSjY1eTc0emxRNlpGbDhnMVNyNUJ4Rll0YW1sM1NuMnkzaDJhNjA1NDB2cmVEa3ZRbjJ5LTZQOV9hOVpKOWpmOA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-29",
+   "title": "ブラジル先住民指導者ラオニ氏死去",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 18,
+    "2026-12-16": 14
+   },
+   "peak": 18,
+   "worldScore": 14,
+   "worldCoverage": "5/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.53,
+     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "desc": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+     "desc": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "desc": "The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'A loss for all of Brazil': Brazilians mourn Amazon activist Chief Raoni",
+     "desc": "Brazilians have paid tribute to Indigenous leader and Amazon conservation activist Chief Raoni, who died aged 94. Residents in Brasília described his death as a loss for the country's cultural heritage and Indigenous communities.",
+     "url": "https://www.euronews.com/video/2026/12/15/a-loss-for-all-of-brazil-brazilians-mourn-amazon-activist-chief-raoni",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.38,
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "desc": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-11",
+   "title": "トランプ氏、G20で国際的なAI規制を拒否",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 9,
+    "2026-12-16": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+     "desc": "US President Donald Trump will try to sell world leaders on light AI regulation on Tuesday as the G20 summit near Miami wraps up, despite calls from several of his counterparts for stronger safeguards. The US president will then dine with China's Xi Jinping, less than a month before their trade truce runs out on January 10.",
+     "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump tells G20 US ‘totally rejects’ global AI oversight",
+     "desc": "The US leader favours a light-touch approach to regulating AI, which he has dubbed “superintelligence.”",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-he-will-talk-to-chinas-xi-about-potential-guardrails-for-ai",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation - Reuters",
+     "desc": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News",
+     "desc": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation AP News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-18",
+   "title": "トルコへのF35売却、トランプ氏が進展を表明",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "4/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+     "desc": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "U.S. agrees to sell Turkey F-35s, Trump says",
+     "desc": "Turkey has been banned from the F-35 program since 2019.",
+     "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
+     "desc": "US congressional action would still be required to clear the way for the sale.",
+     "url": "https://www.straitstimes.com/world/europe/trump-tells-erdogan-f-35s-are-set-to-go-to-turkey",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
+     "desc": "Trump says Turkey qualifies for F-35 jets after S-400 pledge Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-06",
+   "title": "AfD州首相、「再移住」事務所の設置を表明",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/16",
+   "jpScore": 9,
+   "jpCoverage": "1/6",
+   "gap": 3,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "desc": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+     "desc": "Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "New German far-right state premier unveils plans for 'remigration' office - Reuters",
+     "desc": "New German far-right state premier unveils plans for 'remigration' office Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVB0TjJmd2JzMzBhSWtfVWw0YkZUZmtRdmxyeURGd1B4cmxQallhWlo2QVlIVmU1TzFLeXBrYUFiZEMzSmxlMVU5dndSS3VBaEM0QThzX0U2b0pRbS1aMWVkMm1QdUVNeWhtbEpxS0thU1ZQWllFbjZ2XzJtMGRTNGxFd1FfVXZxRFNiS29xT0h3ak1GcjQtNWZLNktKWk9KeXp2VndNQTk3ZVJkbnlGcHhmUldUYWZ2bW42b3J4MUs5dHhmOTRrY1huQzE2QQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.56,
+     "title": "不法移民「再移住」 専門部門設置 独・AfD州首相が表明 難民申請者の就労義務化も(テレビ朝日系（ANN）)",
+     "desc": "ドイツ東部で新たに就任した極右政党出身のジークムント州首相は、不法移民の強制送還を強化し自発的な帰還を促す「再移住政策」を強調しました。 ドイツ東部ザクセンアンハルト州で極右政党AfD（ドイツのための",
+     "url": "https://news.yahoo.co.jp/articles/12050a3e2833366f2823261459fcf38b644c545d?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261211-01",
+   "title": "アイゼンコット氏、イスラエル首相に就任",
+   "firstSeen": "2026-12-11",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-11": 34,
+    "2026-12-14": 9,
+    "2026-12-16": 12
+   },
+   "peak": 34,
+   "worldScore": 12,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.94,
+     "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+     "desc": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+     "desc": "What does Israel's newly elected government mean for the Middle East? Lebanon and Syria are weighing the prospects, while Morocco appointed its first ambassador. Saudi Arabia faces growing US pressure to normalize ties.",
+     "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Protests erupt in Israel as Gadi Eisenkot becomes new prime minister",
+     "desc": "Gadi Eisenkot became Israel&#039;s new prime minister last week, sparking major protests in Israel. Leigh Kiniry reports.",
+     "url": "https://www.cbsnews.com/video/protests-erupt-in-israel-as-gadi-eisenkot-becomes-new-prime-minister/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-11",
+   "title": "G20、トランプ氏の名前とロゴが前面に",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.45,
+     "title": "Diplomacy and Trump branding collide at G20 summit",
+     "desc": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.92,
+     "title": "Trump puts himself at the center of G20 in Miami",
+     "desc": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "G20 or T20? Inside Trump’s logo-filled Miami summit",
+     "desc": "At the Group of 20 summit in Miami, the Trump brand is unavoidable. It appears on the crested coffee cups, bags and water bottles sold in the press centre, and across the luxury golf resort hosting visiting heads of state. As leaders from the world’s largest economies gather at Trump National Doral Miami, the US president’s private club has become both a venue for global diplomacy and a showcase for his family business, reviving questions over where statecraft ends and commercial promotion...",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378221/g20-or-t20-inside-trumps-logo-filled-miami-summit",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-03",
+   "title": "JFK空港で航空機2機接触、3人負傷",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Three people injured after planes clip tails at JFK airport in New York",
+     "desc": "Authorities say three people received minor injuries and that the airport is running as normal.",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Planes collide at JFK Airport, injuring three",
+     "desc": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Three injured after two planes collide at JFK International Airport",
+     "desc": "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\"",
+     "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-03",
+   "title": "中国北西部の地震、62人死亡",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 27,
+    "2026-12-16": 11
+   },
+   "peak": 27,
+   "worldScore": 11,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Earthquake in Northwest China Kills at Least 62",
+     "desc": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "At least 62 killed in strong earthquake in China",
+     "desc": "China&#039;s President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China&#039;s Gansu province.",
+     "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China - AP News",
+     "desc": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China AP News",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-04",
+   "title": "エヌビディア製AIチップの中国流出を巡る議論",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-09": 40,
+    "2026-12-10": 28,
+    "2026-12-11": 9,
+    "2026-12-16": 10
+   },
+   "peak": 40,
+   "worldScore": 10,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.33,
+     "title": "Will the Nvidia scandal help rival chip makers?",
+     "desc": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Can the US stop Nvidia's AI chips reaching China?",
+     "desc": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
+     "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.69,
+     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "desc": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-09",
+   "title": "EU、イスラエル新政権と関係再構築へ",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 9,
+    "2026-12-15": 11,
+    "2026-12-16": 9
+   },
+   "peak": 11,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+     "desc": "Israel&#039;s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+     "desc": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under Benjamin Netanyahu. The visit, which includes a stop in the occupied West Bank, comes as Israel continues to bomb Gaza and rights groups urge the EU to keep up pressure.",
+     "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU reviews plan to suspend Israeli start-ups from research programme as reset takes first steps",
+     "desc": "The EU is reviewing measures proposed against Israel under Netanyahu, including suspending Israeli start-ups from Horizon Europe, as Kallas met new Foreign Minister Lapid in Jerusalem. Both criticised the previous government, but Brussels wants actions to match words before any reset.",
+     "url": "https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-07",
+   "title": "EU、サハロフ賞をICCに授与",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 24,
+   "jpCoverage": "3/6",
+   "gap": -15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "International Criminal Court receives EU's Sakharov Prize",
+     "desc": "The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.",
+     "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+     "desc": "The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April. The ICC was targeted in October by Washington, which vowed to dismantle the court \"brick by brick\".",
+     "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+     "desc": "The European Parliament awarded the ICC the 2026 Sakharov Prize for Freedom of Thought in a show of support, lauding it as a \"crucial actor in the global fight to end impunity.\"",
+     "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "EU、サハロフ賞をICCに授与 トランプ政権の制裁指定に反発",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261215/k00/00m/030/260000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ＩＣＣにサハロフ賞授与 自由剥奪「傍観しない」―欧州議会",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121500817&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "欧州議会「サハロフ賞」授賞式 ICC 口座提供など支援策を「今すぐ」と訴え(テレビ朝日系（ANN）)",
+     "desc": "EU（ヨーロッパ連合）の欧州議会は15日、人権や民主主義を守る活動をたたえて贈る「サハロフ賞」の授賞式を行い、ICC（国際刑事裁判所）に賞が授与されました。 15日、フランスのストラスブールにある欧州",
+     "url": "https://news.yahoo.co.jp/articles/2213cbd518c3853b40c0f61bca3394100c1f75b7?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-10",
+   "title": "G20首脳宣言「ドラル宣言」で閉幕",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 13,
+   "jpCoverage": "2/6",
+   "gap": -4,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
+     "desc": "G20 leaders adopted a “Doral Declaration” in Miami on Tuesday without Brazil, whose name was missing from the list of members endorsing the text after it fought US-drafted language on trade and energy alongside China. The adoption broke with the G20’s practice of issuing texts only with the backing of all members. The group has no founding treaty or written rules of procedure, but presidencies have treated consensus as a requirement and fallen back on chair’s statements when it was...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "G20 draft adopts Trump’s ‘super intelligence’ label ‘out of respect’",
+     "desc": "Brazil had yet to sign the draft amid disagreements over its language on climate and workers’ rights.",
+     "url": "https://www.straitstimes.com/world/g20-draft-adopts-trumps-super-intelligence-label-out-of-respect",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ for US - Bloomberg.com",
+     "desc": "‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ for US Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDdlT21GQjJjVHkxUnQwcjMxVnZYSkpnc2xsUThpMWVYQzh4UXVjMm5OV3hESGNIUEZybnRWMjNGODdXV2RBRjRxc1hSdXRsWXBuQU5xSWRYSXlwVXRaM25hV2g5b2dWQ0R5U2dhNEV1a2N1X1o0cDZUdW4xaVp6S3ZqLTE2bU91czNSMVJyd095Wm1HeDZHbnltQUJDTjdjRzVCVm9ONjNxTWRJZzhRWUV3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.3,
+     "title": "G20、「ドラル宣言」で閉幕 トランプ氏「成功」も溝あらわに",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH6S3ZVDHUHBI02WM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "Ｇ２０首脳宣言は世界経済について「数々のショックにもかかわらず、強靱（きょうじん）さを維持している」と表明した",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121600196&g=flash&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-14",
+   "title": "教皇、AI兵器の規制と国際ルールを訴える",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 16,
+   "jpCoverage": "1/6",
+   "gap": -7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pope Leo decries dangers of AI warfare, outer space militarisation",
+     "desc": "Pope Leo warned on Tuesday of the risks posed by the military use of artificial intelligence, particularly when it comes to nuclear weapons, and urged against the militarisation of outer space. AI tools used to identify targets can significantly speed up decision-making, “while reducing the time available for careful and responsible human assessment”, Leo said in his message released by the Vatican ahead of World Peace Day on January 1. It was “a matter of considerable concern” that weapons...",
+     "url": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pope Leo warns world leaders against using AI in warfare",
+     "desc": "Pope Leo warned that artificial intelligence risks in his words \"making civilization itself less human.\"",
+     "url": "https://www.cbsnews.com/news/pope-leo-warns-ai-warfare/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI - AP News",
+     "desc": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI AP News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX2dKU28zdTc5STgtcVRhTEpQUllWcW40RGFMbS15T254R3JWSm82dkF1eE9qTjZCbC1SNzZUcXRRR2ZOZTAtTnlRYUk0SWRNd1dGMGFUVnpCaEFoNVBObmFlTXNYT3FuZlZ5eHVHRy1kWVgyRTdxUURhR1RuUUs5c3BpSGZZcTY3bTdDcUhsVFhzdjdaRzMwNUV4dHpsRmpfbVdlVDJSTXZVU2lzVGc4Vy01QUt0UQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "教皇、AI兵器の規制を 開発競争、不安招く悪循環(共同通信)",
+     "desc": "【ローマ共同】ローマ教皇レオ14世は15日、人工知能（AI）などを使って人間の介在なしに標的を識別し攻撃する兵器の利用は国際人道法違反となり得るとして、国際的な法規制を呼びかけるメッセージを発表した。",
+     "url": "https://news.yahoo.co.jp/articles/0566b2bfcb14cdf8b538b594a6c450e3d6377e59?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-15",
+   "title": "米株が続落、S&P500は1.2%安",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 1,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Live: Wall Street worries drive another losing session, ASX set to fall again",
+     "desc": "The ASX is set for its fourth losing session as the selling continues on Wall Street. Follow the day's events and insights from our business reporters on our live blog.",
+     "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates - AP News",
+     "desc": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates AP News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "NYダウ朝高後に下落、一時300ドル安 NVIDIAが3%安 - 日本経済新聞",
+     "desc": "NYダウ朝高後に下落、一時300ドル安 NVIDIAが3%安 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbGo3VEZFUTE2SnhyUVg1M0pNLXhDZmZPY1lPMFNrdmNOWDdpRnl1NVBfQ25IUG1xb2lPLXg0NjI3U19iZGdYQVJ0Ulo2TXBkWXRXemRMMERVek1BbGYyZXpLRVN1dXk2WWRVUw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-16",
+   "title": "オラクル、OpenAI案件を前倒し完了 株高",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
+     "desc": "Oracle jumps but US stocks close down as energy shares weigh Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers - Bloomberg.com",
+     "desc": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObWE4ZUphcU85Y2F2ZjlQOGdqTWlDdVpEaWZ3QTJkNzZ1OUtjUjlFMThGalJ1WGFqMzRpSlQ4OU1ZdTQ2T19fZDFCamhkQ2xFUHVBOV9mbnFUM1hzTlQ5QTZOX016RXB4THJIczVwc0VNU0dXY3d4bWFNTXA4VDhxbHZyX0oySDdiOFRrVGJwbjZHR2UyQS1WMWs2MEVzZkZ3VTJNQVNYckZyeGJDdHFFM2Z2R201UQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Oracle says it completed OpenAI project early, boosting investor outlook - Financial Times",
+     "desc": "Oracle says it completed OpenAI project early, boosting investor outlook Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-20",
+   "title": "ブラジル・カナダ・メキシコ、協力の枠組み",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+     "desc": "DORAL, Florida, Dec 15 - Brazilian President Luiz Inacio Lula da Silva said on Tuesday that Brazil, Canada and Mexico had launched a \\\"new framework for cooperation\\\" following a meeting of their leaders on the sidelines of a G20 summit hosted by US President Donald Trump.",
+     "url": "https://www.straitstimes.com/world/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks - Reuters",
+     "desc": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Brazil, Canada, Mexico to Form Group to Curb Trump Influence - Bloomberg.com",
+     "desc": "Brazil, Canada, Mexico to Form Group to Curb Trump Influence Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWIxRHdvZHEyMktJN2hocDdqMWFvZ3NNZkQ3cXhxYVA4WHcwdGF1Z3NwLUIwTkNPbzdIYWpXYVRCSGN2VDJYcXMyTTU1dGozUlFLMEdSRzh4TEd2OTAyeUdXSUdMX2l0MmtEYmNPa3JoMno1X0k0eldWeEpNUFdpZmUtdHp0eFFoOUNWQjNBbXJDWWIxbVJvWEt0dGFPbEpaV3RwVFFXYlBqdEZBVHhwejlR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.65,
+     "title": "トランプ氏主催G20で米国に対抗か ブラジル・カナダ・メキシコが新たな枠組み(テレビ朝日系（ANN）)",
+     "desc": "トランプ大統領が主催するG20サミットで、アメリカに対抗する動きが表面化しました。ブラジル、カナダ、メキシコの3カ国が新たな協力の枠組みを立ち上げることで合意しました。 ブラジルのルラ大統領は15日、",
+     "url": "https://news.yahoo.co.jp/articles/a4d9fc848c7dfeb1c8a64b70dd060e874a3d8cc5?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-26",
+   "title": "コロンビアで爆発・ドローン攻撃、50人超負傷",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "More than 50 injured in explosion at concert in Colombia",
+     "desc": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "More than 50 injured in explosion during village festival in Colombia",
+     "desc": "Colombian President Abelardo De La Espriella has vowed to wage war on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
+     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Drone attack injures more than 50 people in southwest Colombia",
+     "desc": "BOGOTÁ, Dec. 15 - A drone-launched attack injured more than 50 people in Inza, in southwestern Colombia, according to a preliminary report, President Abelardo De La Espriella said on Tuesday.",
+     "url": "https://www.straitstimes.com/world/drone-attack-injures-more-than-50-people-in-southwest-colombia",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-20",
+   "title": "豪ウールワースへのサイバー攻撃、首相が協議",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-09": 8,
+    "2026-12-10": 17,
+    "2026-12-11": 7,
+    "2026-12-16": 9
+   },
+   "peak": 17,
+   "worldScore": 9,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.53,
+     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "desc": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.85,
+     "title": "Live: PM to discuss cyber attacks at national cabinet meeting",
+     "desc": "Anthony Albanese will convene a national cabinet meeting next week to discuss artificial intelligence and cyber attacks. Follow live.",
+     "url": "https://www.abc.net.au/news/2026-12-16/federal-politics-live-blog-albanese-g20/107502198",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-04",
+   "title": "ハイチの治安作戦で約300人死亡、国連非難",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.74,
+     "title": "UN decries Haiti raids that killed nearly 300 people",
+     "desc": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+     "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+     "desc": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
+     "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-30",
+   "title": "韓国、無料の国産AIサービスを提供",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.74,
+     "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+     "desc": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+     "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "South Korea takes on ChatGPT with its own free AI service - Financial Times",
+     "desc": "South Korea takes on ChatGPT with its own free AI service Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzl3d3VWVUt5ZDVLcXFmSkVVMDF4Zkc2c3lxLVpKTXZtSkI3VmVTLUZ5NmlaXzRlN3NjVkU2blY0a1A1Q0NCQkdjVHNVM3VSSWE4WGFTX1dYd0NxcXhvdTRteGxtTy1HbjNvQW5Yam5GY2ZtVlpDWFdlSkVCakZrNklONEs?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-20",
+   "title": "米中首脳が16日に会談、貿易休戦延長も議題",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-14": 3,
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -2,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.39,
+     "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+     "desc": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump, Xi to Discuss AI Guardrails as G20 Leaders Warn of Risks - Bloomberg.com",
+     "desc": "Trump, Xi to Discuss AI Guardrails as G20 Leaders Warn of Risks Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "米中首脳、１６日に会談 貿易休戦延長など議題",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121500958&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-12",
+   "title": "トランプ氏、G20首脳への不満を表明",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.48,
+     "title": "'Some of them I do not like': Trump on G20 leaders",
+     "desc": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+     "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
+     "desc": "The 80-year-old Republican's decision to host the G20 festivities at two of his own properties has sparked accusations that he is blurring the lines between his business interests and the presidency.",
+     "url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-13",
+   "title": "ルビオ・バンス両氏、ラブロフ外相と同席",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.53,
+     "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+     "desc": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vance, Rubio Mingle With Lavrov After Trump’s Mar-a-Lago Dinner - Bloomberg.com",
+     "desc": "Vance, Rubio Mingle With Lavrov After Trump’s Mar-a-Lago Dinner Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVVBZzdld1ZuNXl2TFBrNkZ2Wk1jSC1WM0NYQ2I4cGJ6NTkzcVpyX0hweElHQnJBb1RGcVF0eHFzS1lna3VlR01ZeFlrSEI1YUNlaUFwNncxY2dtUHBCZl85TVBfbmdCUFpzbGVzSmZQLWJVVEduUVZhVWRkWlhCY3Fuc3lPM3M0YTRvaUJKanU1WjFTVkRSMXhUeEJHRWNDcjdFT01hbGd5THFOZWw2Sk9oQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-21",
+   "title": "カーニー首相、米と「悪い協定」は結ばず",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Canada’s Carney says he won’t make ‘bad deal’ with US",
+     "desc": "WASHINGTON, Dec 15 - Canadian Prime Minister Mark Carney said on Tuesday he would not sign a trade deal with the United States that only aims to protect the US auto industry, in comments less than three weeks before Washington has said it would hike tariffs on Canadian imports in the sector.",
+     "url": "https://www.straitstimes.com/world/canadas-carney-says-he-wont-make-bad-deal-with-us",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Canada's Carney says he won't make 'bad deal' with US - Reuters",
+     "desc": "Canada's Carney says he won't make 'bad deal' with US Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZml1TGpKZzlFQVluaTU2VWYxSXMtU0piZlVGRmw1MWNHemxXSFRGOER4aEFtWWVOSVdVOUdER0JKN2lYNk5tZlZ3QnctVnhuM0pxWEZRd2lUZHFyMWpBNGEzRWdKSzFjb2xUWEl3Nms1bGh1bkdWa1RRNElpaWxOcVVrek9nV3BkMUF2SWNEY2VDWWw0c1plRVV2SEpUel83LUE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-22",
+   "title": "AI企業、露の外国人勧誘詐欺を摘発",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "AI labs take down Russian military recruiting scam",
+     "desc": "The campaign targeted economically vulnerable people in as many as 20 countries.",
+     "url": "https://www.straitstimes.com/world/europe/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say - Reuters",
+     "desc": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-32",
+   "title": "EU、ルワンダの鉱業幹部に制裁",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 6,
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+     "desc": "In tonight's edition: The head of Rwanda's mines board is hit by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DR Congo. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. Plus Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against Ebola.",
+     "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Rwanda's president says mining minister sanctioned by EU did nothing wrong",
+     "desc": "KIGALI, Dec 15 - Rwanda's President Paul Kagame said that a senior mining official who was sanctioned by the European Union last week and sworn in as a minister on Tuesday had done nothing wrong.",
+     "url": "https://www.straitstimes.com/world/rwandas-president-says-mining-minister-sanctioned-by-eu-did-nothing-wrong",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-23",
+   "title": "イラク・バスラ沖で石油タンカーにドローン攻撃",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Drone hits tanker near Iraq's Basra oil port, officials say",
+     "desc": "BASRA, Iraq, Dec 15 - A drone attack struck a tanker as it was loading fuel near the Iraqi oil port of Basra on Tuesday, three security and port officials told Reuters.",
+     "url": "https://www.straitstimes.com/world/middle-east/drone-hits-tanker-near-iraqs-basra-oil-port-officials-say",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
+     "desc": "Drone hits tanker near Iraq's Basra oil port, officials say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-24",
+   "title": "米生産者物価、基調は強含み",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US monthly producer prices ease; underlying trend firmer - Reuters",
+     "desc": "US monthly producer prices ease; underlying trend firmer Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Underlying US Producer Prices Rise as Energy Shock Lingers - Bloomberg.com",
+     "desc": "Underlying US Producer Prices Rise as Energy Shock Lingers Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHV5UFlsRGp5czlBN21XYmdPWDJjVTRVNXhpU29lMEZKbldjaFBJNTA3R1poZmJpQlo2dlhYaWpzb2lJdzhTa3JNNmtPeS1MX0c1UEU0Q3hfSm5vWllRSTVHUXJkRTY3aXRSNE9xSWR5STJoNnI0bWE1SG5hWmFWR2VsUm9vVWJYTFJzRk9kTzZuemtMNVhwTU1QbF9lVEtuR2hKR0I4TQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-25",
+   "title": "インドとEU、投資協定の締結を見送り",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "India-EU trade deal: The real test begins for Indian firms",
+     "desc": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?",
+     "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "India and EU fail to conclude investment pact to coincide with trade deal - Reuters",
+     "desc": "India and EU fail to conclude investment pact to coincide with trade deal Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-27",
+   "title": "露の占領地で児童への愛国教育、国連報告",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 15,
+   "jpCoverage": "1/6",
+   "gap": -9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia using schools in occupied territory to erase Ukrainian identity, UN report says",
+     "desc": "Occupying forces are using schools as \"a tool to Russify and assimilate\" hundreds of thousands of Ukrainian children, said the report, based on 161 interviews with children, families and educators.",
+     "url": "https://www.euronews.com/2026/12/15/russia-using-schools-in-occupied-territory-to-erase-ukrainian-identity-un-report-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters",
+     "desc": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3VlNUtIaTBveEVBcVlqVW1qVnRiVEI2a0pNQ3NEa3RZVWpsNzQyYWVaTVROVWxscV9hLXlrcGVGRFdMaVJLTVhROE1xRmxRWHdmNWVGaEhtdHE2SnRYbDd6T0t4OGwyOGxwN0kwWmlsMDBtUm9PRElWTUtVV3VpQm5yREgwWXRsWjZlTmwzMThBd1F5czRnX0dnWkZTemVxYnlJLVczVXRiY0FzdUpKZWY4Ym9LMy1GRzNF?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "ロシア占領地で愛国教育 国連調査報告「戦争犯罪」(共同通信)",
+     "desc": "【キーウ共同】国連人権理事会が設置したウクライナでの人権侵害状況を巡る独立調査委員会は15日、ロシア当局がウクライナの占領地域の子どもたちに対し、ロシアへの愛国心を求め、ウクライナ侵攻を肯定する教育を",
+     "url": "https://news.yahoo.co.jp/articles/e23636a44c80a5c21f1fac53afa2b89e27f0075d?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-28",
+   "title": "Mercuria、タンカー運賃の訴訟で敗訴",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates - Bloomberg.com",
+     "desc": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHpka1hfeTZ2dC1WU2tXRzBSTjc1RmhWcHhBM0dWYVoxUzd2UEREVnl6NGZaQXFqZ2duSEthd18tZVVURGluV3RENHpzNm5lS2xLZlFYcEluYkJWTzRjLUkwR055QkQ4WHZRMnFUWFhvajhZUFE4RGh4Q08wY2lYb0tVazhvTEluUXc0MUZMaVBHWlFYeWtsQ1p4Tm4zY2VENzJPU2FkR2FiY0lYbUh6cHhvOA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses - Financial Times",
+     "desc": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2JuZ29aSEE5UGlRVkd3QlpnMF9TVXpLMXE1UmpNLXBDSTQzMDc1NDdKU0UzUGJScnpJQldfenBuZUZDOXAzU1YxUDZjbEJEUUdOU0c1YThpdFhLQ2RQWkphYkstWlRDT2YxeGlmazB4QlpjWVFldWVLUEoxdHRENTc5M2U?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-29",
+   "title": "バフェット氏、家族と従業員に遺贈",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ - AP News",
+     "desc": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ AP News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Warren Buffett’s final payout: $180mn in parting gifts for friends and family - Financial Times",
+     "desc": "Warren Buffett’s final payout: $180mn in parting gifts for friends and family Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX2dMVkQyc05SUTJkcUxvOE5zT3NKSGF3SXFFekppd0VlaW9IQkFfZ0RPa1N2YXR2TGUzQkJwTjFjR0lFS2xHdDNEM0M0cUxabmdMTjFVNjdqRU9CZW16ZmwxWXdfekZVMC14cDVHaF9pNHFJbVdlZWR6b25MM3Vabnoweko?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-35",
+   "title": "ブリスベン五輪、ゴルフ・馬術が除外の危機",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "1/16",
+   "jpScore": 12,
+   "jpCoverage": "1/6",
+   "gap": -6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 1,
+     "title": "No automatic inclusion for hockey, equestrian at Brisbane Olympics",
+     "desc": "The first 38 of 47 IOC-proposed disciplines are being recommended to the IOC Session for inclusion in the Brisbane 2032 Olympic program. Here's the list.",
+     "url": "https://www.abc.net.au/news/2026-12-16/brisbane-2032-olympic-games-sport-inclusion-list/107504718",
+     "via": null
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.71,
+     "title": "ゴルフや馬術などブリスベン五輪から除外危機 フットサルが候補に",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH5FDYVDHUTQP01TM.html?ref=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-07",
+   "title": "イスラエル政府、10月7日攻撃の調査を承認",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 18,
+    "2026-12-15": 25,
+    "2026-12-16": 5
+   },
+   "peak": 25,
+   "worldScore": 5,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "desc": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel&#039;s new government approves official inquiry to Oct. 7 attack",
+     "desc": "The Oct. 7, 2023, attack by Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 others hostage.",
+     "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-19",
+   "title": "米ベトナム貿易協定、関税ほぼ撤廃へ",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 5
+   },
+   "peak": 5,
+   "worldScore": 5,
+   "worldCoverage": "2/16",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.33,
+     "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+     "desc": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods - AP News",
+     "desc": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods AP News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-09",
+   "title": "高市首相と習主席、G20会場で1分半立ち話",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/16",
+   "jpScore": 25,
+   "jpCoverage": "3/6",
+   "gap": -22,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Xi Jinping and Japan’s Takaichi speak for 90 seconds in rare encounter at G20 summit",
+     "desc": "Chinese President Xi Jinping and Japanese Prime Minister Sanae Takaichi held a rare face-to-face conversation at the G20 summit in Miami on Tuesday, more than a year after a diplomatic row over Taiwan sent relations between Asia’s two largest economies into a tailspin. The exchange, lasting about 90 seconds, appeared to be the longest between the two leaders since the dispute erupted in November last year. Footage from the summit venue showed Takaichi, wearing a green jacket, joining a...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378227/xi-jinping-and-japans-takaichi-speak-90-seconds-rare-encounter-g20-summit",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高市首相が習主席と立ち話 G20会場で1分半 前日には握手",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261216/k00/00m/030/003000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高市首相、習主席と立ち話 Ｇ２０討議開始前に１分半",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121600067&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高市早苗首相、中国の習近平氏と1分半ほど立ち話 連日の接触 - 日本経済新聞",
+     "desc": "高市早苗首相、中国の習近平氏と1分半ほど立ち話 連日の接触 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbkNuOHY1akVJZEthREJwWGszcjIyb0htUWVmOXpwYUdrcFVwX1MwaFZkUlllRWk2QzZOYVBsWjZWY0oxWVdkUlh6VmQxTkYzNldfdDh4dENNUEtmWW10LXBGWVMtendoWERFXw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-12",
+   "title": "陸自3尉死亡、私的「訓練」の報告対応が問題に",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 0,
+    "2026-12-15": 0,
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 49,
+   "jpCoverage": "4/6",
+   "gap": -49,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.91,
+     "title": "陸自報告を鵜呑み、後手に回った小泉氏 私的「訓練」の実態解明は",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH3R12VDHUTFK00MM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261215/k00/00m/010/255000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121501009&g=flash&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "3尉死亡 陸自トップが対応を釈明",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-31",
+   "title": "新潟の小学校で児童に「踏み絵」",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 26,
+   "jpCoverage": "2/6",
+   "gap": -26,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "児童に「踏み絵」、新潟の小学校でも 「理解深めるため演技させた」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH4TKFVDHUOHB001M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.6,
+     "title": "新潟の学校でも児童に「踏み絵」",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-32",
+   "title": "横浜市、市長も対象のパワハラ防止条例を可決",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": -14,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.36,
+     "title": "市長も対象のパワハラ防止条例、横浜市議会で可決 前市長の問題受け",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH20LJVDHULOB005M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "パワハラ問題の横浜市、ハラスメント防止条例可決 市長も対象に",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261215/k00/00m/310/248000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-33",
+   "title": "3COINS、新作ボードゲームの発売中止",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 15,
+   "jpCoverage": "2/6",
+   "gap": -15,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.4,
+     "title": "3COINS新作ボードゲーム発売中止",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "パル、3COINSの新作ボードゲーム発売中止 既存作品と類似性の指摘 - 日本経済新聞",
+     "desc": "パル、3COINSの新作ボードゲーム発売中止 既存作品と類似性の指摘 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQkx1QTFURl9CdWlzcUVsRlJrSUR2NUZ6ZW0zTVFBUXltUnRieFo3ZjZrbmNiNWtkVVNJcnNycEN4MHpzQ1lNQmFaSlg3ZzU2eUpSS1c4NDJ0SGl3SExCUUNibmlyMXdNbV9mWg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-34",
+   "title": "トキエア、民事再生法の適用を申請",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -23,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "民事再生申請のトキエア社長「経営能力が欠けていた」 当面は続投",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH3V66VDHUOHB00GM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.9,
+     "title": "就航わずか3年 トキエア経営破綻",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-36",
+   "title": "総務省、SNS偽情報対策の指針・報告書案",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 15,
+   "jpCoverage": "2/6",
+   "gap": -15,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.39,
+     "title": "選挙の偽情報対策 SNS事業者向けの指針案に「表現の自由」配慮も",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH33KVVDHULFA00KM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "SNS偽情報対策、警告表示や過料導入求める 総務省有識者が報告書案 - 日本経済新聞",
+     "desc": "SNS偽情報対策、警告表示や過料導入求める 総務省有識者が報告書案 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1VjA4R00zYXg5MTVXWW11U3UxdjNla0U0bWgxZDU3M2ktc0x4TE1Rdk9FUFF0cXV3Z0dkekRha0tmaDdFUWtmYlVYZzVQNWMzZDByM3ljdE0zd3hMYTBYRDVrMFFicWgydC12dA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-37",
+   "title": "安保3文書原案、原潜導入の検討を明記",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 16,
+   "jpCoverage": "2/6",
+   "gap": -16,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "原潜の導入「検討の上、速やかに結論」 安保3文書、原案を与党提示",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH3PWNVDHUTFK005M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "安保3文書、原潜導入の検討を明記「速やかに結論」 原案判明",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261215/k00/00m/010/252000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-38",
+   "title": "東大出身議員が「国会赤門会」を発足",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-16": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/16",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "東大出身議員が「赤門会」 国会",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121501177&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "東大卒議員が「国会赤門会」、会長に茂木氏 林・玉木・福島氏も参加 - 日本経済新聞",
+     "desc": "東大卒議員が「国会赤門会」、会長に茂木氏 林・玉木・福島氏も参加 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BMk44QVkxQ3R0cGJKNXBKMUQ2QUxib0xWbmdiME1INlFaUHJ2Ql84UWY0ZVNFTUp4bVZpbHBUazJIVXVUNEZqMXU2enpEbWUtWTZramY4VXZNX1pOdHJsWTc0WmxpYkw0SERBcA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  }
+ ]
+}
