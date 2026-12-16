@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-17",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-16T21:38:31.862Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 13,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "49d14c1f92e5",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "headline": "グーグル、サイバー防御向けAIモデル「Gemini Titanium」を発表",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "outlet": "Google AI Blog",
+      "region": "overseas",
+      "category": "ai",
+      "score": 90,
+      "tier": "must",
+      "pubDate": "2026-12-16T16:00:00.000Z",
+      "body": null,
+      "summary": "グーグルは、サイバー防御に特化したフロンティアモデル（最先端の性能を持つ大規模AIモデル）「Gemini Titanium」を発表した。承認を受けたパートナーのみが、信頼できる防御側向けプログラム「Fairwind Program」の新たな階層「Fairwind Beacon」を通じて利用できる。同階層は重要インフラ（電力や通信など社会の基盤となる設備）の防御や専門的な試験向けで、より厳しい審査と統制が課される。\n\nChromeのセキュリティチームは、脆弱性（ソフトウェアの欠陥）を自動で発見・修正するAIエージェント「CodeMender」でTitaniumを検証した。同クラスの競合モデルより5倍多い検証済みの脆弱性を見つけ、そのうち140件は未知のものだったとしている。修正パッチは、テストした他の主要モデルより高品質なものが97%を超えるケースで生成されたという。\n\n外部企業の評価も示されている。侵入テストを手がけるWizは、自社のAI侵入テスター「Red Agent」で、JavaScriptファイルに埋もれた未知の経路から認証を回避してクラウドにアクセスする例を15分で見つけたとしている。従来のエージェントが370時間以上かけても重大な発見がなかったという。Mandiant Consultingは、初期アクセス権のない検証環境で、既知の権限昇格（一般利用者が上位権限を不正に得ること）の経路を2時間以内にすべて見つけ、上級レッドチーム（攻撃側の視点で防御を試す専門チーム）の水準に並んだとしている。\n\n数値面では、既知の不具合を悪用して任意のコードを実行できるかを測るExploitBench PLUSで、成功率は63.5%だったという。また、外部の研究者5組による48時間の試験では、100件超のゼロデイ脆弱性（修正前に知られていない脆弱性）が報告され、責任ある開示の手続きが進められているとしている。",
+      "sources": [
+        {
+          "outlet": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 266,
+          "pct": 1.31,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "763f7b94f118",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "headline": "OpenAI、超知能時代でも人間の理解と統制を保つ方針を示す",
+      "originalTitle": "Preserving human understanding in the age of superintelligence",
+      "outlet": "OpenAI",
+      "region": "overseas",
+      "category": "ai",
+      "score": 88,
+      "tier": "must",
+      "pubDate": "2026-12-14T12:00:00.000Z",
+      "body": null,
+      "summary": "OpenAIは、超知能（人間を大きく上回る知能を持つAI）の時代に、人間の理解と主体性をどう保つかを論じている。同社は、AIに判断を委ねることが依存に変わると、人間の独立した判断力が損なわれるおそれがあると指摘している。悪用や経済的混乱といったリスクは別途重要だとしつつ、AIがもたらす物質的な恩恵を追う際にも、人間の知的・倫理的発展を明示的な目標にすべきだとしている。\n\n同社は、人間の理解を保つための具体策として、研究と説明責任の二つの方向を挙げている。研究面では、より能力の低いAIや人間が確実に評価できる成果を出させる訓練、AIの説明が人間の推論を助けるかを評価する可読性の向上、モデル内部を調べる解釈可能性の研究などに投資するとしている。\n\n説明責任の面では、AIの出力を人間が精査する動機を保つため、安全性ケース（安全性を示す根拠をまとめた文書）を人間が審査し、担当者が根拠を説明できる体制を求めている。また、AIがAIの次世代を設計・訓練・利用し、人間の評価を経ずに進む再帰的自己改善（RSI）は行わないとしている。AI支援の研究であっても、人間が結果を評価して採用を決める体制を保つという。\n\n一方で同社は、未解決の問いとして、誰の理解が必要か、研究者の専門性をどう維持するか、理解が個人の影響力や民主的統治にどう結びつくかを挙げている。そのうえで、人類が自らの将来に対する統制を手放す形で超知能を作るくらいなら、作らない方がよいという立場を示し、業界の各社もこの約束を引き受けるべきだとしている。",
+      "sources": [
+        {
+          "outlet": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "date": "2026-12-14",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "c2431685fe9b",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "headline": "Cloudflare年次集計、ボットが初めて人間を上回る",
+      "originalTitle": "Bots have taken over the internet. The data confirms it",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "it",
+      "score": 87,
+      "tier": "must",
+      "pubDate": "2026-12-16T14:00:00.000Z",
+      "body": null,
+      "summary": "インターネット・インフラ企業のCloudflareが公表した年次集計によると、ウェブのリクエストでボット（自動で動くプログラム）が人間を初めて上回った。同社は世界最大級のコンテンツ配信網（CDN）を運営し、インターネット通信の約20%を扱っている。自社のボット検出アルゴリズムによれば、今夏の時点でHTTPリクエストの約5件に3件がボット由来だったという。\n\nボットの内訳では、自ら識別情報を名乗るクローラーの中でGoogleが最大だが、そのシェアは1月の37%から11月の26%に低下した。一方、OpenAIとAppleのボットの通信量は大きく伸びた。目的別では、検索用クローラー（ウェブを巡回して情報を集めるボット）が、AIモデルの学習用データを集めるボットにほぼ追い抜かれたとしている。人間のアクセスも増えており、人間がボットに置き換えられたわけではない。\n\nAIエージェント（利用者に代わって作業を行うAI）の利用が増えると、ボットの通信の多くは人間に代わって行われている可能性がある。AIエージェントの運用ではAnthropicの割合が高まっており、Claudeは2026年9月にChatGPTを上回った。今年第4四半期のこれまでの平均では、AIエージェントのリクエストの約50%を占めたという。\n\n実世界の出来事も通信量に表れた。11月4日には、前日の米国の選挙で民主党が上下両院を奪還したとの速報を受け、ニュースサイトへの通信が通常より94.7%増えた。選挙を除く上位9件のうち6件はイラン戦争に関連していたという。Elon Musk氏のStarlinkは、114の国・地域で主要な5大プロバイダーの一つとなり、2026年初めの84から増えたとしている。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "4655025a1918",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "headline": "Googleが科学研究向けAIエージェント事例を公開 量子やタンパク質などで",
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "outlet": "Google AI Blog",
+      "region": "overseas",
+      "category": "ai",
+      "score": 82,
+      "tier": "should",
+      "pubDate": "2026-12-15T17:30:00.000Z",
+      "body": null,
+      "summary": "Google DeepMindの科学チームは2026年12月15日、同社のAIエージェント基盤Antigravity（アンチグラビティ）上でGemini 4を含むGeminiモデルを用い、科学者の研究を加速させた事例を公表した。対象は量子計算、オープンソースのシミュレーションソフト、タンパク質構造の予測、酵素設計など多岐にわたる。Googleは、結果を形式証明、上流に取り込まれたコード、実験室での検証で裏付けたとしている。研究者向けの無償提供パイロットには1万人超が参加し、100を超える国・地域、1800以上の機関から利用が広がっているという。\n\n量子計算の分野では、スタンフォード大学の物理学者でGoogle DeepMindの客員研究員でもあるPatrick Hayden教授が、Antigravity上のGeminiと共同で、3次元空間で電源なしに量子情報を保持できる「受動的量子メモリ」が数学的に可能であることを示した。証明は定理証明支援系のLean 4（数学の証明を機械的に検査するプログラミング言語）で形式検証されており、査読前のプレプリント（事前公開論文）として公表された。\n\nタンパク質構造予測では、2026年版の国際コンテストCASP17（構造予測の精度を競う大会）の難しい課題を対象に、Geminiが自律的なエージェント群を動かし、AlphaFold 3（タンパク質の立体構造を予測するAI）への入力となる進化的に関連する配列を生成した。新たに実験構造が公開された15の対象では、構造の一致度を示すTM-score（1に近いほど一致）の平均が、AlphaFold 3単独の0.66からGemini併用で0.84に改善した。0.90以上の高精度な予測は5件から10件に倍増したとしている。17個のサブユニットからなる環状構造では、Geminiが信頼度の高い4サブユニット部分を組み立てに使い、衝突のない閉じた環を構築したという。\n\n酵素設計では、800種類以上の酵素を設計して実験的に試験した。既存酵素への局所的な変更では、設計した30件がすべて活性を保ち、最良のものは速度が1.6倍になった。細菌由来のRubisco（光合成で二酸化炭素を取り込む酵素）では、約300件の設計のうち約3分の1が天然酵素より速く二酸化炭素を変換し、最大1.37倍になったという。オープンソースのシミュレーションソフトでは、主要な10種のうち9種を高速化し、63件の変更が本体に取り込まれ、代表的な処理の実行時間は平均最大54%短縮されたとしている。",
+      "sources": [
+        {
+          "outlet": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "date": "2026-12-15",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 266,
+          "pct": 1.31,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "9762098f81f1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "headline": "エヌビディアのフアン氏、不倫問題と中国関連調査の経緯を時系列で",
+      "originalTitle": "The unfolding Jensen Huang scandal: a timeline",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 78,
+      "tier": "should",
+      "pubDate": "2026-12-16T20:40:00.000Z",
+      "body": null,
+      "summary": "エヌビディアの共同創業者でCEOのジェンスン・フアン氏は、2026年に妻以外との不倫関係を認めた。米当局は、そのうちの一人でシンガポールのAIインフラ企業メガスピードの幹部アリス・フアン氏（血縁関係はない）が中国のスパイであり、情報を中国側に流していると見ているという。メガスピードは約48億ドル分のエヌビディア製チップを購入したと報じられ、米国とシンガポールは同社がチップを中国に不正に流していた疑いで調べてきた。\n\nニューヨーク・タイムズ紙は、従業員5人の話として、フアン氏が直属の部下で医療部門副社長のキンバリー・パウエル氏とも関係があったと報じた。両者と同社は報道を確認していない。その翌朝にはフアン氏はCEOを退任し、同日午後にはロイターが別のエヌビディア社員との不倫を報じた。2週間足らずで、トランプ大統領が取締役会に直接働きかけたと報じられた後、11月23日に復帰が発表された。\n\n12月に入ると議会での証言が相次いだ。12月3日の上院公聴会では、フアン氏が多くの質問に「覚えていない」と答え、議員から厳しい指摘を受けた。12月8日には米連邦検察が、メガスピードへのエヌビディア製GPUの転売に関与した疑いで3人を起訴し、同社は捜査に協力すると表明した。12月16日には、フアン氏が非公開の聴取で、アリス・フアン氏以外の外国人女性との関係も明らかにしたと報じられた。弁護士は、以前の供述は正確だと述べている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "NVDA",
+          "name": "エヌビディア",
+          "close": 123.28,
+          "pct": 3.41,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "33bebbd34f65",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "headline": "米FDA、多がん検出血液検査を初承認 臨床試験の結果に専門家は慎重な見方",
+      "originalTitle": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 70,
+      "tier": "should",
+      "pubDate": "2026-12-15T23:33:33.000Z",
+      "body": null,
+      "summary": "米食品医薬品局（FDA）は、50歳以上の人を対象に数十種類のがんを調べる血液検査「Galleri」を承認したと発表した。多がん検出（MCD）検査がFDAに承認されるのは初めてとなる。FDAの医療機器・放射線保健センター所長は、数十種類のがんの兆候を調べられる承認済みの選択肢が初めて得られたと述べた。\n\nGalleriは、カリフォルニア州のバイオテクノロジー企業グレイル社が開発した検査で、規制の抜け穴を利用して2021年から承認なしに販売されてきた。血中のがん由来とみられるDNA断片を次世代シーケンシングで解析し、DNAの化学的な目印（メチル化）のパターンから、がんに特有の断片を探す仕組みである。グレイル社は約100種類のがんを検出できるとしており、承認後は価格を950ドルから800ドルに引き下げると発表した。\n\n一方で、臨床試験の結果は芳しくない。大規模な試験では早期のがんを見つけられず、規模の小さな試験ではがんの65%を見逃したという。専門家は、検出されるのは早期がんより進行がんのほうがはるかに多いことや、不要な検査や不安につながる偽陽性、安心を誤らせる偽陰性のリスクを指摘している。FDAも、「がんの兆候は検出されず」の結果が出た場合でも、医師の勧める通常のがん検診を続けるよう求めている。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "date": "2026-12-15",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "f5963326b86f",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "headline": "ロシア組織、AI悪用の偽求人で外国人をウクライナ戦場へ勧誘",
+      "originalTitle": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 68,
+      "tier": "should",
+      "pubDate": "2026-12-15T22:37:30.000Z",
+      "body": null,
+      "summary": "米Anthropicは12月15日（現地時間）、ロシアの組織が「Claude」を悪用し、外国人を偽の求人でロシア軍に勧誘していたと発表した。米OpenAIと米Metaも、それぞれのサービスで関連する活動に対処した。OpenAIは同社の調査結果を独自の報告書として公開している。\n\n発覚のきっかけは、Anthropicの自動検知システムが9月に、利用規約に違反した1つのアカウントを見つけたことだった。調べを進めると、少なくとも12のアカウントと52人以上が関わる組織的な活動が浮かび上がった。Anthropicは、運営元をモスクワのソフトウェア企業Skala Technologiesと高い確度で判断し、同社を勧誘活動の隠れみのとみている。OpenAIも、Anthropicからの情報提供を受けて調査を開始した。\n\n標的は経済的に苦しい求職者である。Anthropicは、ジンバブエ、エスワティニ、コンゴ民主共和国、ボツワナ、エクアドルのほか、10カ国以上で勧誘を確認した。OpenAIの報告書には、アフリカの16カ国にインドネシア、フィリピン、イエメン、ペルーを加えた20カ国が並ぶ。\n\n勧誘の手口は次のとおりである。まずFacebookやInstagramに、運転手や配管工、技術者などの非戦闘職の求人広告を出す。約1万5000ドルの一時金と月約2500ドルの報酬をうたうが、実際の狙いは戦闘要員としての入隊である。応募者には人間の採用担当者を装うAIボットがMessengerやWhatsAppなどで対応し、その後、実際の担当者が引き継ぐ。\n\n続いて、「OneClickVisa」というAndroidアプリを、Google Playを経由せずにインストールさせる。表向きはビザ取得などを支援するアプリだが、実態は位置情報や通話履歴、SMS、カメラ、マイクにアクセスできる監視ソフトだった。アプリの画面には約1万3500～1万5000ドルの残高が表示され、ロシアに到着するまで引き出せないと説明していた。\n\nAnthropicによると、Claudeは“バックオフィス”として、応募者管理システムやアプリの開発、英語・フランス語・スペイン語の勧誘用台本の作成、国境審査で使う作り話の準備などに使われた。一方で、銀行明細の改ざんや偽の保証書の作成などは拒否したという。OpenAIは、ChatGPTが広告画像の生成や翻訳に、「Codex」がコードの作成に使われたと報告した。「Grok」や「Qwen」、「Gemma」など他社のAIも併用されていた。\n\n被害の全容は分かっていない。Anthropicが調べた記録では、9月に約190人が勧誘の対象となり、少なくとも15人がロシアに到着、1人が入隊したとされている。OpenAIによると、運営側は7万件強の見込み客を獲得したと主張しているが、記録からうかがえる契約者は2025年以降で約70人にとどまる。\n\nロシア政府の関与について、Anthropicは、ロシア連邦保安庁（FSB）や軍の徴兵機関との頻繁な接触を確認したものの、これらの機関が同社を指揮したり、資金を提供したりしている証拠は見つからなかったとしている。米New York Timesによると、Skalaは勧誘活動への関与を否定した。\n\n対策として、Anthropicは関連アカウントを停止し、新たな検知手法と、欺瞞的な勧誘に特化したポリシーを導入した。攻撃の痕跡を示す情報も公開し、各国政府や他のプラットフォームと共有している。OpenAIも関連アカウントを停止し、再発を検知する仕組みを設けた。Metaは、偽装行為や人身搾取を禁じるポリシーに違反したとして、このネットワークを削除した。New York Timesによると、Metaが対処したアカウントなどは1400件に上るという。\n\nロシアによる外国人の勧誘をめぐっては、人権団体のAmnesty Internationalも9月、欺瞞的な手法による勧誘の多くが人身売買に当たるとする報告書を公表していた。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+          "date": "2026-12-15",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "META",
+          "name": "メタ",
+          "close": 677.91,
+          "pct": 3.07,
+          "date": "2026-12-16"
+        },
+        {
+          "sym": "ANT",
+          "name": "アンソロピック",
+          "close": 131.4,
+          "pct": 1.69,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "f38feecbe57d",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "headline": "Google、判断特化型AI「Gemini Decision 2」発表 処理時間は約4割短縮",
+      "originalTitle": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-16T00:53:02.000Z",
+      "body": null,
+      "summary": "米Googleは12月15日（現地時間）、判断に特化した新AIモデル「Gemini Decision 2」を発表した。11月にリリースした「Gemini Decision 1」の後継モデルで、マルチモーダルデータや長いコンテキストの処理における判断精度を高め、処理速度も向上させた。料金は従来と同じ入力100万トークン当たり0.1ドルで、出力には課金しない。\n\n判断特化型モデルは、通常の生成AIのように回答を文章として生成するのではなく、あらかじめ用意された選択肢ごとの確率を1回の推論で返す。AIエージェントが利用するツールの選択や、コンテンツの分類、ポリシー違反の検出などに適している。入力はテキスト、画像、音声、動画、PDFに対応し、コンテキストウィンドウ（一度に扱える入力量の上限）は従来と同じ25万6000トークンである。\n\n例えば、1枚のレシートの画像から、税額の記載の有無や経費の分類、画像の鮮明さなど、複数の項目を一括で判定できる。1回の推論で最大1000件の判断を処理できる。\n\n独立評価機関Artificial Analysisによる判断能力のベンチマーク「Decision Index」では、先代の66ポイントから79ポイントに向上し、Fastino AIの「GLiDE v1.3」と並んで首位となった。1タスク当たりの処理時間は211ミリ秒から123ミリ秒に短縮した。一方、100万タスク当たりの処理コストは341ドルで、GLiDE v1.3の142ドルの約2.4倍である。\n\nGoogleは既に社内で新モデルの採用を進めており、YouTubeのおすすめ動画の品質評価や、Googleショッピングでの商品の掲載候補の選別などに活用している。11月のGemini Decisions API公開以来、社内外の開発者による判断処理の累計は300億件を超えたという。\n\n開発者は同日からGoogle AI StudioおよびGemini Decisions APIで利用できる。Google AI Studioには試作用の無料枠もある。企業向けにはGoogle Cloudでパブリックプレビューとして提供する。既存の開発者はモデルIDを「gemini-decision-2」に変更することで移行できる。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 266,
+          "pct": 1.31,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "c55bd909197e",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "headline": "Fervo Energy、米エネルギー省から最大48億ドルの融資 Google向け地熱発電所を拡張",
+      "originalTitle": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "science",
+      "score": 63,
+      "tier": "should",
+      "pubDate": "2026-12-16T17:17:57.000Z",
+      "body": null,
+      "summary": "米エネルギー省（DOE）は、地熱発電企業Fervo Energyに最大48億ドルの融資を行うと発表した。資金は、ユタ州にある強化型地熱発電所「Cape Station」の拡張に充てられる。同社は11月に、Cape Stationの発電能力が最大84ギガワットに達しうると明らかにしており、今回の融資は最初の1ギガワットの完成に使われる。\n\n強化型地熱（EGS）は、地下深部の熱を利用する技術である。Fervoによると、Cape Stationは9月に最初の33メガワットのブロックで商業運転を始めた。サイトの着工から23カ月での開始だった。同社は、以降のブロックを18カ月で完成させたいとしている。\n\n発電の主な買い手はGoogleとみられている。Googleは9月、この発電所から400メガワットを購入すると発表しており、全量が使えるようになるのは2028年の予定である。Googleは2030年6月までに追加で600メガワットを購入する選択権も持つ。Googleは、Fervoの株式公開（IPO）前から同社に出資していた。\n\n地熱発電は、トランプ政権が重視するエネルギーの一つでもある。Chris Wright（クリス・ライト）エネルギー長官は、2022年にLiberty EnergyのCEOとして、Fervoへの投資を主導していた。Fervoは、掘削技術や人材が石油・ガス分野の専門知識に大きく依存していると述べている。\n\n地熱は地下の熱を利用するため天候の影響を受けず、24時間稼働できる。こうした特性から、電力網の運用に適した電源とみられている。一方、強化型地熱は開発できる地点を広げる技術であり、10年以上前から研究されてきた。Fervoの近年の進展により、商業用の電力市場で有力な選択肢になりつつあるとされる。\n\nAIデータセンターの電力需要が増える中、ある研究では、強化型地熱が2030年までに新規データセンター需要のほぼ3分の2を賄える可能性があると示された。QuaiseやMazama Energyなども同様の需要を狙っているが、現時点ではFervoが先行している。Fervoは11月、発電所からの電力購入として120億ドル分の受注を獲得したと明らかにした。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 266,
+          "pct": 1.31,
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "0ab829fddf79",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+      "headline": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認",
+      "originalTitle": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "outlet": "Publickey",
+      "region": "domestic",
+      "category": "it",
+      "score": 62,
+      "tier": "should",
+      "pubDate": "2026-12-15T15:09:37.000Z",
+      "body": null,
+      "summary": "RISC-V International は、オープンなCPU命令セット「RISC-V」の命令セットアーキテクチャ（ソフトウェアがプロセッサに指示する命令の体系）が、ISOとIECが共同で策定する国際規格として正式に承認されたと発表した。承認されたのは「ISO/IEC 26791-1: Volume I (Unprivileged Architecture)」と「ISO/IEC 26791-2: Volume II (Privileged Architecture)」の2文書で、加盟国が1国1票で行った投票では、いずれも賛成100%、コメントなしで承認されたとされている。\n\nRISC-Vは、RISC-V Internationalのもとでオープンかつ無料で使えるライセンスが提供されているプロセッサの命令セットである。シンプルな命令体系により電力効率の高いプロセッサを実現しやすい点が特徴とされる。2023年にはGoogle、NVIDIA、Qualcomm、インテルなどが、RISC-V対応のオープンソース開発を加速させるための組織「RISC-V Software Ecosystem」（RISE）を立ち上げており、エコシステムも少しずつ形成されつつあるという。\n\nRISC-V Internationalは、今回の承認によりRISC-Vが単なるオープンな命令セットから、国際的に認められた標準へ格上げされたとしている。そのうえで、各国の政府調達や公共インフラ案件で採用されやすくなること、自動車、航空宇宙、医療など長期間の利用が求められるシステムで安心して使えること、仕様の分裂を防ぎベンダーロックイン（特定の供給元に依存し、乗り換えが困難になる状態）のリスクを下げられることを利点に挙げている。今後は国際メンバーと協力し、中国語を中心に公式翻訳に取り組むとしている。",
+      "sources": [
+        {
+          "outlet": "Publickey",
+          "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+          "date": "2026-12-15",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "Google AI Blog",
+      "OpenAI",
+      "MIT Technology Review",
+      "TechCrunch",
+      "Ars Technica",
+      "ITmedia AI+",
+      "Publickey"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った2件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 10,
+      "essays": 0,
+      "chars": 8686
+    },
+    "text": "候補89件から10件を掲載。本文が取れず不採用0件。"
+  }
+}
