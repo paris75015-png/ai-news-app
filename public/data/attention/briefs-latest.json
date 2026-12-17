@@ -1,615 +1,91 @@
 {
- "date": "2026-12-17",
- "generatedAt": "2026-12-16T21:28:13.744Z",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-17T21:28:51.607Z",
  "model": "claude-haiku-5-5",
  "measured": {
-  "world": 16,
+  "world": 17,
   "jp": 6
  },
  "articles": [
   {
-   "id": "intl-brief-2026-12-17-s-20261217-01",
+   "id": "intl-brief-2026-12-18-s-20261218-04",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "イスラエル砲撃で国連要員4人死亡、シリア南部",
-   "originalTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 30,
-   "tier": "should",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "シリア南部ゴラン高原で、国連平和維持部隊（UNDOF）の拠点がイスラエル軍の砲撃を受けた。ネパール出身の要員4人が死亡し、12人が負傷した。イスラエル軍は砲弾が「誤って」着弾したと説明し、政府は遺憾の意を表明した。アイゼンコット首相は調査を命じたとNYTは報じた。ネパールは「凶悪な攻撃」と非難し、シリア政府も強く非難した。国連安保理ではUNDOFの任務延長をめぐる投票が控えている。死者数はSCMPが2人、Euronewsが3人と報じ、媒体により差がある。",
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
-    },
-    {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Israeli strike kills four UN peacekeepers in Syria: What we know"
-    },
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-     "date": "2026-12-17",
-     "access": "headline",
-     "via": null,
-     "note": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers"
-    },
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers"
-    },
-    {
-     "outlet": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/india/two-killed-as-israeli-artillery-shell-hits-un-facility-in-syria/articleshow/136797561.cms",
-     "date": "2026-12-17",
-     "access": "headline",
-     "via": null,
-     "note": "Two killed as Israeli artillery shell hits UN facility in Syria"
-    },
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "8/16",
-    "jp": "2/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-12",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "米最高裁、トランプ氏のキャロル訴訟の上告を審理へ",
-   "originalTitle": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "headline": "英首相、貴族院を廃止し選挙制の上院設置を提案",
+   "originalTitle": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+   "outlet": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
    "region": "overseas",
    "category": null,
    "score": 24,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "米連邦最高裁は、トランプ氏の上告を審理すると発表した。対象は作家E・ジーン・キャロル氏が勝ち取った8300万ドルの名誉毀損判決だ。司法省は、職務中の行為について連邦職員は個人として訴えられないとする連邦法（ウェストフォール法）を根拠にしている。判決は、トランプ氏が2019年にキャロル氏の性的暴行の訴えを作り話だと述べたことによる。下級審は司法省の主張を退けていた。トランプ氏は性的暴行の主張を否定している。",
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case"
-    },
-    {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-17/supreme-court-to-hear-trump-appeal-of-e-jean-carroll-verdict/107509762",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Supreme Court to hear Trump's appeal of $129m verdict won by E Jean Carroll"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict"
-    },
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case - Reuters"
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump - AP News"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump - Bloomberg"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "6/16",
-    "jp": "0/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-09",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "グーグル、FTCと和解 10億ドル支払いに同意",
-   "originalTitle": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-   "outlet": "South China Morning Post",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-   "region": "overseas",
-   "category": null,
-   "score": 19,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "グーグルは、子どものプライバシーを巡る米連邦取引委員会（FTC）の訴えで、10億ドルを支払い和解することに同意した。学校が検索からAI機能を外すことも認める。学校や保護者は、子どもが使う検索の版を今後数か月で選べるという。FTCは、児童オンラインプライバシー保護規則違反としては記録的な額だと説明した。グーグルはこれまで、若年層にAIツールを押し付けていると批判されてきた。",
-   "sources": [
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement"
-    },
-    {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/united-states/google-to-pay-us1-billion-penalty-let-schools-turn-off-ai-search-features",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Google to pay US$1 billion penalty, let schools turn off AI search features"
-    },
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters"
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Google says it will let schools using its search tool opt out of AI following a $1B settlement - AP News"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Google to Let Schools Opt Out of AI in Search Under FTC Deal - Bloomberg"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Google agrees to allow schools to turn off AI features in $1bn US settlement - Financial Times"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "6/16",
-    "jp": "0/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-06",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "NY州、エヌビディアCEOの不倫巡り取締役会を調査",
-   "originalTitle": "New York AG probes Nvidia board on CEO’s affair",
-   "outlet": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 16,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "ニューヨーク州司法長官が、エヌビディアの取締役会と幹部がジェンスン・フアンCEOの不倫を知っていたかを調べている。調査は先月始まったという。フアン氏は非公開の議会公聴会で、外国籍の複数の人物との関係を認めたと関係者が明らかにした。不倫相手の一人は、シンガポールのデータセンター企業メガスパンの幹部で、米当局は中国の情報機関とのつながりを疑っている。中国は否定している。フアン氏はいったん辞任したが、トランプ大統領の介入で復帰していた。",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "New York AG probes Nvidia board on CEO’s affair"
-    },
-    {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-sources-say",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners, sources say"
-    },
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Nvidia shifts some of Healthcare VP Powell's duties to Rory Kelleher, source says - Reuters"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Nvidia Promotes Healthcare Executive After Huang Affair With VP - Bloomberg"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Nvidia executive takes on duties of employee Huang had affair with - Financial Times"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "5/16",
-    "jp": "0/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261209-01",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "ザクセン＝アンハルト州議会、公共放送の協定解消を可決",
-   "originalTitle": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-   "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-   "region": "overseas",
-   "category": null,
-   "score": 15,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "ドイツ東部ザクセン＝アンハルト州議会は、極右AfDの動議を43対39で可決した。BSWも賛成した。ARDやZDF、MDRなどに関わる州際放送協定7件を解消する準備を、州政府が進める。効力は2029年12月31日付とされる。AfDは受信料を廃止し、規模を大幅に縮小した「基礎放送（Grundfunk）」への置き換えを目指す。BSWは公共放送の全廃は求めず、専門家委員会が新制度を作るとしている。NYTは、AfDが州政権を握って初めての大きな動きだと伝えた。",
+   "summary": "英国のバーナム首相は木曜、今後10年の国家計画を発表した。計画は、任命制の貴族院を廃止し、選挙で選ぶ上院に置き換えるとしている。EUとの関係では4つの選択肢を示した。関税同盟や単一市場への参加、EU加盟までが含まれる。次の総選挙前に、望ましい案を示すという。計画は「約束されたBrexitは実現しなかった」と批判した。廃止時期について、AP通信は2030年までとし、CBSは次の総選挙以降と伝えた。",
    "sources": [
     {
      "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-     "date": "2026-12-17",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "German Far Right, in First Move Since Taking Power, Targets Public TV"
+     "note": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate"
     },
     {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
-     "date": "2026-12-17",
-     "access": "body",
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "date": "2026-12-18",
+     "access": "excerpt",
      "via": null,
-     "note": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties"
+     "note": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "U.K. leader Andy Burnham announces plan to abolish House of Lords"
     },
     {
      "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/europe/german-far-right-afd-secures-vote-to-dismantle-public-broadcasting-in-state-of-saxony-anhalt",
-     "date": "2026-12-17",
+     "url": "https://www.straitstimes.com/world/europe/uk-pm-burnham-sets-out-plan-to-replace-house-of-lords-with-an-elected-senate",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "German far-right AfD secures vote to dismantle public broadcasting in state of Saxony-Anhalt"
+     "note": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate"
     },
     {
      "outlet": "Reuters",
      "url": null,
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "German far-right AfD secures vote to dismantle public broadcasting in state of Saxony-Anhalt - Reuters"
-    }
-   ],
-   "continuity": {
-    "previousDate": "2026-12-09",
-    "previousScore": 46,
-    "note": "3日連続で報じられている"
-   },
-   "coverage": {
-    "world": "4/16",
-    "jp": "1/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 3
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-20",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "ケニアで炭疽菌感染のカバの肉を食べ5人死亡",
-   "originalTitle": "Five dead after eating anthrax-infected hippo meat in Kenya",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 14,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "ケニア沿岸部キリフィ郡で、炭疽菌に感染したカバの肉を食べた住民5人が死亡した。12歳の女児も含まれ、20人以上が入院している。発端は、川沿いで死んでいたカバの肉を村の住民が食べたことで、1週間以上前に始まった。当局は150人以上に症状が出ており、1456人が感染の危険にあるとしている。家畜の屠畜を控えるよう呼びかけ、隔離措置や大規模なワクチン接種を検討している。",
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Five dead after eating anthrax-infected hippo meat in Kenya"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "5 die in Kenya after eating anthrax-infected hippo meat"
-    },
-    {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "5 dead after eating hippo meat contaminated with anthrax in Kenya"
+     "note": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate - Reuters"
     },
     {
      "outlet": "Associated Press",
      "url": null,
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya - AP News"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "4/16",
-    "jp": "0/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-24",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "米のキューバ圧力強まる、軍事作戦計画の報道も",
-   "originalTitle": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-   "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-   "region": "overseas",
-   "category": null,
-   "score": 11,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "米誌アトランティックは、キューバの指導部を替える軍事作戦の計画が、トランプ大統領とルビオ国務長官の承認を待っていると報じた。承認は今月中にも出る可能性があるという。トランプ氏は12日、キューバへの軍事行動は「まだ考えていない」としつつ、近いうちに何かが起きるとの見通しを示した。キューバは米国との協議は行われていないと否定している。米国の制裁と石油封鎖で、キューバの農業生産は戦時並みに落ち込んだとNYTは伝えた。",
-   "sources": [
-    {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": null,
-     "note": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms"
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Could US President Trump push for military intervention in Cuba?"
-    },
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Cuba says no talks happening with US even as Trump administration ramps up pressure - Reuters"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "3/16",
-    "jp": "0/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-04",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "トランプ氏と習氏が会談、半導体で協力と中国発表",
-   "originalTitle": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
-   "outlet": "CBS News",
-   "url": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
-   "region": "overseas",
-   "category": null,
-   "score": 9,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "トランプ氏と習主席は、南フロリダで開かれたG20で会談した。中国側は、両首脳が半導体で「協力」することで一致したと発表した。FTが伝えた。一方、APは、VIP級の歓待があったものの、会談から実質的な成果はほとんどなかったと報じた。トランプ氏は、問題を避けるために話し合うと述べた。",
-   "sources": [
-    {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "Trump says he and Xi will \"talk about things in order to avoid problems\""
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings - AP News"
+     "note": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News"
     },
     {
      "outlet": "Financial Times",
      "url": null,
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "China says Donald Trump and Xi Jinping agreed to ‘co-operate’ on chips - Financial Times"
+     "note": "Palace seeks assurances over Andy Burnham’s plan to replace House of Lords - Financial Times"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "3/16",
-    "jp": "1/6",
-    "worldTotal": 16,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-17-s-20261217-08",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "アンソロピック、170億ドル規模の半導体購入で資金調達協議",
-   "originalTitle": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-   "outlet": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-   "region": "overseas",
-   "category": null,
-   "score": 9,
-   "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
-   "body": null,
-   "summary": "アンソロピックが、エヌビディア製の半導体を購入するため170億ドルの資金調達を協議中だと、ロイターが情報源をもとに報じた。ブルームバーグは、ゴールドマン・サックスとアポロがこの170億ドルの半導体向け債務取引を検討していると伝えた。FTは、エヌビディアがウォール街の資金調達を伴う形で、アンソロピックへの170億ドル規模の半導体販売に近づいていると報じた。3媒体はいずれも同じ案件を伝えている。",
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic - Bloomberg"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal - Financial Times"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "3/16",
+    "world": "7/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },
@@ -618,52 +94,68 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261217-11",
+   "id": "intl-brief-2026-12-18-s-20261218-01",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "エプスタイン文書の公開を促す新法、大統領の対応なく成立へ",
-   "originalTitle": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-   "outlet": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+   "headline": "比副大統領サラ・ドゥテルテ氏、弾劾で罷免",
+   "originalTitle": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
    "region": "overseas",
    "category": null,
-   "score": 9,
+   "score": 22,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "トランプ大統領が署名も拒否もしないまま、エプスタイン関連の記録の公開を促す新法が成立する見通しだ。新法は上下両院で可決されていた。被害者や州司法長官、連邦議員が、司法省による記録の非開示の判断を訴えられるようになる。被害者は、自分に関わる未編集の記録を閲覧できる。トランプ氏は拒否権を使うこともできるが、議会が覆す可能性がある。ホワイトハウスは取材に応じていない。",
+   "summary": "フィリピン上院は木曜、弾劾裁判でサラ・ドゥテルテ副大統領に有罪を言い渡し、罷免した。不正な資産蓄積が理由で、公職に永久に就けなくなる。弾劾に不服申し立ての制度はない。有罪票は15票で、3分の2の基準を満たした。検察は、4年間で純資産を数百万ペソ単位で過少申告したと主張した。ドゥテルテ氏は2028年の大統領選への出馬を表明していた。",
    "sources": [
     {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
-     "date": "2026-12-17",
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18",
      "access": "body",
      "via": null,
-     "note": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation"
+     "note": "Sara Duterte ousted as Philippines vice-president and banned from politics"
     },
     {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/new-epstein-files-law-set-to-take-effect-at-midnight-without-trump-action",
-     "date": "2026-12-17",
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "date": "2026-12-18",
      "access": "body",
      "via": null,
-     "note": "Law requiring release of Epstein files takes effect at midnight without Trump action"
+     "note": "Philippine senators find Sara Duterte guilty of having unexplained wealth"
     },
     {
-     "outlet": "Reuters",
+     "outlet": "Sky News",
+     "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Philippines' vice president removed from post"
+    },
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote"
+    },
+    {
+     "outlet": "Associated Press",
      "url": null,
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "Law requiring release of Epstein files takes effect at midnight without Trump action - Reuters"
+     "note": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth - AP News"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "3/16",
+    "world": "5/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },
@@ -672,98 +164,524 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261214-06",
+   "id": "intl-brief-2026-12-18-s-20261218-03",
    "stream": "intl",
    "depth": "brief",
-   "section": "gap",
-   "headline": "アイゼンコット首相、デモでのアラブ系住民襲撃を非難",
-   "originalTitle": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-   "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+   "section": "world",
+   "headline": "EU、TikTokに19億1000万ユーロの罰金",
+   "originalTitle": "TikTok fined record £1.6bn by EU",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
    "region": "overseas",
    "category": null,
-   "score": 10,
+   "score": 15,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "イスラエルのアイゼンコット首相は、反政府デモの参加者がアラブ系と見られる人々を襲撃したことを「人種差別的」だと非難し、取り締まりを約束した。エルサレムでの火曜夜の右派活動家による抗議では、人種差別的な連呼や、通行人やドライバーへの暴行があったという。警察は4人を逮捕し、特別捜査班を設置する。NYTは、アイゼンコット氏がこれを「有害な扇動」と非難したと伝えた。一方、ネタニヤフ元首相はアラブ系議員の票に頼る同氏を批判している。",
+   "summary": "欧州委員会は、TikTokに19億1000万ユーロの制裁金を科した。無限スクロールなど「依存性のある機能」の削除も命じた。委員会は、同社がユーザーへの害のリスクに十分対処しなかったとした。EU域内の利用者は1億8900万人。自動再生や個人化されたフィードが、過剰な利用を助長しているという。TikTokは決定に強く反対し、控訴すると表明した。同社は、提案を委員会が無視したと主張している。",
    "sources": [
     {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-     "date": "2026-12-17",
+     "outlet": "Sky News",
+     "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel"
+     "note": "TikTok fined record £1.6bn by EU"
     },
     {
      "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18",
      "access": "body",
      "via": null,
-     "note": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest"
+     "note": "TikTok fined €1.9bn and told to stop 'addictive features'"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine"
+    },
+    {
+     "outlet": "Financial Times",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "EU fines TikTok almost €2bn for being too addictive - Financial Times"
     }
    ],
-   "continuity": {
-    "previousDate": "2026-12-14",
-    "previousScore": 30,
-    "note": "3日連続で報じられている"
-   },
+   "continuity": null,
    "coverage": {
-    "world": "2/16",
+    "world": "4/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
-    "daysSeen": 3
+    "daysSeen": 1
    },
    "bodyAvailable": true,
    "discussionUrl": null,
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261210-23",
+   "id": "intl-brief-2026-12-18-s-20261218-11",
    "stream": "intl",
    "depth": "brief",
-   "section": "gap",
-   "headline": "仏国民連合、ホロコースト生存者の追悼式参加に批判",
-   "originalTitle": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "section": "world",
+   "headline": "トランプ氏、国連次席大使のブルース氏を解任",
+   "originalTitle": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 15,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "米政府高官によると、トランプ大統領は国連次席大使のタミー・ブルース氏を解任した。ブルース氏は木曜、Xで退任を明らかにした。ブルース氏は、代表部で同僚と衝突したとの報道が相次いでいた。ウォルツ国連大使が1月1日にホワイトハウス報道官に就く予定で、代表部は大使も次席も不在になる恐れがある。後任の指名はまだない。",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "US deputy ambassador to UN departs, leaving looming leadership gap"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/trump-fires-deputy-un-envoy-after-reports-of-friction-at-us-mission",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Trump fires deputy UN envoy after reports of friction at US mission"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Trump fires deputy UN envoy after reports of friction at US mission - Reuters"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil - AP News"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "5/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-02",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "イスラエル、西岸で入植地住宅3000戸超の計画を前進",
+   "originalTitle": "Israel's new government condemned for advancing plans for 3,000 settler homes",
    "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 12,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "イスラエルの高等計画評議会は、ヨルダン川西岸の入植地住宅計画を前進させた。計画段階の2090戸と、最終承認の938戸が対象となった。リーベルマン国防相は、これを歓迎し「入植地の強化に取り組む」と述べた。パレスチナ側やイスラエルの平和団体は、新政権を批判している。平和団体「ピース・ナウ」は「前政権の方針ではなく、新政権の方針だ」と非難した。入植地は国際法上違法とされ、和平への大きな障害と見られている。",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Israel's new government condemned for advancing plans for 3,000 settler homes"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News"
+    },
+    {
+     "outlet": "Financial Times",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "New Israeli government presses ahead with air strikes and settlements - Financial Times"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-10",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "米下院、中国製車の禁止法案を可決 大統領へ",
+   "originalTitle": "US House votes to approve Chinese car ban, sends to Trump",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 12,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "米下院は木曜、中国製の自動車を少なくとも2042年まで禁止する法案を405対7で可決した。上院は前日に全会一致で承認しており、法案はトランプ大統領に送られる。法案はロシア、イラン、北朝鮮製の車も禁じる。商務省は、国家安全保障を理由に禁止を無期限に延長できる。議員らは、中国車が米国人運転者のデータを集めることを安全保障上の懸念として挙げる。批判派は、低価格で高品質な電気自動車の締め出しにつながるとしている。",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "US House votes to approve Chinese car ban, sends to Trump"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "US House votes to approve Chinese car ban, sends to Trump"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "US House votes to approve Chinese car ban, sends to Trump"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "US House votes to approve Chinese car ban, sends to Trump - Reuters"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "4/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-18",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "ECB、3回目の利上げ 預金金利2.75%に",
+   "originalTitle": "ECB raises interest rates again amid Iran war energy inflation",
+   "outlet": "Deutsche Welle",
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+   "region": "overseas",
+   "category": null,
+   "score": 12,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "欧州中央銀行（ECB）は木曜、政策金利を0.25ポイント引き上げ、預金ファシリティ金利を2.75%とした。2026年に入って3回目の利上げとなる。3月に始まったエネルギーショックが長引き、インフレが根強いと判断した。ECBは、賃金や基調的な物価への影響は今のところ限定的だとした。一方で、ショックの全面的な影響はまだ現れつつあると警告した。ラガルド総裁の退任前の最後の会合での決定となった。ラガルド氏は「不透明感の雲に覆われている」と語った。",
+   "sources": [
+    {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "ECB raises interest rates again amid Iran war energy inflation"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "VIEW ECB raises rates for third time this year - Reuters"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - AP News"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "4/17",
+    "jp": "3/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-07",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "米株式、AI株の上昇で急伸 エヌビディア12%高",
+   "originalTitle": "Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers",
+   "outlet": "ABC Australia",
+   "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+   "region": "overseas",
+   "category": null,
+   "score": 11,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "米株式市場は木曜、AI関連株の上昇を受けて急伸した。S&P500種株価指数は約3%、ナスダックは約4%上がった。ダウ平均は1000ドル超上昇し、エヌビディアの株価は12%上がった。米株は、前週までの下落から反発した。AP通信はAI株の上昇が続いていると伝えた。ブレント原油も約3.6%上昇した。",
+   "sources": [
+    {
+     "outlet": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": null,
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "3/17",
+    "jp": "1/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-14",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "ICC、ベネズエラ治安当局者2人の逮捕状を公表",
+   "originalTitle": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+   "outlet": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "region": "overseas",
+   "category": null,
+   "score": 11,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "国際刑事裁判所（ICC）は木曜、ベネズエラの治安当局者2人の逮捕状を公表した。マドゥロ前大統領の統治下での人道に対する罪が対象で、拷問、性的暴力、迫害が含まれる。逮捕状は2025年10月に出されていた。対象のグランコ・アルテアガ氏は軍の対諜報機関の要職にあり、エルナンデス・ダラ氏は国営電話会社を率いている。ICCによる同国に関する公開された初の逮捕状となる。ベネズエラ当局は、ロイター通信のコメント要請に応じていない。",
+   "sources": [
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261214-31",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "国連事務総長選、水曜の投票も決まらず",
+   "originalTitle": "No deal on next UN leader - as Guterres prepares to step down",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
    "region": "overseas",
    "category": null,
    "score": 9,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "仏極右の国民連合（RN）が、アウシュビッツ生還者ジネット・コリンカさんの国家追悼式に参加する方針を巡り批判を受けている。コリンカさんは101歳で死去した。遺族やユダヤ教の首席ラビ、マクロン大統領は、参加しないよう求めた。ルペン党首は、国家追悼は国全体のものだと述べ、遺族が反対するなら拒否すればよいと主張した。RNは、創設者ジャン＝マリ・ルペン氏の反ユダヤ主義的な過去からの脱却を図ってきた。",
+   "summary": "国連安保理は水曜、後任の事務総長を決める投票で合意できなかった。今年の投票は計11回に上る。候補が選ばれるには、15理事国のうち9票以上と、常任理事国5か国の拒否権がないことが必要だ。グテーレス現事務総長の任期は12月31日に終わる。トップ候補のグリンスパン氏（コスタリカ）は10票の賛成を得たが、拒否権を持つ国から2票の反対があった。次の投票は金曜に行われる可能性があるが、日程は未定。",
    "sources": [
     {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
-     "access": "body",
-     "via": null,
-     "note": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor"
-    },
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off",
-     "date": "2026-12-17",
+     "outlet": "Sky News",
+     "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off"
+     "note": "No deal on next UN leader - as Guterres prepares to step down"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "UNSC deadlock: Why the United Nations has failed to appoint its next leader"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-18",
+     "access": "excerpt",
+     "via": null,
+     "note": "Security Council continues to be in deadlock over next UN chief"
     }
    ],
    "continuity": {
-    "previousDate": "2026-12-10",
+    "previousDate": "2026-12-14",
     "previousScore": 9,
+    "note": "4日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 4
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261217-02",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "ゼレンスキー氏、トランプ氏の「和平望まず」発言に反論",
+   "originalTitle": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 8,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "ゼレンスキー大統領は、トランプ米大統領がウクライナは和平を望んでいないとしたことに反論した。ゼレンスキー氏はXへの投稿で、トランプ氏が「ロシア側に立っている」と非難した。トランプ氏はG20サミットで、プーチン氏は取引を望むが、ゼレンスキー氏は望んでいないと述べていた。G20では、プーチン氏が映像で参加したが、ゼレンスキー氏は招かれなかった。ゼレンスキー氏は木曜、ブリュッセルで2027年に望むことは「平和」だと語った。",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Zelenskyy calls Trump claim Ukraine doesn&#039;t want peace \"nonsense\""
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-17",
+    "previousScore": 8,
     "note": "2日連続で報じられている"
    },
    "coverage": {
-    "world": "2/16",
+    "world": "2/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 2
    },
@@ -772,90 +690,144 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261217-23",
+   "id": "intl-brief-2026-12-18-s-20261217-01",
    "stream": "intl",
    "depth": "brief",
    "section": "gap",
-   "headline": "キューバ、クリスマス前に700人以上を釈放へ",
-   "originalTitle": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "headline": "国連、南シリアからのイスラエル軍撤退を求める",
+   "originalTitle": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+   "outlet": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
    "region": "overseas",
    "category": null,
    "score": 8,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "キューバ政府は、クリスマスの祝日に合わせて700人以上を釈放すると発表した。外務省によると、709人が刑期の途中で恩赦を受けた。今年3回目の釈放となる。米国とバチカンが仲介した合意の一環とされる。政府は釈放の時期を示していない。野党系メディアによると、確認できた釈放は今のところごく一部で、政治犯も含まれる。人権団体は、キューバが数百人の政治犯を拘束していると指摘している。",
+   "summary": "イスラエルの攻撃で国連要員4人（ネパール人）が死亡した。安保理は木曜、国連兵力引き離し監視軍（UNDOF）の任期を延長した。会合では、各国がイスラエル軍の南シリアと緩衝地帯からの撤退を求めた。イスラエル軍は、南シリアでの作戦中の砲弾が「誤って」国連施設に当たったと説明した。調査が終わるまで、同地域での砲撃を停止したとしている。ネパールは真相究明を求めている。",
    "sources": [
     {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-17",
-     "access": "body",
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+     "date": "2026-12-18",
+     "access": "excerpt",
      "via": null,
-     "note": "Cuba says it is releasing more than 700 prisoners ahead of Christmas"
+     "note": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers"
     },
     {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-17",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included - AP News"
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed"
     }
    ],
-   "continuity": null,
+   "continuity": {
+    "previousDate": "2026-12-17",
+    "previousScore": 30,
+    "note": "2日連続で報じられている"
+   },
    "coverage": {
-    "world": "2/16",
+    "world": "2/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
-    "daysSeen": 1
+    "daysSeen": 2
    },
    "bodyAvailable": true,
    "discussionUrl": null,
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261217-27",
+   "id": "intl-brief-2026-12-18-s-20261214-08",
    "stream": "intl",
    "depth": "brief",
    "section": "gap",
-   "headline": "イタリア、13歳未満のSNSアカウント保有を禁止",
-   "originalTitle": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
+   "headline": "トランプ氏、イスラエル新首相と12月22日に会談へ",
+   "originalTitle": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
    "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
    "region": "overseas",
    "category": null,
    "score": 7,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "イタリア政府は16日、13歳未満の子どもがSNSアカウントを持つことを禁止した。メローニ政権が導入する治安関連の政令に盛り込まれた。13歳と14歳は、保護者のアカウントに紐づく形でのみ利用できる。独立したアカウントは15歳からとなる。事業者は年齢確認を、規制当局が9か月以内に定める指針に沿って行う必要がある。オーストラリアは1年前に16歳未満の禁止を導入したが、効果はまちまちだと報じられている。",
+   "summary": "イスラエルのアイゼンコット首相は、12月22日にフロリダ州のマール・ア・ラゴでトランプ大統領と会談する見通しだ。イスラエル当局者の話として伝えられた。議題は、イランやガザなどになる見込みだ。アイゼンコット氏は先週就任したばかりで、トランプ氏と直接会うのは初めてとなる。",
    "sources": [
     {
      "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
-     "date": "2026-12-17",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "Italy Joins the List of Countries Trying to Keep Children Off Social Media"
+     "note": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "Trump expected to meet with new Israeli prime minister, sources say"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-14",
+    "previousScore": 12,
+    "note": "3日連続で報じられている"
+   },
+   "coverage": {
+    "world": "2/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 3
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-18-s-20261218-08",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "米の人口増加率が記録的低水準、移民は純流出に",
+   "originalTitle": "US population grows at slowest rate on record as immigration numbers turn negative",
+   "outlet": "Euronews",
+   "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+   "region": "overseas",
+   "category": null,
+   "score": 6,
+   "tier": "interest",
+   "pubDate": "2026-12-17T21:28:51.607Z",
+   "body": null,
+   "summary": "米国勢調査局は木曜、2025年7月から2026年7月の人口増加率が0.15%だったと発表した。前年の0.52%から大きく下がり、コロナ禍の2021年並みとなった。国際移民は2万8000人超の純流出となり、72年ぶりに転出が転入を上回った。トランプ政権が取り締まりを強化した後に起きた変化だ。17州とコロンビア特別区で人口が減った。前年は5州だった。",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+     "date": "2026-12-18",
+     "access": "body",
+     "via": null,
+     "note": "US population grows at slowest rate on record as immigration numbers turn negative"
     },
     {
      "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use",
-     "date": "2026-12-17",
+     "url": "https://www.straitstimes.com/world/united-states/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+     "date": "2026-12-18",
      "access": "body",
      "via": null,
-     "note": "Italy joins global crackdown on children’s social media use"
+     "note": "US records first net migration loss in more than 70 years, Census Bureau says"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "2/16",
+    "world": "2/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },
@@ -864,44 +836,44 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-17-s-20261217-03",
+   "id": "intl-brief-2026-12-18-s-20261218-12",
    "stream": "intl",
    "depth": "brief",
    "section": "gap",
-   "headline": "マクロン氏、G20でのトランプ氏の発言に反論",
-   "originalTitle": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
-   "outlet": "France 24",
-   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+   "headline": "ウィトコフ特使、露拘束の米国人の認定を遅らせたと報道",
+   "originalTitle": "Trump envoy stalls wrongful detention designations for Americans in Russia, insiders say",
+   "outlet": "South China Morning Post",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378533/trump-envoy-stalls-wrongful-detention-designations-americans-russia-insiders-say",
    "region": "overseas",
    "category": null,
    "score": 6,
    "tier": "interest",
-   "pubDate": "2026-12-16T21:28:13.744Z",
+   "pubDate": "2026-12-17T21:28:51.607Z",
    "body": null,
-   "summary": "マクロン仏大統領は、G20でのトランプ氏の発言に反論した。トランプ氏は、プーチン氏は「取引」を望んでいるが、ゼレンスキー氏もそうだとは「信じない」と述べていた。マクロン氏は、パリでの会合後に「平和を望む国があるとすれば、それはウクライナだ」と語った。降伏や主権侵害を伴わない公正な平和を求めるとも述べた。トランプ氏はG20にゼレンスキー氏を招かず、プーチン氏にはビデオ参加を認めていた。",
+   "summary": "ロイター通信は、ウィトコフ特使が「不当拘束」認定を遅らせていると報じた。対象はロシアに拘束された米国人で、関係者3人の話による。認定されると、米政府は高官レベルの外交で解放を目指す義務を負う。ウィトコフ氏は、認定がロシアを怒らせ和平交渉への協力を損なうことを懸念しているという。ホワイトハウスは報道を「全くの虚偽」と否定した。ロシアは、少なくとも4人の米国人と、米永住権を持つロシア出身者1人を拘束しているとされる。",
    "sources": [
     {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
-     "date": "2026-12-17",
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378533/trump-envoy-stalls-wrongful-detention-designations-americans-russia-insiders-say",
+     "date": "2026-12-18",
      "access": "excerpt",
      "via": null,
-     "note": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?"
+     "note": "Trump envoy stalls wrongful detention designations for Americans in Russia, insiders say"
     },
     {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty",
-     "date": "2026-12-17",
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/europe/trump-envoy-witkoff-stalls-wrongful-detention-designations-for-americans-in-russia-sources-say",
+     "date": "2026-12-18",
      "access": "body",
      "via": null,
-     "note": "Macron hits back at Trump: 'Ukraine will not accept capitulation or loss of sovereignty'"
+     "note": "Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "2/16",
+    "world": "2/17",
     "jp": "0/6",
-    "worldTotal": 16,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },

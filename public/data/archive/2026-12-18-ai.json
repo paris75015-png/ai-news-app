@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-18",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-17T21:38:10.377Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 13,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "b44cd4d40383",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "headline": "Google、話しながら聞ける全二重AIモデル「Gemini Live Duplex 1」を発表",
+      "originalTitle": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 90,
+      "tier": "must",
+      "pubDate": "2026-12-17T00:05:30.000Z",
+      "body": null,
+      "summary": "米Googleは12月16日（現地時間）、リアルタイム音声・映像対話モデルの「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。いずれも12月2日に発表された「Gemini 4 Live」を改良したモデルである。中心となるGemini Live Duplex 1は、同社初の全二重（フルデュプレックス、送受信を同時に行う方式）モデルで、ユーザーの話を聞きながら同時に話すことができ、カメラや画面共有の映像を理解しながら応答する。\n\n従来の音声対話AIは、応答が速くなっても基本的には交互に話す方式であり、AIが話している最中にユーザーが相づちを打つと発話が中断されることもあった。Gemini Live Duplex 1では、ユーザーが話している最中にAIが相づちを打ったり笑ったりでき、AIの発話中にユーザーが相づちを打っても会話を続けられる。ユーザーの発言に誤りがあれば途中で指摘するなど、AI側から割り込むこともできる。同社は、人間同士の会話に近い形でAIと共同作業できるようにすることを狙いとしている。\n\n映像については、AIが話しながら継続的に分析する。活用例として、プレゼンテーションの練習相手、口頭でのアイデア議論、画面共有による作業中のリアルタイム助言が挙げられている。公式ブログでは、描画の進行に合わせて絵の内容を推測し回答を修正していくデモも紹介された。一方のGemini Live 1は、顧客サポートや電話応対など大規模な音声AIエージェントの運用を想定したモデルで、交互に話す方式を維持しつつ、音声の自然さ、長時間会話での一貫性、複数ツールを使うタスクの遂行能力を改善した。70以上の言語に対応する。両モデルとも2000種類以上の音声を利用できるが、Gemini Live Duplex 1は主に英語に最適化されている。\n\n音声対話性能の評価機関Artificial Analysisの「Speech-to-Speech Index」では、Gemini Live Duplex 1が90.9ポイントで総合1位、Gemini Live 1が89.6ポイントで3位となり、いずれも従来のGemini 4 Live（86.6ポイント）を上回った。タスク成功率ではGemini Live 1が95.8％で最も高かった。Gemini Live 1は同日からAndroid版とiOS版のGeminiアプリで提供される。Gemini Live Duplex 1は開発者向けの「Live Interactions API」でβ版として提供され、一般ユーザーもGoogle AI Studioの専用ページで試せる。日本も提供対象地域に含まれるが、英語に最適化されているため、日本語では性能や音声品質にばらつきが生じる可能性がある。料金は接続時間に応じた課金で、音声のみの場合は1分当たり0.09ドル、映像も利用する場合は0.105ドルである。Geminiアプリへの搭載時期は未発表である。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 279.92,
+          "pct": 5.23,
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "76c0668f7fa6",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "headline": "Mistral、新型オープンモデル2種を公開 中国DeepSeek製に並ぶ性能と主張",
+      "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 84,
+      "tier": "must",
+      "pubDate": "2026-12-17T18:29:37.000Z",
+      "body": null,
+      "summary": "仏AIスタートアップのMistralは木曜、オープンウェイト（学習済みの重みを公開する形式）のモデル「Mistral Nano」と「Mistral Flash 5」を公開した。同社科学担当VPのピエール・ストックは、Flash 5は今週発表された中国DeepSeekの最新モデルと同等の性能だとTechCrunchに述べている。今回の公開は、最上位モデル「Mistral Flash 4」の発表から4カ月後にあたる。記事は、低コストで動作し高性能な2モデルにより、中国勢の先を行く可能性があるとしている。\n\nNanoは標準的な最先端モデルの約10分の1の規模で、ストックによると、Thinking Machinesの「Inkling 2 Small」を6分の1のパラメータ数で大きく上回り、性能面ではAnthropicの「Claude Haiku 5.5」と同等だという。Artificial Analysisの評価では、Flash 5が米Amazonの新モデル「Ergo」を知能指数で上回った。中国勢との比較では、Flash 5はDeepSeekの「V4.1 Flash」と同等だが、Moonshotの「Kimi K3.1」にはまだ及ばないとされる。一方でFlash 5のパラメータ数は422Bと、Kimiの約7分の1であり、企業が乗り換える理由になり得るとストックは述べている。\n\n両モデルはNvidiaと協力して一から事前学習されたもので、新しいアーキテクチャに必要だったという。同社は、長い系列や自律的に動くエージェント用途に向けて「アテンション機構」を重視したとしている。用途はNanoが文書分析のようなトークン消費の多い高頻度作業に適し、Flash 5は金融、エージェント型エンジニアリング、サイバー防御に適するという。ハードウェアは、Nanoが単一のNvidia H100 GPUで動作し、Flash 5はH100が8基、H200が4基、または新世代のB200かB300が2基必要だとしている。\n\nストックは、多くの顧客がデータと知的財産を自社環境内に置くため、オンプレミスでの運用を望んでいると説明した。そのうえで、性能と効率の向上により、欧州企業が中国製オープンモデルを使う理由はなくなったと主張している。両モデルは欧州内の自社基盤で事後学習されており、モデルの系譜と追跡可能性が重要だとも述べた。悪意ある要求を拒否するよう広範にテストしており、社内では他のオープンソース競合より有害な行動を拒否する傾向が強いと主張している。同社は、フランスのデータセンター拡張のため、今週初めに2億2900万ユーロ（約2億5000万ドル）の負債資金調達を発表したとしている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "99df0d968477",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+      "headline": "Apple、Micronと提携拡大 米国製低消費電力DRAMを2028年に生産開始へ",
+      "originalTitle": "AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 83,
+      "tier": "must",
+      "pubDate": "2026-12-17T02:34:06.000Z",
+      "body": null,
+      "summary": "米Appleと米Micron Technologyは12月16日（現地時間）、戦略的契約を結び、長年の提携関係を拡大すると発表した。柱は、Appleの自社製5Gモデムに組み込むメモリの開発である。契約には約85億ドルの直接的な資金コミットメントが含まれ、Appleはこれに基づき、Micronのバージニア州マナサス工場で製造されるメモリ製品を購入する。\n\nメモリにはMicronの「1α」プロセスを採用する。両社によると、低消費電力DRAMの「LPDDR5X」が米国で生産されるのは初めてで、国内製の低消費電力DRAMとしては最先端になるという。生産開始は2028年の見込みで、2030年以降も継続する計画だ。搭載するモデムや製品の名称は明らかにされていない。Micronはマナサス工場の生産能力拡張に10億ドル超を投じ、同州への投資総額は数年間で35億ドルを超える。Micronはまた、Appleが米国内での部品製造を促進する「American Manufacturing Program」（AMP）にも新たに加わった。Appleは総額6000億ドルの対米投資計画の下、半導体サプライチェーンを米国内で完結させることを目指している。\n\n背景として、大手メーカーがAIデータセンター向けの広帯域メモリ（HBM）に生産能力を振り向けたことで、消費者向け製品用の供給が逼迫し、価格が上昇している。Appleも5月に「Mac Studio」と「Mac mini」の大容量メモリ構成を削除し、6月にはMacやiPadなどを値上げした。同月には、中国CXMTからDRAMを調達できるよう米政権に働きかけていると報じられた。\n\nAppleのジョン・ターナスCEOは発表文で、消費者向け製品用メモリの供給は依然として制約を受けているとの認識を示した。そのうえで、今回の発表を米国製メモリの実現に向けた前進と位置付けている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "AAPL",
+          "name": "アップル",
+          "close": 328.73,
+          "pct": 0.66,
+          "date": "2026-12-17"
+        },
+        {
+          "sym": "MU",
+          "name": "マイクロン",
+          "close": 859.81,
+          "pct": 7.24,
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "d94bb4983013",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "headline": "PHPの緊急脆弱性で官民のサービス一時停止 国税庁や図書館も",
+      "originalTitle": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 78,
+      "tier": "should",
+      "pubDate": "2026-12-17T09:23:31.000Z",
+      "body": null,
+      "summary": "プログラミング言語「PHP」の開発元は12月17日（日本時間）、深刻度「緊急」を含む脆弱性を修正するプログラムを同日23時から23時半に公開すると予告した。これを受け、ゲームや保育園アプリ、公的機関のサイトなど、官民の多くのサービスが対応のため一時停止すると予告している。記事によると、PHPの「緊急」脆弱性の修正は10月の「PHP2Shell」以来3カ月連続で、修正に合わせてサービスを止めてメンテナンスする動きが恒例になりつつあるという。\n\nゲームでは、Cygamesの「Shadowverse: Worlds Beyond」（シャドバWB）、ガンホー・オンライン・エンターテイメントの「サモンズボード」、グレンジの「ポコロンダンジョンズ」（ポコダン）が、いずれも23時からのメンテナンスを予告した。ゲーム以外では、保育園アプリ「コドモン」、流通インフラプラットフォーム「はぴロジ」、総合マンガプラットフォーム「DADAN」などが対応を予告した。コドモンは「PHP2Shell」の際にいち早くサービスを一時停止して話題になったという。\n\n公的機関では、国税庁、群馬県立図書館、富士山南東消防本部、国土交通省中国地方整備局の岡山河川事務所が、Webサイトなどを一時停止するとXで公表した。脆弱性はサポート中の全バージョン（8.2、8.3、8.4、8.5、8.6）に影響する。ただしPHPのセキュリティチームは、「緊急」と評価した問題は「既定でない設定か、一般的でない構成を必要とする」としており、技術的な詳細はリリースと同時に公開するとしている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "c2548b031d4f",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "headline": "Claude、音声でタスク指示やメール下書きが可能に　音声入力は60言語",
+      "originalTitle": "Claude will now let you trigger tasks and write emails by voice",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 77,
+      "tier": "should",
+      "pubDate": "2026-12-17T18:00:08.000Z",
+      "body": null,
+      "summary": "Anthropicは、AIアシスタント「Claude」の音声モードに新機能を追加した。これにより、プレゼン資料の作成、文書の作成、スプレッドシートの更新といったタスクを音声で依頼できるようになった。Claudeが作業している間も、ユーザーは話し続けることができる。\n\n記事は、各社が年末を前に音声機能の開発を競っていると伝えている。OpenAIはコンピュータ操作機能「Skydive」を、Googleは初の全二重（双方向で同時に話せる方式）モデルを公開し、Metaも音声対話モデル「Muse Realtime Speech-to-speech」を発表したという。アプリでは音声入力（ディクテーション）にも対応し、Mac、Windows、Linuxで利用できる。Wispr Flowなどの音声入力サービスに似た機能である。\n\n新機能「Quick Write」では、コマンドでメッセージの下書きを作り、その後で修正できる。例えばメールへの返信で「相手に『木曜日で大丈夫ですが、2時にできますか』と伝えて」と話すと、適切な口調の返信文が下書きされる。生成された文章は選択して、文体の変更や短縮を依頼できる。\n\nAnthropicによると、この機能ではスクリーンショットは撮らず、画面上のテキストを見る必要がある場合は許可を求める。ただし、アプリやWebサイトごとに常に許可する設定をしている場合は除く。音声は保存されず、データはモデルの学習に使われないとしている。音声入力はFree、Pro、Max、Ultraプランで利用でき、タスク指示はPro、Max、Ultra、Teamプランで利用できる。音声入力は60言語、音声モードは50言語に対応する。さらに、AndroidとiOSでは端末を持って相手と交互に話せる「Live Translate」が、Pro、Max、Ultraプランのユーザー向けにベータ版で提供される。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "ANT",
+          "name": "アンソロピック",
+          "close": 137.5,
+          "pct": 4.64,
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "c599312145e4",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "headline": "Science社、パーキンソン病の治療狙う生体ハイブリッド型脳インプラント",
+      "originalTitle": "Science Corp. is making a \"living\" brain implant",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 76,
+      "tier": "should",
+      "pubDate": "2026-12-17T13:00:01.000Z",
+      "body": null,
+      "summary": "Science社が開発しているのは、改変した神経細胞を組み込んだ生体ハイブリッド型のインプラントである。ドーパミンは運動の開始と停止に関わる神経伝達物質で、減少するとこわばり、動作の緩慢、震え、ぎくしゃくした動きといったパーキンソン病の典型的な症状が現れると記事は説明している。\n\n脳はドーパミンを、一定の基礎レベルで出す「トニック」と、出来事や合図に応じてバースト状に出す「ファジック」の2通りで放出する。記事によると、学習を促すのは後者である。現行治療は主に前者を補うものだが、同社は後者を提供することを狙っている。Hodakと Mardinlyは、これにより運動が改善するだけでなく、脳が運動の制御を学び直す助けになる可能性があるとしている。\n\n既存治療には、ドーパミンを増やす薬のレボドパと、脳に電気刺激を与える脳深部刺激療法がある。記事によると、レボドパはドーパミンの量が1日の中で上下するため、服薬の合間に症状が戻りやすく、病気が進むと効果が薄れることもある。脳深部刺激療法は運動症状を改善できるが、ドーパミンを作る神経細胞の喪失には対処しない。新たな細胞補充療法では、移植した神経細胞が同社の目指す正確なタイミングと制御でドーパミンを放出するわけではない。\n\nマウス実験では、改変した神経細胞が移植後も生存し、LEDの光刺激に応答することが示された。光で細胞を活性化すると、ドーパミン喪失に伴う異常行動が軽減し、やがて元に戻ったという。ヒトへの展開では、まず各構成要素を個別に試験する。同社は2028年にヒトでの神経細胞の評価を始める計画で、完全な生体ハイブリッド装置は大型動物での試験が必要としている。インプラントは運動制御に関わる線条体に置く予定だとMardinlyは述べている。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "bd3f7bc849b7",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "headline": "Claudeのクイックライト、他のアプリでも音声で文字入力可能に（ベータ）",
+      "originalTitle": "You can use Claude to dictate text in other apps and websites now",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 72,
+      "tier": "should",
+      "pubDate": "2026-12-17T18:12:25.000Z",
+      "body": null,
+      "summary": "AnthropicはClaudeのデスクトップアプリに、ベータ版の「クイックライト」機能を追加した。設定でオンにすると、Windows、Mac、Linuxで開いているほかのアプリやWebサイトのテキスト欄をクリックし、ショートカットキーを押しながら話すと、話した内容をClaudeが入力する。二つ目のショートカットを使えば、一語ずつ話す代わりに、Claudeに下書きを生成させることもできる。ターミナルとパスワード欄を除く「ほぼすべて」のアプリで使えるとされ、Free、Pro、Max、Ultraの各プランで利用できる。\n\nAnthropicによると、クイックライトはショートカットを押している間だけ音声を聞き取り、スクリーンショットは撮らない。選択していない画面のテキストを読む必要がある場合は、Claudeが事前に許可を求める。音声データは保存されず、依頼内容と整形後の書き起こしはテキストで保存される。これらはAIモデルの学習には使わないとしているが、安全性レビューの対象としてフラグが立った場合は例外だという。\n\nAnthropicはこのほか、Pro、Max、Ultraのユーザー向けに、iOSとAndroidアプリで音声による「ライブ翻訳」をベータ公開した。音声モードの対応言語は15から50に、音声入力の対応言語は23から60に拡大された。Pro、Max、Ultra、Teamのユーザーは、入力ではなく音声でタスクを依頼でき、タスクの処理中も音声での会話を続けられるという。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "ANT",
+          "name": "アンソロピック",
+          "close": 137.5,
+          "pct": 4.64,
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "314173d4f39d",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "headline": "GPT-6.3 Astraで唇読みやパスワード推測ができるとする動画が拡散　検証では結果にばらつき",
+      "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 70,
+      "tier": "should",
+      "pubDate": "2026-12-17T18:53:08.000Z",
+      "body": null,
+      "summary": "OpenAIの最新フラッグシップモデル「GPT-6.3 Astra」の公開後、唇の動きからの読み取り、パスワードの推測、シュレッダーで細断された書類の復元、ペンの動きからの筆記内容の推測などができるとする動画がSNSで拡散している。対象には、ゲーム中の口論やトランプ氏とエプスタイン氏の会話とされるものも含まれる。ただし多くは出所が不明で、内容の真偽も確かめられておらず、GPT-6.3 Astraが結果を出したことを示す証拠も乏しい。\n\nThe Vergeが行った検証では、結果にばらつきがあった。音声のない動画の唇読みは、SNSの字幕が実際の発言と一致せず、ほかの利用者も同様の困難を報告している。モデルがペンの動きから短い文を正確に当てたのは、推論の努力度を「high」以上に設定した場合だけだった。パスワード推測では、当初は依頼を拒否されたが「私的なアクセスコードではない」と言い直すと応じた。ある動画では無作為の推測以上の回答は得られず、別の動画では確信度が5%未満だった。\n\n書類の復元については、スタンフォード大学の学生で元OpenAIのロボティクス分野のインターンだったテイス・シモニアン氏の動画が、X上で5170万回再生されている。社会保障番号カードのスキャンなどを含む4枚の書類を、20分で正確に復元したと同氏は主張する。ただし同氏はThe Vergeに対し、書類を机に並べて上下から携帯電話で撮影する作業に約1時間半かかったと語っている。同氏はさらに、FBIがエプスタイン氏の島で発見した細断書類も復元したと述べている。\n\nOpenAIはThe Vergeの取材に応じず、モデルの能力や利用規約上の扱いについてコメントしていない。The Vergeは、こうした能力の一部には根拠があり、今後向上する可能性もあるとしたうえで、個人情報の保護策や、AIモデルがどのような依頼に応じるのかという問題が浮き彫りになっていると指摘している。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "ae85e8ca46ca",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "headline": "2026年のAIを10のグラフで振り返る　拡大の限界、中国の追い上げ、サイバー攻撃",
+      "originalTitle": "These 10 charts show what changed in AI in 2026",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "ai",
+      "score": 68,
+      "tier": "should",
+      "pubDate": "2026-12-17T09:40:09.000Z",
+      "body": null,
+      "summary": "MIT Technology Reviewは、2026年のAIの動向を10のグラフでまとめた記事を掲載した。AIは難しい数学問題の解決や自己改善に使われる一方、大規模なサイバー攻撃にも悪用され、開発の力は一部の国と企業に集中している。米国が最先端モデルの開発を主導する一方、中国はダウンロードして自由に改変できる「オープンウェイトモデル」で急速に追い上げ、性能差は3〜6か月程度まで縮まったとしている。\n\nこれまでのAIは、学習データと計算量を増やす「スケーリング」によって性能を高めてきたが、良質な新規データが不足し、チップも高額になっており、この手法は限界に近づきつつある。記事は今後、より賢いアルゴリズムや小型で安価なモデルの開発が中心になるとみている。一方で、AIが人間の監督なしに次のAIの開発を助ける「再帰的自己改善」の兆しも見られる。Anthropicは6月に、Claudeが同社のコードの80%超を書いたと発表した。独立系評価機関METRは11月の報告で、2025年10月以降、同社のモデルの改善速度がほぼ2倍になり、その高速化の約8割はAIツールによるものだとした。一部の研究者は、再帰的自己改善が人間に制御できないAIを生むとして警告しているという。\n\n数学分野では、9月にOpenAIが、ミレニアム懸賞問題の一つであるナビエ・ストークス問題の解を見つけたと発表した。しかし、同じ問題に取り組んでいた数学者2人が、モデルが自分たちの研究を基にしながら功績を明記しなかったと主張し、OpenAIはこれを否定した。11月には、その数学者の一人でAnthropicの社員が、Claudeを使ってリーマン予想の証明を見つけたと発表した。サイバー攻撃では、AIが脆弱性の発見と侵入を高速化しており、11月にはCIA、FBI、農務省などの連邦政府機関のシステムが、AIを使ったとされるハッカーに侵入された。一部には中国政府との関連が疑われているという。オーストラリアでは、小売、銀行、政府機関への攻撃により国民の半数に相当する個人データが侵害されたとされる。\n\nAIブームは米国経済を支えているとの見方もあるが、インフラ投資の多くは借入や循環的な取引で賄われており、AIの経済効果はまだマクロ経済データや企業の収益に表れていないとされる。データセンターは電力網を圧迫しており、国際エネルギー機関（IEA）によると、世界のデータセンターの電力消費は2030年までに2020年の2倍になり、その増加分の約4分の3はAIによるものとみられる。電気料金や環境への懸念から反発も強まっており、米国の地方自治体は2026年1〜7月に、2025年1年間の約5倍のデータセンター建設を一時停止する措置を採択した。ピュー・リサーチ・センターの12月の調査では、米国人の72%がAIの進歩は速すぎると感じている。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "date": "2026-12-17",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "2804ecbee41e",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+      "headline": "ウェザーニューズ、AIで目先の豪雨を予測する新モデルを天気アプリに実装",
+      "originalTitle": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "science",
+      "score": 57,
+      "tier": "should",
+      "pubDate": "2026-12-16T23:00:00.000Z",
+      "body": null,
+      "summary": "ウェザーニューズは10月15日、独自開発のAI気象予測モデル「AI-Nowcast」を天気アプリ「ウェザーニュース」に本格実装したと発表した。1〜3時間先の降水量予測に使うもので、同社の検証では1時間に10mm以上の強い雨の捕捉率が現行モデルに比べて8〜10.1ポイント向上したという。8月の千葉豪雨では、従来手法が見逃した新たな雨雲の発生を予測していたとされる。\n\n目先の予測（ナウキャスト）は10分以内に結果を出す必要があり、スーパーコンピュータで物理法則を計算する従来の数値予報モデルでは間に合わない。従来手法は直近の雨雲の移動の向きと速さから降水分布を先へ動かすものだったが、雨雲を新たに湧かせることが難しかった。千葉豪雨では、もとの雨雲が衰える一方で南東側に新しい雨雲が次々と湧き、従来予測ではほとんど雨が出ていなかった房総半島中央部でも激しい雨が降った。\n\nAI-Nowcastは、現在と1〜2時間前の雨雲、気温、風などの同社の独自解析値を入力し、1〜6時間先を予測する（アプリには3時間先まで反映）。学習には過去6年分の独自解析値を用い、予測の解像度は1km四方で10分に1回計算し直している。中核モデルは誤差を最小化する一般的な方法で学習し、その出力に統計的な後処理をかけて弱い雨を弱く、強い雨を強くする調整を行っている。さらに欧州中期予報センターのAI気象モデル向けフレームワーク「Anemoi」を土台とし、既存の数値予報の予測結果も入力に使っている。\n\n同社は、この手法について検証期間（8月9日〜9月8日）の捕捉率に加え、空振りも加味したスレットスコアで1時間後に約1.3倍、2時間後と3時間後に約1.6倍になったとしている。ただし担当の藤野純平氏は、予測は完璧ではなく千葉豪雨では南東側への移動を強めに予測しすぎた部分があったと話している。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+          "date": "2026-12-16",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "ITmedia AI+",
+      "TechCrunch",
+      "ITmedia NEWS",
+      "Ars Technica",
+      "The Verge",
+      "MIT Technology Review"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った2件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 10,
+      "essays": 0,
+      "chars": 8752
+    },
+    "text": "候補94件から10件を掲載。本文が取れず不採用0件。"
+  }
+}

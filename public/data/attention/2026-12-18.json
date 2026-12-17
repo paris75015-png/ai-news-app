@@ -1,0 +1,2463 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-17T21:28:51.607Z",
+ "measured": {
+  "world": 17,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261217-07",
+   "title": "ラトニック商務長官、エヌビディア問題で追及",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 6,
+    "2026-12-18": 36
+   },
+   "peak": 36,
+   "worldScore": 36,
+   "worldCoverage": "11/17",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": 22,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "desc": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+     "desc": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
+     "desc": "The US Justice Department will \"very soon\" indict Alice Huang, the Chinese businesswoman at the heart of the Nvidia scandal, Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday. Beijing has denied claims that Alice Huang, who had an affair with Nvidia CEO Jensen Huang, is a Chinese spy.",
+     "url": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
+     "desc": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”",
+     "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+     "desc": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very soon”, as he defended American chip export controls during a combative Senate hearing. The revelation came as lawmakers from both parties pressed Lutnick on how advanced Nvidia technology had reached China, signalling that the scandal was far from over. During a three-hour hearing before the Senate Banking Committee...",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+     "desc": "Senators reject key parts of Howard Lutnick's testimony on AI chip smuggling, with one responding to his evidence by saying: \"Anybody with a brain above a single cell organism knows that's not true.\"",
+     "url": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
+     "desc": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has more.",
+     "url": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Five takeaways from US commerce chief’s Senate hearing on Nvidia, chips",
+     "desc": "US Commerce Secretary Howard Lutnick was grilled before a Senate committee on Dec 17.",
+     "url": "https://www.straitstimes.com/world/united-states/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein - Reuters",
+     "desc": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
+     "desc": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing AP News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "With Howard Lutnick, the Buck Stops Elsewhere - Bloomberg.com",
+     "desc": "With Howard Lutnick, the Buck Stops Elsewhere Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm5XSnpvSC1vVENQQ2ZpRkJTTjdwWU5lekdFYnZnWjdJb0p5b2pJM2FXd1h3UVRhYUtaSDdZY0ZWOWF2eGhOa1BTSi1ONlJXUk1QU2pNWlQ2M0Q4aWpKS2hlelhRTUdwSnJ6b1BzVXhWd2lLOEUxMXFEQzBhbUdjdVp6ekZnbE5YMjV0d1BES2ljY2dMMDMxeERKdDJCcUJfWUxONmF4cWJ5bTBa?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "米商務長官は、スパイ疑惑のあるアリス・フアン氏が近く訴追されるとの見通しを語った",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121800180&g=flash&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "米商務長官「密輸阻止」強調 エヌビディア問題で証言(共同通信)",
+     "desc": "【ワシントン共同】米エヌビディアの半導体流出問題を巡り、ラトニック米商務長官が17日、議会上院の公聴会で証言した。議会は、人工知能（AI）の覇権を争う中国に先端半導体が渡った経緯を解明したい考え。商務",
+     "url": "https://news.yahoo.co.jp/articles/0b976cf4d8a7b589809b7c175e34510442fb6a91?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-11",
+   "title": "エプスタイン文書法、議会が拒否権を覆す",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 9,
+    "2026-12-18": 27
+   },
+   "peak": 27,
+   "worldScore": 27,
+   "worldCoverage": "9/17",
+   "jpScore": 21,
+   "jpCoverage": "2/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.51,
+     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+     "desc": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "desc": "The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+     "desc": "",
+     "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
+     "desc": "The US House and Senate voted overwhelmingly on Thursday to override President Donald Trump’s veto of legislation compelling the release of files on convicted sex offender Jeffrey Epstein and strengthening victims’ rights to sue, setting the stage for a potential constitutional crisis. Trump, long known for brushing aside norms, vowed on social media on Thursday morning shortly before the votes to veto any override of the Epstein Files Transparency Act II “again and again” – hardly an option...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "DOJ threatens to challenge Epstein files law after Congress defies Trump",
+     "desc": "Congress overwhelmingly voted to override Trump’s veto on Dec 17.",
+     "url": "https://www.straitstimes.com/world/united-states/doj-threatens-to-challenge-epstein-files-law-after-congress-defies-trump",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "DOJ threatens to challenge Epstein files law after Congress defies Trump - Reuters",
+     "desc": "DOJ threatens to challenge Epstein files law after Congress defies Trump Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto - AP News",
+     "desc": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto AP News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump’s Epstein Veto Raises Questions About Who He’s Protecting - Bloomberg.com",
+     "desc": "Trump’s Epstein Veto Raises Questions About Who He’s Protecting Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkRTV2RqUS15Q1RiX3RhbENDYW1CU09nanNqODVEbTJ2UGlIVThWRkVfbjRIZVRsS05tV2YtSG5uNkpod3Qyd3QxUmhVc0s4NlEtTy14eHNnZnJ4WTdhTTdhS3ZzM0RmYVNxX3dNYktnQS1faG5OTUMzRzdrQUpKNHMtZ0pMb0dRWW54WnJSdkpaTlNadXAxeTltRzhMVHlEZXQtMThDWjM4WUdSQmJHNUE5Z3l3NDhs?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Congress overrides Trump veto for first time in president’s second term over Epstein bill - Financial Times",
+     "desc": "Congress overrides Trump veto for first time in president’s second term over Epstein bill Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlk3bjlUSlJxRVl4QWRhVmdpVE9oaUNMR1lXUHFMYXNMV3JLejZ4QlpfbS1jYXI2TjhNZlV2bW8zOGJqY3o1VkxTTTI1SmFJeHRCcmV2VjNBVVI5dU93bEEwTnpfOF84YXhSVUk4UFJPQzc0Z0hhaWRVTExGbEFCRzNjSlU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "エプスタイン氏文書開示法が成立 ２次政権初、トランプ氏拒否権覆す―米議会",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121800234&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "エプスタイン氏の資料追加開示 連邦議会再可決で法案成立 トランプ氏の拒否権覆す(テレビ朝日系（ANN）)",
+     "desc": "アメリカの富豪・エプスタイン氏の資料の追加開示を義務付ける法案を巡り、連邦議会は上下両院で3分の2以上の賛成で再可決し、トランプ大統領の拒否権を覆して成立させました。 少女への性的虐待などの罪に問われ",
+     "url": "https://news.yahoo.co.jp/articles/a9ad40e9664f25d681181a37ad9362483d05ca82?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-04",
+   "title": "英首相、貴族院を廃止し選挙制上院へ",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 24
+   },
+   "peak": 24,
+   "worldScore": 24,
+   "worldCoverage": "7/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 24,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 1,
+     "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+     "desc": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+     "desc": "UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+     "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
+     "desc": "Prime Minister Andy Burnham says that from the next national election, his plan is to abolish the centuries-old House of Lords in the U.K. Parliament.",
+     "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+     "desc": "LONDON, Dec 17 - British Prime Minister Andy Burnham said on Thursday he planned to abolish the House of Lords, the unelected upper chamber of parliament which traces its roots back to the Middle Ages, and replace it with an elected Senate.",
+     "url": "https://www.straitstimes.com/world/europe/uk-pm-burnham-sets-out-plan-to-replace-house-of-lords-with-an-elected-senate",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate - Reuters",
+     "desc": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 - AP News",
+     "desc": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030 AP News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Palace seeks assurances over Andy Burnham’s plan to replace House of Lords - Financial Times",
+     "desc": "Palace seeks assurances over Andy Burnham’s plan to replace House of Lords Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMW90bWI4ekxUcEJYenVxQTJEMmdOMnJhUkNFTUVMT2lHeC1HVjk0YVA0Y005T0l4aU9vRG40UnFkQnhETzdROUZ5WkJKRVdFcTZWcHdBd1N6anJMVHJ2QVRkTGdLRU83QVNsLWNoOGg0anJiMURHSEZobTY0QU5vbTdRQkw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-01",
+   "title": "フィリピン副大統領、解任・公職追放",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 22
+   },
+   "peak": 22,
+   "worldScore": 22,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 22,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "desc": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.68,
+     "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+     "desc": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "desc": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.72,
+     "title": "Philippines' vice president removed from post",
+     "desc": "The vice president of the Philippines has been removed from office after she was found guilty of amassing unexplained wealth.",
+     "url": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth - AP News",
+     "desc": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth AP News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-03",
+   "title": "EU、TikTokに約19億ユーロの制裁金",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.73,
+     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Europe Tonight: Kyiv clears crucial EU accession hurdle as Brussels hits TikTok with record €1.91bn fine",
+     "desc": "Zelenskyy is in Brussels for talks on €45bn in EU aid and air defences as Hungary and Slovakia lift their vetoes on Ukraine's accession talks. Plus, Maria Tadeo grills India's trade minister on Russia ties, and the EU hits TikTok with a record €1.91bn fine.",
+     "url": "https://www.euronews.com/2026/12/17/europe-tonight-kyiv-clears-crucial-eu-accession-hurdle-as-brussels-hits-tiktok-with-record",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.86,
+     "title": "TikTok fined record £1.6bn by EU",
+     "desc": "TikTok has been fined a record £1.6bn (1.9bn euros) by the European Union.",
+     "url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU fines TikTok almost €2bn for being too addictive - Financial Times",
+     "desc": "EU fines TikTok almost €2bn for being too addictive Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnBkU1lzaWJNMlhJZU5DdEVPbGk5WWt4dDBheGdiN2IxVGRPdVpVbXp3VklEUGhRQmcxR3NzUWtLc0IyWG13a19waG11WEVkOXZlMllWLTJqVEhjaEdmZHkwT3haWnJOWmQzWmRubGlBM2poWFc5LUpRblhyOWp4NEY0dGo?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-05",
+   "title": "英首相、10年間の国家戦略を発表",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 9,
+   "jpCoverage": "1/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Burnham puts rejoining the EU on the table in 10-year plan for Britain",
+     "desc": "The British prime minister's 10-year blueprint rejects the post-Brexit status quo, pledging to set out a preferred model for closer EU ties before the next general election, while proposing sweeping reforms of the British state.",
+     "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+     "desc": "Andy Burnham on Thursday laid out his 10-year plan “to reset” Britain, a blueprint to be underpinned by artificial intelligence, setting out proposals to nationalise failing water companies and overhaul housing policy. Pledging to “power up” the nation and restore the sense of optimism the United Kingdom had when it hosted the Olympic Games in 2012, the prime minister said his plan “rewires the country from top to bottom”. The Labour Party leader, who has been in office since July, has made...",
+     "url": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK rejoining EU one of several options, says Burnham",
+     "desc": "Burnham on Dec 17 laid out his 10-year plan for Britain.",
+     "url": "https://www.straitstimes.com/world/europe/uk-rejoining-eu-one-of-several-options-says-burnham",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Even the King Isn’t Sure About Andy Burnham’s Plan for Britain - Bloomberg.com",
+     "desc": "Even the King Isn’t Sure About Andy Burnham’s Plan for Britain Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUG9RMkRsWVNwbGhBSDJVcER1UVh5S0N5U3UtRjBIZi1NaEtvc1JMdnBUSVQzZDhHeHpHVm1rbTlsNUEzYU5qc1l5VUVGSVctYmtTVi11OFpERWptM29vUDZ2aldETTdqQXFlb3NNTHdwcGQ0eGVhUDM1ZW5SRVdRRlc4MnRFVkplWEhreWhHOXc2OFhHamdXX2tsQkJtblNoZENlUm1fWU5DN2tCLU9aMUZvRQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Andy Burnham’s 10-year plan: the key points - Financial Times",
+     "desc": "Andy Burnham’s 10-year plan: the key points Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXAxNmhMUC0xdE9iRW5mWS0yQkdJQXR3N1pVUC1GWjh2SlhQMGJ1NndZd0VZLUpRUXJzMktEZk9HdzRuMDgwS2xfbGpnZHRxWFNfbEhmUW1tZWNtb2hBdDFYRUR4LVVaeDFrLWxfbDV2aHA0RUFlXzlJSUdBT1h3bTU5SU8?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.56,
+     "title": "英首相「国を立て直す」10年間の国家戦略発表 若者バス運賃無料や公営住宅建設など(テレビ朝日系（ANN）)",
+     "desc": "生活費の高騰が問題となっているイギリスで、バーナム首相は今後10年間の国家戦略として交通や住宅への支援策を打ち出しました。英 バーナム首相「これはイギリスを立て直す計画です」 バーナム首相が17日に発",
+     "url": "https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-11",
+   "title": "トランプ政権、国連副大使を解任",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+     "desc": "Bruce&#039;s removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+     "desc": "US President Donald Trump has dismissed his deputy UN ambassador, Tammy Bruce, an administration official said on Thursday, following reports about turmoil within the US outpost at the United Nations. Bruce was fired from her UN job on Wednesday effective immediately, according to an administration official who was not authorised to discuss the matter publicly and spoke on condition of anonymity. “Yesterday was my last day serving in the Trump administration,” Bruce said on Thursday on social...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump fires deputy UN envoy after reports of friction at US mission",
+     "desc": "WASHINGTON, Dec 17 - US President Donald Trump has fired his deputy UN ambassador, Tammy Bruce, an administration official said on Thursday, after a series of reports detailed her clashes with colleagues at the US mission to the United Nations.",
+     "url": "https://www.straitstimes.com/world/trump-fires-deputy-un-envoy-after-reports-of-friction-at-us-mission",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump fires deputy UN envoy after reports of friction at US mission - Reuters",
+     "desc": "Trump fires deputy UN envoy after reports of friction at US mission Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil - AP News",
+     "desc": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil AP News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-02",
+   "title": "イスラエル新政権、入植地住宅の建設を推進",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+     "desc": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+     "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News",
+     "desc": "Israel advances approval for more settler homes in the West Bank, and other Mideast news AP News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "New Israeli government presses ahead with air strikes and settlements - Financial Times",
+     "desc": "New Israeli government presses ahead with air strikes and settlements Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmUxTTZOX2VxRlUzYkg2N2FsRkZPVGpseDlGaGV6ZmR5S1pXb2hxWlNtQ1c4eEVaaTRBVk5EWGVFMS15eGt2WFZkQTBja1g2dlhVaVVROTI3ZHV0OFhmbXY5bUVQS2NVZmtIU1lsLWwzcEM2MnlRRG8xem5pQkJ5QXRBem0?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-10",
+   "title": "米下院、中国製車の規制法案を可決",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "desc": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "desc": "The US ⁠House overwhelmingly passed legislation on Thursday ⁠that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant US vehicle legislation in decades to President Donald Trump. The legislation approved by the House on a 405-7 vote was unanimously ‌approved by the Senate on Wednesday. It would allow the Commerce Department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "desc": "It would ban Chinese cars until at least 2042 over national security and job concerns.",
+     "url": "https://www.straitstimes.com/world/united-states/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House votes to approve Chinese car ban, sends to Trump - Reuters",
+     "desc": "US House votes to approve Chinese car ban, sends to Trump Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-18",
+   "title": "ECB、0.25%利上げ 今年3回目",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 32,
+   "jpCoverage": "3/6",
+   "gap": -20,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ECB raises interest rates again amid Iran war energy inflation",
+     "desc": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+     "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+     "desc": "The European Central Bank raises borrowing costs for the third time this year at Christine Lagarde's final meeting as president. She leaves her successor an energy shock that refuses to fade, a weaker euro, and stubborn inflation rates.",
+     "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "VIEW ECB raises rates for third time this year - Reuters",
+     "desc": "VIEW ECB raises rates for third time this year Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - AP News",
+     "desc": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war AP News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ECB、0.25％の利上げ決定 今年3回目 インフレ抑制鮮明",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/020/310000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "欧州中銀、０．２５％利上げ 今年３回目、インフレ長期化警戒",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121700847&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.9,
+     "title": "ECBが0.25%利上げ決定 今年3回目",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-07",
+   "title": "米株、AI関連株高で大幅続伸",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 3,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Live: US markets soar with Nvidia jumping 12pc, Aussie dollar recovers",
+     "desc": "Wall Street took an upwards turn after a week of mainly losses, and the Aussie dollar has recovered slightly to almost 65 US cents. Follow the day's events and insights from our business reporters on the ABC News live markets blog.",
+     "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+     "desc": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying AP News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
+     "desc": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "NYダウ大幅続伸で始まる、一時600ドル高 半導体や大型ハイテクに買い - 日本経済新聞",
+     "desc": "NYダウ大幅続伸で始まる、一時600ドル高 半導体や大型ハイテクに買い 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZDdxcXlDeGFxb3hwbmdfbms5Vl9LYmtWODQwYjg3UG84NHhMU2Z0N1VZRFhLM1J6UDBMLWNMWjBnYlVRU1U1aDR6aDRMdWJkOXgyMEUtWmFGbndXS1FfbGVwTWhOY0lkZ3ZwVw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-14",
+   "title": "ICC、ベネズエラ治安当局者の逮捕状を公開",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
+     "desc": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.85,
+     "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+     "desc": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+     "desc": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
+     "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-22",
+   "title": "ナイジェリア、送電網崩壊で全国停電",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.67,
+     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+     "desc": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+     "desc": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria&#039;s power grid, experts say.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nigeria's power grid collapses for second time in 24 hours, operator data shows - Reuters",
+     "desc": "Nigeria's power grid collapses for second time in 24 hours, operator data shows Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUdiREhaa19wWEFiTnc0TDhPeFN3bFRLeE5udGM4aXJQQUtsRWZBa0dQc2J4LTR5YWxuVkx2bWdfOGlMWHJxSHdubmNENXBzSWMxWmpVOW40S3lPX29wNzlCam5oWmtBb0VMOWtLYS1NMzR4enhqb21uYV9uSVRuYjZBZl8wRE51b0hfdEZHNzJwbGtkUW5xVlFHQWVIcnhZOEloQWdRbm1PdjQzSk1hUVB4ai1ZUUxVN1hkbFJXcw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-31",
+   "title": "国連事務総長選、後任をめぐり膠着",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-14": 2,
+    "2026-12-15": 9,
+    "2026-12-17": 6,
+    "2026-12-18": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+     "desc": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
+     "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Security Council continues to be in deadlock over next UN chief",
+     "desc": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
+     "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.58,
+     "title": "No deal on next UN leader - as Guterres prepares to step down",
+     "desc": "The UN's Security Council has failed to agree ​on the next leader of the United Nations, just two weeks before current secretary-general Antonio Guterres steps down after a decade in office.",
+     "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-17",
+   "title": "英公文書、ブレア氏の対露関係構築への意欲",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
+     "desc": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
+     "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Blair fumed after being told bombing Taliban would not be legal - Financial Times",
+     "desc": "Blair fumed after being told bombing Taliban would not be legal Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVk1qVXNOeUxZQURqUzN5cnVrSTk1aGZEWGFsMndCLUdnRmZWNUx2VmRMYndWUEF3bDFnWDl3Y1NFTlZYQV80VVFEaFQ3NklTbFFyV3hULVRMN25NZlRXWUJvTDhObWswc1JSV1BKMlFiVWt0R01aT0VlRXpUSUF1R0xGZ1c?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-01",
+   "title": "セルビア軍需工場爆発、EUが支援",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-14": 38,
+    "2026-12-15": 24,
+    "2026-12-16": 16,
+    "2026-12-17": 6,
+    "2026-12-18": 9
+   },
+   "peak": 38,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU offers Serbia €60 million in emergency support after explosives factory disaster",
+     "desc": "The European Commission president announced the recovery package during her first visit to Serbia since the country's political upheaval in October.",
+     "url": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU to release funds to support Serbia in blast cleanup and reforms",
+     "desc": "BELGRADE, Dec 17 - The European Commission said on Thursday that the EU will release €225 million ($240 million) to Serbia in January to boost reforms and will mobilise an additional €60 million to help the cleanup after a series of blasts in an ammunition plant.",
+     "url": "https://www.straitstimes.com/world/europe/eu-to-release-funds-to-support-serbia-in-blast-cleanup-and-reforms",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘It was an apocalypse’: how a Serbian arms factory exploded - Financial Times",
+     "desc": "‘It was an apocalypse’: how a Serbian arms factory exploded Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeVU2Zi1XMXBsN3JPV1RITVRLNmV0NjZCR1hkbXpvMC1vaXYxS1llYjJKLVlYSmswVGkxMmw1MVZkSzJmUm9DazUybEYwRkYzLUkwQy1xTnM0MHRNLTNEak5OZV9BSlMzX2VYUnRYUkJ6emZlcjc1WmtfazJDMXhyNVZScHc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-02",
+   "title": "ゼレンスキー氏、トランプ氏の和平発言を否定",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 7,
+    "2026-12-18": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+     "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Zelenskyy calls Trump claim Ukraine doesn&#039;t want peace \"nonsense\"",
+     "desc": "Ukraine&#039;s leader Volodymyr Zelenskyy says President Trump&#039;s claim that he doesn&#039;t want a peace deal is \"nonsense,\" and he is ready to make a \"fair compromise.\"",
+     "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-01",
+   "title": "シリアの国連PKO施設が攻撃され4人死亡",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 30,
+    "2026-12-18": 8
+   },
+   "peak": 30,
+   "worldScore": 8,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+     "desc": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+     "desc": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-19",
+   "title": "平和評議会とエジプト、ガザ警察の訓練で合意",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 8,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+     "desc": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+     "desc": "Dec 17 - US President Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza, the board said on Thursday, a step toward establishing security arrangements to",
+     "url": "https://www.straitstimes.com/world/middle-east/trumps-board-of-peace-signs-egypt-deal-to-train-new-gaza-police-force",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-06",
+   "title": "マコネル上院議員の肖像画、退任前に除幕",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.76,
+     "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
+     "desc": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "McConnell’s official portrait unveiled in a final Senate farewell - AP News",
+     "desc": "McConnell’s official portrait unveiled in a final Senate farewell AP News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGJjUmhfcTJ1RWJLZWtiZDdYaEd6QXpEXzl1M2pmRlNzWHhQOHdMajRfX2ZCdkd3QWdOeXM3OTlfVFZMZUx1aDJ1UlM3NFF1MFc3bG1NSlFEQzFCY01hRUVlT3I2QmVROVV1b045NHRrWklwSjFLMFhCNkdrMU9GdWlFNHhoMnVxN0ZuRWdlbUtIVExxd3NkREhabDktTC0yQ1Nr?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-08",
+   "title": "アイゼンコット首相、トランプ氏と会談へ",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 12,
+    "2026-12-15": 7,
+    "2026-12-18": 7
+   },
+   "peak": 12,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+     "desc": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump expected to meet with new Israeli prime minister, sources say",
+     "desc": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+     "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-01",
+   "title": "露とウクライナ、史上最大規模の捕虜交換",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-16": 37,
+    "2026-12-17": 19,
+    "2026-12-18": 7
+   },
+   "peak": 37,
+   "worldScore": 7,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.36,
+     "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+     "desc": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
+     "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "desc": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+     "desc": "President Trump&#039;s envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261210-23",
+   "title": "コリンカさんの追悼式に極右参加、波紋",
+   "firstSeen": "2026-12-10",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-10": 6,
+    "2026-12-17": 9,
+    "2026-12-18": 7
+   },
+   "peak": 9,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.71,
+     "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+     "desc": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
+     "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
+     "desc": "Holocaust survivor Ginette ​Kolinka, who was born in Paris and died this month at the age of 101, was one of the last remaining survivors of the Auschwitz-Birkenau Nazi death ‌camp. She was arrested by German and French police in 1944 and deported to Auschwitz, where ⁠she battled typhus, hunger and cold. Initially silent about her ordeal, she began speaking publicly about her experiences to children across the country and overseas after she became a widow, according to the Holocaust ​Memorial. A national tribute was held in her honour at Les Invalides in Paris this Thursday. Watch our replay.",
+     "url": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-08",
+   "title": "米人口増加が過去最低、移民は純減",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+     "desc": "The US Census Bureau also noted that 17 states and the District of Columbia lost population in 2026, up from just five states the previous year.",
+     "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US records first net migration loss in more than 70 years, Census Bureau says",
+     "desc": "More people left the US than entered the country for the first time in 72 years.",
+     "url": "https://www.straitstimes.com/world/united-states/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-09",
+   "title": "米新規失業保険申請、57年ぶり低水準",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US jobless claims drop to 181,000; lowest umemployment applications in more than 57 years",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/us/us-jobless-claims-drop-to-181000-lowest-umemployment-applications-in-more-than-57-years/articleshow/136827086.cms",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US weekly jobless claims lowest in more than 57 years - Reuters",
+     "desc": "US weekly jobless claims lowest in more than 57 years Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-12",
+   "title": "米特使、在露米国人の不当拘束認定を保留",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump envoy stalls wrongful detention designations for Americans in Russia, insiders say",
+     "desc": "US President Donald Trump’s special envoy ⁠Steve Witkoff has been stalling wrongful detention designations of Americans jailed in Russia, according to three people familiar with the matter, as he presses Moscow to negotiate an end to its war in Ukraine. Witkoff is holding up the designations – which boost US efforts to free detainees – out of concern that such action could anger Moscow and make it less willing to cooperate in his peace effort, said the people, who spoke on condition of...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378533/trump-envoy-stalls-wrongful-detention-designations-americans-russia-insiders-say",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+     "desc": "WASHINGTON, Dec 17 - US President Donald Trump's special envoy Steve Witkoff has been stalling wrongful detention designations of Americans jailed in Russia, according to three people familiar with the matter, as he presses Moscow to negotiate an end to its war in Ukraine.",
+     "url": "https://www.straitstimes.com/world/europe/trump-envoy-witkoff-stalls-wrongful-detention-designations-for-americans-in-russia-sources-say",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-20",
+   "title": "ケニア、炭疽菌感染の肉で5人死亡",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 14,
+    "2026-12-18": 6
+   },
+   "peak": 14,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+     "desc": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
+     "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
+     "desc": "Officials say as many as 1,000 people could be at risk after eating hippo meat from carcasses tainted by naturally occurring anthrax.",
+     "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-37",
+   "title": "ベルギー、早期選挙に向けた動き",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-14": 6,
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Belgium takes first steps towards snap vote amid government deadlock",
+     "desc": "Prime Minister Bart De Wever says a fresh vote may be the only way forward after his five-party coalition collapsed over plans to cut €10 billion from public spending.",
+     "url": "https://www.euronews.com/2026/12/17/belgium-takes-first-steps-towards-snap-vote-amid-government-deadlock",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Outgoing Belgian PM opens way to early elections after government collapse",
+     "desc": "BRUSSELS, Dec 17 - Outgoing Belgian Prime Minister Bart De Wever opened the way to early elections on Thursday following the collapse of his coalition government over the weekend.",
+     "url": "https://www.straitstimes.com/world/europe/outgoing-belgian-pm-opens-way-to-early-elections-after-government-collapse",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-15",
+   "title": "スペイン極右Vox本部に捜索、EU予算詐欺の疑い",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 6,
+   "jpCoverage": "1/6",
+   "gap": 0,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
+     "desc": "The operation comes on the same day that Vox was due to join the transition talks between Socialist Prime Minister Pedro Sanchez's caretaker government and the conservative Popular Party (PP) for the first time.",
+     "url": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain’s far-right Vox headquarters raided in EU probe, as it holds talks over coalition",
+     "desc": "Spain's People's Party won the most seats in the country's November election and is in talks about forming a coalition with Vox.",
+     "url": "https://www.straitstimes.com/world/europe/spains-far-right-vox-hq-raided-in-eu-probe-as-it-holds-talks-over-coalition",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.36,
+     "title": "欧州検察庁 スペイン極右Vox本部捜索 EU予算詐欺などの疑い 総選挙で躍進直後(テレビ朝日系（ANN）)",
+     "desc": "欧州検察庁は詐欺などの疑いでスペインの極右政党「Vox」の本部を家宅捜索したと発表しました。 欧州検察庁によりますと、「Vox」はEU（ヨーロッパ連合）の一般予算に対する詐欺や公金の不正流用、文書偽造",
+     "url": "https://news.yahoo.co.jp/articles/3958beaef840f063af65a4a1529ab630972ff2ff?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-16",
+   "title": "ルーマニア、露関連の妨害工作を複数阻止",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Romania prevented multiple Russian-linked sabotage attacks, defence ministry says",
+     "desc": "BUCHAREST, Dec 17 - Romanian authorities have prevented multiple Russian-coordinated sabotage attempts since late November, including at the Mihail Kogalniceanu air base and several drone and explosives producers, the defence ministry said on Thursday.",
+     "url": "https://www.straitstimes.com/world/europe/romania-prevented-multiple-russian-linked-sabotage-attacks-defence-ministry-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Romania prevented multiple Russian-linked sabotage attacks, defence ministry says - Reuters",
+     "desc": "Romania prevented multiple Russian-linked sabotage attacks, defence ministry says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTRuSnRCT3hEU241c3dMTjBiTER1YzRFbk5LdFRhNjFjNnFYRnZzaVI3MGZGamR5b2xVcWxzd1FvSDBLQ091dkI0OGVBeFQ1N0xPWUFpVmVYallYaWZjczhCMURkMVVrUUJSdUpxNEJvcXM5R0cteERiUlBXQjNkVVd3X1JkX1Y4YUZfRE40aGo2el83dzV6UlBobWlPM0JOWXQ3NU51TW9NMWdaMmh5azRKMi1PcmFCZkZSY0xMS1pwWVR3VG5fdFFBaFhRZEZfYnZxajhzNU1HX1U?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-02",
+   "title": "露、年末年始の停戦を黒海にも拡大と表明",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-15": 20,
+    "2026-12-18": 6
+   },
+   "peak": 20,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+     "desc": "MOSCOW, Dec 17 - Temporary truces between Russia and Ukraine over Christmas and the New Year will include the Black Sea, the Interfax news agency cited Kremlin spokesman Dmitry Peskov as saying on Thursday.",
+     "url": "https://www.straitstimes.com/world/europe/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia says holiday ceasefires with Ukraine will extend to Black Sea - Reuters",
+     "desc": "Russia says holiday ceasefires with Ukraine will extend to Black Sea Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-17",
+   "title": "EUとインド、自由貿易協定に署名",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 9,
+    "2026-12-18": 6
+   },
+   "peak": 9,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.54,
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "India and the EU sign landmark free trade agreement",
+     "desc": "Deal will eventually affect billions of dollars in goods.",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-20",
+   "title": "仏、夫婦の性交義務の規定を廃止",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France scraps legal obligation for married couples to have sex",
+     "desc": "France on Thursday changed its law to explicitly state that married couples are not obilged to have sex with each other. The move follows pressure from human rights organisations after some French courts have granted divorces on the basis of a spouse refusing to have sex.",
+     "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France scraps notion of marital duty to have sex",
+     "desc": "France on Thursday passed legislation to explicitly state that marriage does not entail an obligation for spouses to have sex. The move comes after the European Court of Human Rights (ECHR) in 2025 condemned France, saying a woman who refuses to have sexual relations with her husband should not be considered “at fault” by courts in the event of divorce. On Thursday, the French parliament’s upper house adopted the legislation amending the country’s civil code after the bill was unanimously passed...",
+     "url": "https://www.scmp.com/news/world/europe/article/3378530/france-scraps-notion-marital-duty-have-sex",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-21",
+   "title": "ガザで洪水、避難民テントと病院が浸水",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+     "desc": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gaza: Displaced families struggle to keep their belongings dry",
+     "desc": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
+     "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-24",
+   "title": "イラン、1日で複数のタンカーを攻撃と報道",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran attacks most tankers in single day since start of war",
+     "desc": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+     "desc": "Iran hits at least eight oil tankers in a day, sources say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-25",
+   "title": "モデルナ・メルク、膀胱がんで有望な結果",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Merck-Moderna Shot Shows Early Promise in Bladder Cancer - Bloomberg.com",
+     "desc": "Merck-Moderna Shot Shows Early Promise in Bladder Cancer Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFNlQWt2S3F4QnN0Y0VUNWZXYzF6d0MtLXZha1hseVlOVGJBNy16ME8wU0R3SU5ZbnBoWW92ckptNkctbTNVaGU3M0pnTFBNd1p6OUxfYTVnallIMFRJMG1IZm5ScHpGT0NQVnpVazR5NFM4UjlLQ0MtMU1QZjdQcERLbFNCS3VfdGVJcTI5QjBGSFYybnJQNkJrNi1ENVVINFZiSnFGY2tYSndVeldydE9aUVM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Moderna shares jump on promising bladder cancer results - Financial Times",
+     "desc": "Moderna shares jump on promising bladder cancer results Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk1aRTgtVDZZcWlfajlDdHZLTGViNkk2Tm9XWXoxeDNybnBVQXU3aXB1WnZxV01FaGg3VGQzX0J5dWNzSTdQS2JaTUtSYjJNRnVDQ3h6cEZvX1JydmhSSUZScDAxYXdWRjBTZU5uTHg4bXVsRFllSmVLYzdYYkxaVjAxXzY?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-13",
+   "title": "FIFA、トランプ氏の平和賞を見直し",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 5
+   },
+   "peak": 5,
+   "worldScore": 5,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "FIFA to 'revamp' Peace Prize after Trump controversy",
+     "desc": "FIFA will rework its Peace Prize to focus more on football impact - a year after its inaugural award to Donald Trump.",
+     "url": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Donald Trump left as sole winner after FIFA cancels 2026 Peace Prize",
+     "desc": "FIFA has cancelled its 2026 Peace Prize and ordered a complete overhaul after facing intense backlash over Gianni Infantino handing the inaugural trophy to Donald Trump last December. Following an ethics complaint and pressure from UEFA, FIFA's council agreed in Doha to strip out politics and relaunch the award with strict rules rewarding genuine impact on football.",
+     "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/donald-trump-left-as-sole-winner-after-fifa-cancels-2026-peace-prize-and-orders-football-focused-relaunch/articleshow/136827058.cms",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261216-08",
+   "title": "ミネアポリス射殺、移民当局者を殺人罪で起訴",
+   "firstSeen": "2026-12-16",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-16": 16,
+    "2026-12-17": 14,
+    "2026-12-18": 5
+   },
+   "peak": 16,
+   "worldScore": 5,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+     "desc": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+     "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death - AP News",
+     "desc": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death AP News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-23",
+   "title": "ペルーの大規模土砂崩れ、13人死亡",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 10,
+   "jpCoverage": "1/6",
+   "gap": -7,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Landslide in Peru’s Andean region kills at least 13",
+     "desc": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+     "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.59,
+     "title": "ペルーで大規模土砂崩れ 13人死亡 エルニーニョ現象で全国に非常事態宣言発令中(テレビ朝日系（ANN）)",
+     "desc": "エルニーニョ現象に伴い非常事態宣言が出されている南米ペルーで大規模な土砂崩れが発生し、少なくとも13人が死亡、12人がけがをしました。 ペルーの国立民間防衛研究所によりますと、アンデス地方で豪雨が続く",
+     "url": "https://news.yahoo.co.jp/articles/208f940ccaba94d15f810c68811a19cf474ac20d?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-09",
+   "title": "グーグル、学校でAI機能を無効化可能に",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-17": 19,
+    "2026-12-18": 3
+   },
+   "peak": 19,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -5,
+   "japan": false,
+   "outlets": [
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Google says it will let schools turn off its AI features following a $1B settlement - AP News",
+     "desc": "Google says it will let schools turn off its AI features following a $1B settlement AP News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "グーグル、学校で使う検索｢AIなし｣選択可能に 子どもの安全配慮",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK3PX5VDKUHBI01TM.html?ref=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-12",
+   "title": "陸自3尉死亡、私的訓練で指導役ら逮捕",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 7,
+   "history": {
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 0,
+    "2026-12-15": 0,
+    "2026-12-16": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 58,
+   "jpCoverage": "5/6",
+   "gap": -55,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died - AP News",
+     "desc": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died AP News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.97,
+     "title": "陸自3尉死亡、逮捕者2人の松本駐屯地 20代の隊員「ショック」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK4SM6VDKUTIL03KM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "読む政治:強制捜査の報告でも… 小泉防衛相「私の中では格闘技イベント」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/010/305000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "私的訓練で３尉死亡、指導役逮捕 陸自ＯＢと現役４人―傷害容疑・長野県警など",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026121700248&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "隊員逮捕 陸幕長「重く受け止め」",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "陸自3尉死亡で逮捕のOB、通販手がけセミナー業も 「夏でも迷彩服」 - 日本経済新聞",
+     "desc": "陸自3尉死亡で逮捕のOB、通販手がけセミナー業も 「夏でも迷彩服」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBybDhEQWswRndpa1FuMzdZd3JoN1dheW5HTXg1dFpueHhTTV81OWxNQWZnNGYwWk5sZmZMcVBreTN3OEJlNGw3OXQ2ci1PTTRKeXJqaGNfTkR2MlNlajlzby1IVlNJNTRpQ2cxbg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-26",
+   "title": "非核三原則の例外明記、政府が断念",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 30,
+   "jpCoverage": "3/6",
+   "gap": -27,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.53,
+     "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
+     "desc": "Amid rising regional tensions Japan's government backs away from a plan to alter laws so US nuclear-armed ships could make port calls.",
+     "url": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「非核三原則を守れ」 見直し議論に地方議会から意見書相次ぐ",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261216/k00/00m/040/072000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.77,
+     "title": "ICAN、非核三原則維持を歓迎 安保3文書改定巡り(共同通信)",
+     "desc": "【ジュネーブ共同】非政府組織（NGO）の核兵器廃絶国際キャンペーン（ICAN）は17日、日本の安全保障関連3文書の改定を巡り、非核三原則の「持ち込ませず」の例外明文化を見送る政府案を与党が了承したこと",
+     "url": "https://news.yahoo.co.jp/articles/f9e08789be3d9d0c0157a256dc461f88c19763c6?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "非核三原則「持ち込ませず」例外明記を断念 政府、自民反発で - 日本経済新聞",
+     "desc": "非核三原則「持ち込ませず」例外明記を断念 政府、自民反発で 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUzNmMF9ZSmtWaXpSbi1MbDJHU3lHSk5hVWkwOHVVX1AxUDFHdEpuZHFhanB4WG9VQzNTdGN0ZEE0N3N5aS1QRTIyVjUzNFVLN0FJMTBTYkNGTF9iSVl6d0FlVERZcGpKOGptOA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-27",
+   "title": "東京・小岩でゴンドラ落下、3人死亡",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 20,
+   "jpCoverage": "2/6",
+   "gap": -20,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ゴンドラつるすワイヤが切れて落下したか 東京・小岩で3人死亡",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/040/289000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.7,
+     "title": "ゴンドラ3人死亡 ワイヤ切れたか",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-28",
+   "title": "滋賀県高島市の国道で3台絡む事故、女性重体",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -25,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "滋賀県高島市の国道で車3台絡む事故 20代女性が意識不明の重体",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK4DRRVDKPTIL00XM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.6,
+     "title": "車3台絡む事故 20代女性が重体",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261211-31",
+   "title": "福岡県議の海外視察をめぐる不正疑惑",
+   "firstSeen": "2026-12-11",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-11": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 15,
+   "jpCoverage": "2/6",
+   "gap": -15,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.39,
+     "title": "福岡県議会の海外視察不正、元事務局長らは何を語る 18日証人尋問",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK3TVJVDKTIPE019M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "福岡県議、ハワイ視察7日間で3回ゴルフ 行程表には「自由行動」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/010/309000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-29",
+   "title": "NTT西、大学の証明書12万人分が流出",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 21,
+   "jpCoverage": "2/6",
+   "gap": -21,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "12万人分の成績・卒業証明書が流出 NTT西サービス利用の9大学",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK3FS9VDKPLFA00DM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "NTT西日本、大学の証明書12万人分が漏洩 9大学で不正アクセス被害 - 日本経済新聞",
+     "desc": "NTT西日本、大学の証明書12万人分が漏洩 9大学で不正アクセス被害 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTGwtc1N0WUMzaGJHSVdFalhfVThuRkZRcGt2SGRmRDlmdmNET0p0R3ZTLXEtdXBMekFKZHBzZlpGV2ZjWDdPd2Jna1QteFNfaTFNUlFWaWpYSTM2X185d3VkOXZhaDhUMlh0RA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-30",
+   "title": "日銀、政策金利を1.5%に引き上げ",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日銀が金融政策決定会合、昼にも発表 1.5%へ利上げ決める公算大",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK0SKXVDKULFA039M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日銀、政策金利1.5％引き上げ 物価上昇の目標達成も、限界は？",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/020/288000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-31",
+   "title": "26年度税収、過去最高90兆円超の見込み",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-18": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": -14,
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "税収、過去最高の90兆円超の見込み 所得税など伸び 来年度予算案",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK3F4QVDKULFA01DM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "26年度税収、過去最高の90兆円超見込み 所得税など伸び - 日本経済新聞",
+     "desc": "26年度税収、過去最高の90兆円超見込み 所得税など伸び 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcVpHNjVBVmlNazY2ZmgzUVNKbUstZHZzTXJlR2hOZkg2U0lOaGQzYl9SUnE0VXpvVTNuNEFKd2hhNFR2OG00cEhiaGUwU1lwYVRVWnY4T1U4SDViZW1Xek9EN3FOekppOEtaQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  }
+ ]
+}
