@@ -100,7 +100,9 @@ function renderSummary(article) {
     .map(p => `<p class="modal-paragraph">${escapeHtml(p).replace(/\n/g, '<br>')}</p>`)
     .join('');
 
-  return `${notice}<div class="summary-text">${paragraphs}</div>${renderCredit(article)}`;
+  const why = article.why ? `<p class="modal-paragraph card-why">なぜ重要：${escapeHtml(article.why)}</p>` : '';
+  const watch = (article.watch || []).map(w => `<p class="modal-paragraph card-why">予定：${escapeHtml(w.date)} ${escapeHtml(w.what)}</p>`).join('');
+  return `${notice}<div class="summary-text">${paragraphs}${why}${watch}</div>${renderCredit(article)}`;
 }
 
 /**

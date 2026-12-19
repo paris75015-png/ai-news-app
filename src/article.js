@@ -121,6 +121,7 @@ export const SECTIONS = {
     { id: 'brief', label: '短信' },
   ],
   intl: [
+    { id: 'kaisetsu', label: '解説' },          // v5（2026-12-19〜）
     { id: 'followup', label: '続く話題の深掘り' },
     { id: 'world', label: '海外メディアが大きく扱った話題' },
     // 日本6媒体の主要見出しに出たかだけで測っているので、「報道が薄い」とは言わない（2026-11-07）
@@ -198,6 +199,8 @@ export function normalizeArticle(item, stream) {
     summarizedBy: item.summarizedBy || null,
     coverage: item.coverage || null,
     tickers: Array.isArray(item.tickers) ? item.tickers : [],
+    why: item.why || null,                                   // v5：短信の「なぜ重要」
+    watch: Array.isArray(item.watch) ? item.watch : [],      // v5：今後の予定
   };
 }
 

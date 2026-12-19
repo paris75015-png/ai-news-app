@@ -96,7 +96,7 @@ const schema = {
 console.log(`見出し ${items.length}件（${feeds.length}媒体）をまとめます。引き継ぎ候補 ${candidates.length}件`);
 const { stories: grouped } = await generateJson({ models: MODELS, system: '報道の見出しを、同じ出来事ごとに正確にグループ化する編集者。', prompt, schema });
 
-const total = { world: feeds.filter(f => f.region === 'world').length, jp: feeds.filter(f => f.region === 'jp').length };
+const total = { world: feeds.filter(f => f.region === 'world').length, jp: feeds.filter(f => f.region === 'jp').length, jpen: feeds.filter(f => f.region === 'jpen').length };
 const byId = Object.fromEntries(feeds.map(f => [f.id, f]));
 
 // グループ → 媒体ごとの最大の重み
@@ -108,7 +108,7 @@ for (const g of grouped) {
     if (it && (!best[it.feed] || it.weight > best[it.feed].weight)) best[it.feed] = it;
   }
   const outlets = Object.entries(best).map(([id, it]) => ({ id, name: byId[id].name, region: it.region, weight: +it.weight.toFixed(2), title: it.title, desc: it.desc, url: it.url, via: it.via || null }));
-  if (outlets.length < 2) continue;
+  if (outlets.filter(o => o.region !== 'jpen').length < 2) continue;   // v5：jpen だけで2媒体にしない
   today.push({ g, outlets });
 }
 
@@ -149,6 +149,7 @@ const ranking = today.map(t => {
     worldScore, worldCoverage: `${day.worldCoverage}/${total.world}`,
     jpScore, jpCoverage: `${day.jpCoverage}/${total.jp}`,
     gap: worldScore - jpScore,
+    jpenCoverage: `${part(t.outlets, 'jpen').length}/${total.jpen}`,   // v5：日本を英語で報じる媒体が取り上げたか（日本への波及の手がかり）
     japan: entry.japan,
     outlets: t.outlets,
   };

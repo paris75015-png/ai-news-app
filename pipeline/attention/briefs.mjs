@@ -102,6 +102,8 @@ const prompt = `あなたは日本の読者向けに、海外メディアの報�
 - 候補どうしが同じ出来事（例：同じ選挙の結果と投票率）なら、1件にまとめて出力する。id は注目度の高い方を使う
 - kind が "top" の話題は、上の除外をしたうえで、候補の順に最大${TOP_MAX}件を出力する
 - kind が "gap" の話題は、上の除外をしたうえで、日本の読者に意味のあるものを最大${GAP_MAX}件だけ選ぶ
+- why（v5）：この出来事が「なぜ重要か」を40字以内の1文で書く。政策・市場・安全保障・日本の企業や家計への波及など、材料から言える範囲に限る。材料から言えなければ空文字
+- nextDate（v5）：材料に、この先の決定・採決・期限・会談などの日付がはっきり書かれていれば、その日付（YYYY-MM-DD）と、その日に何が決まるか（30字以内）を入れる。なければ date も what も空文字。日付を推測で作らない
 
 直近の短信の見出し
 ${prevHeadlines.length ? prevHeadlines.map(h => `- ${h}`).join('\n') : '（なし）'}
@@ -115,8 +117,12 @@ const schema = {
       type: 'array',
       items: {
         type: 'object',
-        properties: { id: { type: 'string' }, headline: { type: 'string' }, summary: { type: 'string' } },
-        required: ['id', 'headline', 'summary'],
+        properties: {
+          id: { type: 'string' }, headline: { type: 'string' }, summary: { type: 'string' },
+          why: { type: 'string' },
+          nextDate: { type: 'object', properties: { date: { type: 'string' }, what: { type: 'string' } }, required: ['date', 'what'] },
+        },
+        required: ['id', 'headline', 'summary', 'why', 'nextDate'],
       },
     },
   },
@@ -155,6 +161,8 @@ for (const it of items) {
     pubDate: latest.generatedAt,
     body: null,
     summary: it.summary,
+    why: (it.why || '').trim() || null,                                                     // v5：なぜ重要か（1文）
+    watch: /^\d{4}-\d\d-\d\d$/.test(it.nextDate?.date || '') && it.nextDate.date >= date && it.nextDate.what ? [{ date: it.nextDate.date, what: it.nextDate.what }] : [], // v5：今後の予定
     sources: world.map(o => ({ outlet: o.name, url: o.via ? null : o.url, date, access: (bodies[r.id] || []).some(b => b.name === o.name) ? 'body' : o.desc && o.desc !== o.title ? 'excerpt' : 'headline', via: o.via ? 'Google ニュース' : null, note: o.title })),
     continuity: r.daysSeen > 1 ? { previousDate: r.firstSeen, previousScore: r.peak, note: `${r.daysSeen}日連続で報じられている` } : null,
     coverage: { world: r.worldCoverage, jp: r.jpCoverage, worldTotal: measured.world, jpTotal: measured.jp, daysSeen: r.daysSeen },

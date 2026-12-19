@@ -3,7 +3,7 @@
  * 並び順を重要度の目安にするため、「トップ記事」「世界ニュース」の見出しフィードを選ぶ。
  * kind: 'rank'  … 編集部が重要度順に並べているとみなす（上位ほど重い）
  *       'time'  … 新着順。重み付けを弱める（取り上げたかどうかだけを主に見る）
- * region: 'world'（海外）| 'jp'（国内）
+ * region: 'world'（海外）| 'jp'（国内）| 'jpen'（v5：日本を英語で報じる媒体。点数には入れず、日本との関わりの手がかりにだけ使う）
  */
 export const FEEDS = [
   // 海外（直接フィード）
@@ -27,6 +27,11 @@ export const FEEDS = [
   { id: 'ap', name: 'Associated Press', region: 'world', kind: 'time', via: 'googlenews', url: gnews('apnews.com') },
   { id: 'bloomberg', name: 'Bloomberg', region: 'world', kind: 'time', via: 'googlenews', url: gnews('bloomberg.com') },
   { id: 'ft', name: 'Financial Times', region: 'world', kind: 'time', via: 'googlenews', url: gnews('ft.com') },
+
+  // v5：日本を海外から見る英語媒体（日本への波及の手がかり。海外・国内どちらの点数にも入れない）
+  { id: 'nikkei-asia', name: 'Nikkei Asia', region: 'jpen', kind: 'time', via: 'googlenews', url: gnews('asia.nikkei.com') },
+  { id: 'japantimes', name: 'The Japan Times', region: 'jpen', kind: 'time', via: 'googlenews', url: gnews('japantimes.co.jp') },
+  { id: 'kyodo-en', name: 'Kyodo News (English)', region: 'jpen', kind: 'time', via: 'googlenews', url: gnews('english.kyodonews.net') },
 
   // 国内
   { id: 'asahi', name: '朝日新聞', region: 'jp', kind: 'rank', url: 'https://www.asahi.com/rss/asahi/newsheadlines.rdf' },

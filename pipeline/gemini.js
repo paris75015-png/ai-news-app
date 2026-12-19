@@ -186,7 +186,7 @@ function sleep(ms) {
  */
 const USAGE_FILE = new URL('../data/usage.csv', import.meta.url);
 export const USAGE_HEADER = '日付,処理,モデル,呼び出し回数,入力,キャッシュ作成,キャッシュ読込,出力,秒,備考\n';
-const STEP_LABELS = { 'rank.mjs': '世界の注目度（話題）', 'briefs.mjs': '短信', 'build.mjs': 'AI日報' };
+const STEP_LABELS = { 'rank.mjs': '世界の注目度（話題）', 'briefs.mjs': '短信', 'build.mjs': 'AI日報', 'select.mjs': '解説の選定', 'kaisetsu.mjs': '解説', 'front.mjs': '今朝の3本', 'watch.mjs': '予定の答え合わせ' };
 function appendUsageRow(u) {
   try {
     const date = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 日本時間の日付

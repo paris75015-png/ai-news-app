@@ -28,7 +28,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..');
 const STORIES_FILE = path.join(ROOT, 'data', 'attention', 'stories.json');
 const LATEST = path.join(ROOT, 'public', 'data', 'attention', 'latest.json');
 const OUT = path.join(ROOT, 'data', 'dossiers');
-const MAX_PER_DAY = 3;
+const MAX_PER_DAY = Number(process.env.MAX_DOSSIERS || 3);   // v5 は 2
 const MIN_BODIES = 2;          // これ未満の本文しか取れない話題は資料にしない
 const MAX_BODIES = 14;         // 1話題あたり本文を取る最大の媒体数（直接フィードの媒体は全部取る）
 const MAX_CHARS = 9000;        // 1本文あたりの上限
@@ -51,7 +51,14 @@ const date = latest.date;
 
 const rankOf = Object.fromEntries(latest.ranking.map((r, i) => [r.id, i + 1]));
 
-const picked = latest.ranking
+// v5：PICKS_FILE（pipeline/v5/select.mjs の出力）があれば、編集の判断で選んだ話題をその順に資料にする。
+//     日数・順位の条件は使わない（選ぶ側で判断済み）。無ければ version 4 までの条件で選ぶ
+const PICKS = process.env.PICKS_FILE && fs.existsSync(process.env.PICKS_FILE)
+  ? JSON.parse(fs.readFileSync(process.env.PICKS_FILE, 'utf8')).picks || []
+  : null;
+const pickInfo = Object.fromEntries((PICKS || []).map(p => [p.id, p]));
+
+const picked = PICKS ? PICKS.map(p => latest.ranking.find(r => r.id === p.id)).filter(Boolean) : latest.ranking
   .filter(r => {
     const s = registry.stories[r.id];
     if (!s || s.dossier) return false;
@@ -115,6 +122,8 @@ for (const r of picked) {
     history: Object.fromEntries(Object.entries(s.days).map(([d, v]) => [d, v.worldScore])),                       // 日付 → 海外の注目度
     coverage: { world: r.worldCoverage, jp: r.jpCoverage },
     japan: !!s.japan,
+    reason: pickInfo[r.id]?.reason || null,   // v5：選んだ理由
+    angle: pickInfo[r.id]?.angle || null,     // v5：解説が答えるべき問い
     sources: [...sources, ...headlineOnly],
     bodyCount: sources.filter(x => x.access === 'body').length,
     excerptCount: sources.filter(x => x.access === 'excerpt').length,
@@ -124,7 +133,7 @@ for (const r of picked) {
     continue;
   }
   // 本文2媒体で、海外の扱いも6媒体未満の話題は、比較の材料が足りないので短信に任せる（2026-12-04。12/1 のスウェーデン首相再任）
-  if (dossier.bodyCount < 3 && Number(r.worldCoverage.split('/')[0]) < 6) {
+  if (!PICKS && dossier.bodyCount < 3 && Number(r.worldCoverage.split('/')[0]) < 6) {
     console.log(`  見送り：${r.title}（本文 ${dossier.bodyCount}媒体・海外 ${r.worldCoverage}。短信に任せる）`);
     continue;
   }

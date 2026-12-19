@@ -1,10 +1,15 @@
 name: 毎朝のニュース
 
 # 1日1回、次を順番に行って公開する。前の処理が終わってから次が始まるので、時刻のずれで空振りしない。
-#   1. 世界の注目度：見出しの収集 → 話題にまとめる（Haiku）→ 深掘りの資料づくり（本文の取得）→ 短信（Haiku）
-#   2. 国際深掘り：資料を読んで書く（Sonnet）
-#   3. AI日報：収集 → 採点・重複の除去・要約（Haiku）
-#   4. 保存して公開ページを作り直す
+# version 5（2026-12-19）：
+#   1. 世界の注目度：見出しの収集 → 話題にまとめる（Haiku）→ 解説の題材を選ぶ（Haiku）→ 資料づくり（本文の取得）→ 短信（Haiku）
+#   2. 解説：資料1件につき Sonnet を1回（道具なし）。書式は機械で確認し、直すときだけもう1回
+#   3. AI日報（テック8本）：収集 → 採点・重複の除去・要約（Haiku）
+#   4. 米国マーケット
+#   5. 今後の予定（金曜は答え合わせも）→ 今朝の3本（Haiku）
+#   6. 保存して公開ページを作り直す
+# ブランチ v5 で試すとき：Actions 画面の「Run workflow」で v5 を選ぶ。結果は v5 ブランチに保存し、公開ページは変えない
+#   （画面は成果物 preview-site として保存する）。main に取り込むと、この内容がそのまま毎朝の本番になる。
 # AI はすべて Claude の定額プランの枠で動く（CLAUDE_CODE_OAUTH_TOKEN。claude setup-token で作る）。API の課金はない。
 # どれかが失敗しても、残りは最後まで動かして公開する。そのうえで実行全体を「失敗」にし、GitHub から通知メールを届かせる。
 
@@ -16,7 +21,7 @@ on:
     - cron: '37 21 * * 0-4'
   workflow_dispatch:        # Actions 画面の「Run workflow」で手動実行できる
   push:
-    branches: [main]        # コードを更新したときは、ニュース処理なしで公開ページだけ作り直す。
+    branches: [main, v5]    # コードを更新したときは、ニュース処理なしで公開ページだけ作り直す（v5 は成果物だけ）。
                             # commit メッセージに [run] を含めると、ニュース処理も行う
 
 permissions:
@@ -25,17 +30,17 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
   daily:
     runs-on: ubuntu-latest
     timeout-minutes: 100
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
     env:
+      BRANCH: ${{ github.ref_name }}             # main＝本番、v5＝試験（保存先のブランチ）
       RUN_NEWS: ${{ github.event_name != 'push' || contains(github.event.head_commit.message, '[run]') }}
       LLM_PROVIDER: claude                       # pipeline/gemini.js が Gemini の代わりに Claude を呼ぶ
       CLAUDE_MODEL: claude-haiku-5-5
@@ -53,8 +58,8 @@ jobs:
           if [ "$RUN" = "true" ]; then
             # ① 本日分がすでにあれば、起動の種類を問わずニュース処理はしない
             #    （12/4 は遅れた予備と 06:24 の起動が重なり、2本目が衝突して失敗した）
-            git fetch -q origin main
-            if git cat-file -e "origin/main:public/data/archive/$DATE-ai.json" 2>/dev/null; then
+            git fetch -q origin "$BRANCH"
+            if git cat-file -e "origin/$BRANCH:public/data/archive/$DATE-ai.json" 2>/dev/null; then
               echo "本日分（$DATE）は公開済み。ニュース処理は行わない"
               RUN=false
             # ② 予備の定時実行は、日本時間 6〜11時台に始まったときだけ動く
@@ -87,14 +92,17 @@ jobs:
             | python3 -c "import json,sys; d=json.load(sys.stdin); print('認証:', 'NG ' + str(d.get('result'))[:200] if d.get('is_error') else 'OK'); sys.exit(1 if d.get('is_error') else 0)" \
             || { echo "::error::Claude の認証が通らない。claude setup-token で作り直し、リポジトリの Secrets の CLAUDE_CODE_OAUTH_TOKEN を登録し直す"; exit 1; }
 
-      - name: 1. 世界の注目度（見出し → 話題 → 資料）
+      - name: 1. 世界の注目度（見出し → 話題 → 解説の題材 → 資料）
         id: attention
         if: steps.gate.outputs.run == 'true'
         continue-on-error: true
         run: |
+          DATE="$(TZ=Asia/Tokyo date +%F)"
           node pipeline/attention/fetch.mjs
           node pipeline/attention/rank.mjs
-          node pipeline/attention/dossier.mjs
+          # v5：題材は「2〜3日続いた話題」ではなく編集の判断で選ぶ（選定に失敗したら version 4 の条件で資料を作る）
+          node pipeline/v5/select.mjs || echo "::warning::解説の題材の選定に失敗。version 4 の条件で資料を作る"
+          PICKS_FILE="data/v5/selection/$DATE.json" MAX_DOSSIERS=2 node pipeline/attention/dossier.mjs
 
       - name: 1b. 世界の注目度（短信）
         id: briefs
@@ -102,31 +110,13 @@ jobs:
         continue-on-error: true
         run: node pipeline/attention/briefs.mjs
 
-      - name: 2. 国際深掘り（Sonnet が資料を読んで書く）
+      - name: 2. 解説（資料1件につき Sonnet を1回）
         id: intl
         if: steps.gate.outputs.run == 'true' && steps.attention.outcome == 'success'
         continue-on-error: true
-        run: |
-          DATE="$(TZ=Asia/Tokyo date +%F)"
-          if ! ls data/dossiers/"$DATE"-*.json >/dev/null 2>&1; then
-            echo "本日は資料なし（数日続いた話題がない）。国際深掘りは前回分のまま"
-            exit 0
-          fi
-          ls data/dossiers/"$DATE"-*.json
-          claude -p --model claude-sonnet-5-5 \
-            --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "Bash(ls:*)" "Bash(node pipeline/check-intl.mjs)" "Bash(date:*)" "Bash(TZ=Asia/Tokyo date:*)" \
-            --disallowedTools "WebFetch" "WebSearch" \
-            --output-format json --no-session-persistence \
-            < pipeline/intl-prompt.md > intl-result.json
-          python3 -c "import json;d=json.load(open('intl-result.json'));u=d.get('usage',{});print('[sonnet]', 'エラー' if d.get('is_error') else '完了', '出力', u.get('output_tokens'), 'トークン'); print('[sonnet] 合計', json.dumps({k:u.get(k) for k in ('input_tokens','cache_creation_input_tokens','cache_read_input_tokens','output_tokens')}|{'turns':d.get('num_turns'),'apiCostUsd':d.get('total_cost_usd')})); import os; f='data/usage.csv'; new=not os.path.exists(f); fh=open(f,'a',encoding='utf-8'); new and fh.write('日付,処理,モデル,呼び出し回数,入力,キャッシュ作成,キャッシュ読込,出力,秒,備考\\n'); fh.write(','.join(map(str,['$DATE','国際深掘り','claude-sonnet-5-5',d.get('num_turns') or '',u.get('input_tokens') or 0,u.get('cache_creation_input_tokens') or 0,u.get('cache_read_input_tokens') or 0,u.get('output_tokens') or 0,round((d.get('duration_ms') or 0)/1000),'エラー' if d.get('is_error') else '']))+'\\n'); print(str(d.get('result'))[:1500])"
-          # アーカイブはここでコピーする（Sonnet に同じ JSON を2回書かせない）
-          node -e "const d=JSON.parse(require('fs').readFileSync('public/data/intl.json','utf8')); process.exit(d.date==='$DATE'?0:1)" && cp public/data/intl.json "public/data/archive/$DATE-intl.json"
-          # 書けたかを機械的に確かめる（「資料はあるのに出ていない」を見逃さない）
-          node -e "
-            const fs=require('fs'); const d=JSON.parse(fs.readFileSync('public/data/intl.json','utf8'));
-            if (d.date !== '$DATE') throw new Error('intl.json が本日分になっていない（' + d.date + '）');
-            if (!fs.existsSync('public/data/archive/$DATE-intl.json')) throw new Error('アーカイブがない');
-            console.log('国際深掘り', d.articles.length, '件');"
+        env:
+          CLAUDE_MODEL: claude-sonnet-5-5
+        run: node pipeline/v5/kaisetsu.mjs
 
       - name: 3. AI日報
         id: ai
@@ -143,6 +133,15 @@ jobs:
           node pipeline/market/feature.mjs
           node pipeline/market/tag.mjs
 
+      - name: 5. 今後の予定と今朝の3本
+        id: front
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        run: |
+          # 金曜（日本時間）は、日付が過ぎた予定の答え合わせもする
+          if [ "$(TZ=Asia/Tokyo date +%u)" = "5" ]; then node pipeline/v5/watch.mjs --review; else node pipeline/v5/watch.mjs; fi
+          node pipeline/v5/front.mjs
+
       - name: 保存（途中で失敗しても、できた分は保存する）
         if: always() && steps.gate.outputs.run == 'true'
         run: |
@@ -151,54 +150,68 @@ jobs:
           git add public/data data
           git diff --cached --quiet && exit 0
           DATE="$(TZ=Asia/Tokyo date +%F)"
-          git fetch -q origin main
+          git fetch -q origin "$BRANCH"
           # 処理中に別の実行が本日分を出していたら、こちらは保存しない（衝突させない）
-          if git cat-file -e "origin/main:public/data/archive/$DATE-ai.json" 2>/dev/null; then
+          if git cat-file -e "origin/$BRANCH:public/data/archive/$DATE-ai.json" 2>/dev/null; then
             echo "::warning::別の実行が本日分を先に公開した。この実行の結果は保存しない"
-            git reset -q --hard origin/main
+            git reset -q --hard "origin/$BRANCH"
             exit 0
           fi
           git commit -m "毎朝のニュース $DATE"
           for i in 1 2 3; do
-            git pull --rebase && git push && exit 0
+            git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH" && exit 0
             git rebase --abort 2>/dev/null || true
             sleep 10
           done
-          # 保存できなかったときは、公開ページを main の内容で作り直す（衝突の印が残ったファイルを公開しない）
-          git reset -q --hard origin/main
+          # 保存できなかったときは、公開ページをブランチの内容で作り直す（衝突の印が残ったファイルを公開しない）
+          git reset -q --hard "origin/$BRANCH"
           exit 1
 
       - run: npm run build
         if: always()
-      - uses: actions/configure-pages@v6
-        if: always()
       - uses: actions/upload-pages-artifact@v5
-        if: always()
+        if: always() && github.ref_name == 'main'
         with:
           path: dist
-      - id: deployment
-        if: always()
-        continue-on-error: true
-        uses: actions/deploy-pages@v5
-      # 公開は、直前に上げたファイルが見つからないと言われて失敗することがある（11/23 に発生）。少し待って1回だけやり直す
-      - name: 公開のやり直し（待機）
-        if: always() && steps.deployment.outcome == 'failure'
-        run: sleep 45
-      - id: deployment_retry
-        if: always() && steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+      # 試験（v5）は公開ページを変えず、画面一式を成果物として残す（Actions の実行画面からダウンロードして npx vite preview で見られる）
+      - uses: actions/upload-artifact@v4
+        if: always() && github.ref_name != 'main'
+        with:
+          name: preview-site
+          path: dist
 
       - name: 結果の確認（失敗があれば通知メールが届くよう、実行全体を失敗にする）
         if: always() && steps.gate.outputs.run == 'true'
         run: |
-          echo "世界の注目度: ${{ steps.attention.outcome }} / 短信: ${{ steps.briefs.outcome }} / 国際深掘り: ${{ steps.intl.outcome }} / AI日報: ${{ steps.ai.outcome }} / マーケット: ${{ steps.market.outcome }} / 公開: ${{ steps.deployment.outcome }} ${{ steps.deployment_retry.outcome }}"
-          for o in "${{ steps.attention.outcome }}" "${{ steps.briefs.outcome }}" "${{ steps.intl.outcome }}" "${{ steps.ai.outcome }}" "${{ steps.market.outcome }}"; do
+          echo "世界の注目度: ${{ steps.attention.outcome }} / 短信: ${{ steps.briefs.outcome }} / 解説: ${{ steps.intl.outcome }} / AI日報: ${{ steps.ai.outcome }} / マーケット: ${{ steps.market.outcome }} / 予定と今朝の3本: ${{ steps.front.outcome }}"
+          for o in "${{ steps.attention.outcome }}" "${{ steps.briefs.outcome }}" "${{ steps.intl.outcome }}" "${{ steps.ai.outcome }}" "${{ steps.market.outcome }}" "${{ steps.front.outcome }}"; do
             [ "$o" = "failure" ] && { echo "::error::失敗した処理がある。上のログを確認する"; exit 1; }
           done
           echo "すべて完了"
 
+
+  # 公開は本番（main）だけ。github-pages 環境は main からしか公開できないため、ジョブを分けている
+  deploy:
+    needs: daily
+    if: always() && github.ref_name == 'main' && needs.daily.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      # 公開は、直前に上げたファイルが見つからないと言われて失敗することがある（11/23 に発生）。少し待って1回だけやり直す
+      - name: 公開のやり直し（待機）
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
       - name: 公開の確認（やり直しても公開できなければ失敗にする）
-        if: always() && steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome != 'success'
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome != 'success'
         run: |
           echo "::error::公開ページの更新に失敗した。記事は保存済みなので、Actions 画面の Re-run で公開だけやり直せる"
           exit 1
