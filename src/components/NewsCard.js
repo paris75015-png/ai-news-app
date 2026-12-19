@@ -30,6 +30,7 @@ export function renderNewsCard(article, isBookmarked, sectionLabel) {
       ${renderFacts(article)}
       ${(article.tickers || []).length ? `<p class="chip-row">${article.tickers.map(t => tickerChip(t, true)).join('')}</p>` : ''}
       ${showLead && leadText ? `<p class="card-lead">${escapeHtml(leadText)}</p>` : ''}
+      ${article.why ? `<p class="card-why">なぜ重要：${escapeHtml(article.why)}</p>` : ''}
 
       <button
         class="icon-btn bookmark-btn ${isBookmarked ? 'bookmarked' : ''}"

@@ -3,6 +3,8 @@
  *   上段：昨夜の米国市場（数値は fetch.mjs が取った値をそのまま。AI は数値を書かない）
  *   中段：本日のセクター（Sonnet の特集）と、11業種の騰落の一覧
  *   下段：国際深掘りの見出し、世界の短信、テック（10本）
+ * v5（2026-12-19）：最上段に「今朝の3本」、市場の下に「今後の予定」（答え合わせつき）を足す。
+ *   国際深掘りは「解説」に改め、短信には「なぜ重要」の1行を添える。v5 のデータが無い日は従来どおりに出す。
  * 記事を押すと、各系統と同じ本文モーダルが開く。
  */
 
@@ -148,12 +150,12 @@ function intlList(edition) {
       <span class="front-intl-title">${escapeHtml(a.headline)}</span>
       <span class="front-intl-lead">${escapeHtml(splitParagraphs(a.body?.[0]?.text || '')[0]?.split('。')[0] || '')}${a.body ? '。' : ''}</span>
     </a>`).join('') || '<p class="front-note">本日は深掘りの資料がありませんでした。</p>';
-  const briefHtml = briefs.slice(0, 8).map((a) => `
-    <a class="front-brief-item open-modal-btn" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">${escapeHtml(a.headline)}</a>`).join('');
+  const briefHtml = briefs.slice(0, 12).map((a) => `
+    <a class="front-brief-item open-modal-btn" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">${escapeHtml(a.headline)}${a.why ? `<span class="front-brief-why">${escapeHtml(a.why)}</span>` : ''}</a>`).join('');
   return `
     <div class="front-row">
       <section class="front-intl" aria-label="国際深掘り">
-        <h2 class="front-kicker ruled">国際深掘り　各社の見え方の違い</h2>${deepHtml}
+        <h2 class="front-kicker ruled">${deep.some((a) => a.section === 'kaisetsu') ? '解説　何が起き、日本にどう効くか' : '国際深掘り　各社の見え方の違い'}</h2>${deepHtml}
       </section>
       <section class="front-briefs" aria-label="世界の短信">
         <h2 class="front-kicker ruled">世界の短信</h2>${briefHtml || '<p class="front-note">—</p>'}
@@ -178,14 +180,57 @@ function techList(edition) {
     </section>`;
 }
 
+/** v5：今朝の3本。ref の記事を本文モーダルで開く */
+function topThree(front) {
+  if (!front?.top?.length) return '';
+  return `
+    <section class="front-top3" aria-label="今朝の3本">
+      <h2 class="front-kicker ruled">今朝の3本</h2>
+      <ol class="top3-list">${front.top.map((t) => `
+        <li class="top3-item open-modal-btn" data-article-id="${escapeHtml(t.ref)}" tabindex="0" role="button">
+          <span class="top3-title">${escapeHtml(t.headline)}</span>
+          <span class="top3-text">${escapeHtml(t.text)}</span>
+        </li>`).join('')}
+      </ol>
+    </section>`;
+}
+
+const mdLabel = (d) => {
+  const x = new Date(`${d}T12:00:00Z`);
+  return `${x.getUTCMonth() + 1}/${x.getUTCDate()}（${'日月火水木金土'[x.getUTCDay()]}）`;
+};
+
+/** v5：今後の予定と答え合わせ */
+function watchList(w) {
+  if (!w || (!w.upcoming?.length && !w.reviewed?.length)) return '';
+  const up = (w.upcoming || []).slice(0, 10).map((x) => `
+    <li class="watch-item ${x.ref ? 'open-modal-btn' : ''}" ${x.ref ? `data-article-id="${escapeHtml(x.ref)}" tabindex="0" role="button"` : ''}>
+      <span class="watch-date mono">${escapeHtml(mdLabel(x.date))}</span>
+      <span class="watch-what">${escapeHtml(x.what)}${x.ifThen ? `<span class="watch-if">${escapeHtml(x.ifThen)}</span>` : ''}</span>
+    </li>`).join('');
+  const rv = (w.reviewed || []).slice(0, 5).map((x) => `
+    <li class="watch-item reviewed">
+      <span class="watch-date mono">${escapeHtml(mdLabel(x.date))}</span>
+      <span class="watch-what">${escapeHtml(x.what)}<span class="watch-result">${escapeHtml(x.review.result)}${x.review.note ? `：${escapeHtml(x.review.note)}` : ''}</span></span>
+    </li>`).join('');
+  return `
+    <section class="front-watch" aria-label="今後の予定">
+      <h2 class="front-kicker ruled">今後の予定　何がいつ決まるか</h2>
+      ${up ? `<ul class="watch-list">${up}</ul>` : '<p class="front-note">3週間以内の予定はまだありません。</p>'}
+      ${rv ? `<h3 class="front-kicker">答え合わせ</h3><ul class="watch-list">${rv}</ul>` : ''}
+    </section>`;
+}
+
 export function renderFront(state) {
   const market = state.market;
   const feature = state.marketArticle;
   return `
     <div class="front">
+      ${topThree(state.v5?.front)}
       ${marketBand(market)}
       ${market ? `<div class="front-row">${featureCard(market, feature, state.editions.ai?.articles || [])}${sectorGrid(market)}</div>` : ''}
       ${intlList(state.editions.intl)}
+      ${watchList(state.v5?.watchlist)}
       ${techList(state.editions.ai)}
       <footer class="front-footer">
         <span>相場の数値は取得元（${escapeHtml(market?.groups?.[0]?.items?.[0]?.source || 'Yahoo Finance')}）の終値をそのまま表示（AI は数値を書かない）</span>

@@ -25,6 +25,7 @@ const state = {
   // 系統ごとの当日分。読めなかった系統は null
   editions: Object.fromEntries(STREAMS.filter(s => !s.virtual).map(s => [s.id, null])),
   market: null,             // 米国マーケット（public/data/market.json）
+  v5: null,                 // v5：今朝の3本と今後の予定（public/data/v5/）
   marketArticle: null,      // 本日のセクターを本文モーダルで開くための形
   filteredArticles: [],
   bookmarks: StorageService.getBookmarks(),
@@ -70,6 +71,7 @@ async function loadNews(date = state.currentDate) {
       : await NewsFetcherService.fetchLatest();
     state.currentDate = date;
     state.market = await NewsFetcherService.fetchMarket(date);
+    state.v5 = await NewsFetcherService.fetchV5(date);
     state.marketArticle = featureArticle(state.market, date || state.archiveDates?.[0]?.date);
     // 選んでいる系統が本日無ければ、中身のある系統に寄せる（一面は常に出せる）
     if (state.currentStream !== 'front' && !state.editions[state.currentStream]) {

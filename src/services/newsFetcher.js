@@ -66,6 +66,15 @@ export const NewsFetcherService = {
     return loadJson(date ? `./data/archive/${date}-market.json` : './data/market.json');
   },
 
+  /** v5：今朝の3本と今後の予定。過去の日付は今朝の3本だけ（予定は最新の一覧を出す）。無ければ null */
+  async fetchV5(date = null) {
+    const [front, watchlist] = await Promise.all([
+      loadJson(date ? `./data/archive/${date}-front.json` : './data/v5/front.json'),
+      loadJson('./data/v5/watchlist.json'),
+    ]);
+    return { front, watchlist };
+  },
+
   /** 読める日付の一覧（新しい順）。目次が無ければ空で返す */
   async fetchArchiveIndex() {
     const data = await loadJson('./data/archive/index.json');
