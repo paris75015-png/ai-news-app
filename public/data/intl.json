@@ -1,115 +1,141 @@
 {
-  "date": "2026-12-21",
-  "stream": "intl",
-  "title": "国際深掘り",
-  "generatedAt": "2026-12-21T07:00:00+09:00",
-  "model": "claude-sonnet-5-5",
-  "editorialVersion": 4,
-  "articles": [
+ "date": "2026-12-22",
+ "stream": "intl",
+ "title": "解説",
+ "generatedAt": "2026-12-21T21:30:06.875Z",
+ "model": "claude-sonnet-5-5",
+ "editorialVersion": 5,
+ "articles": [
+  {
+   "id": "intl-2026-12-22-s-20261221-09",
+   "stream": "intl",
+   "depth": "deep",
+   "section": "kaisetsu",
+   "headline": "米上院、半導体輸出規制3法案を可決　下院の採決へ",
+   "originalTitle": "China vows measures against US laws to restrict AI chip exports",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 3,
+   "tier": "must",
+   "pubDate": "2026-12-22T07:00:00+09:00",
+   "summary": null,
+   "body": [
     {
-      "id": "intl-2026-12-21-s-20261214-02",
-      "stream": "intl",
-      "depth": "deep",
-      "section": "followup",
-      "headline": "セルビア爆発、国際捜査を要請 米紙はロシア関与報じる",
-      "originalTitle": "Serbia seeks international help to investigate factory explosion",
-      "outlet": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "region": "overseas",
-      "category": null,
-      "score": 21,
-      "tier": "interest",
-      "pubDate": "2026-12-21T07:00:00+09:00",
-      "summary": null,
-      "body": [
-        {
-          "label": "経過",
-          "text": "21日時点の整理である。セルビアの首都ベオグラード近郊、バリッチの爆薬工場で、12日に爆発が相次いだ。発生から9日がたつ。\n\n13日時点の死者は14人、負傷者は1,700人超だった（ストレーツ・タイムズ、ロイター配信）。BBCとCBSは、21日時点で死者16人、負傷者1,700人超と伝える。死者は8日間で2人増えた。\n\n新しい動きは2つある。1つは、チュピッチ暫定大統領が20日、捜査を国際化する方針を示したことだ。もう1つは、米紙ニューヨーク・タイムズが、米情報機関はロシア軍の情報機関が関与したとみていると報じたことだ。\n\n14日の短信は、原因不明のまま警備が強化されたところまでだった。注目度は、14日の14から21日の21へ上がった。"
-        },
-        {
-          "label": "各社の見え方",
-          "text": "BBCは、国際支援の要請を見出しに据えた。チュピッチ氏は国家安全保障会議の後、「調査を国際化し、検察の要請で国際的な専門家の支援を求める」と述べた。検察は17日に初めて現場へ入り、あらゆる原因を排除していない。\n\nBBCはニューヨーク・タイムズの報道を詳しく引く。米当局者らの話として、セルビアの工場が欧州の仲介業者へ武器を静かに出荷し、ウクライナで使われていると伝えた。ロシア外務省のザハロワ報道官は、これを「根拠のない憶測」と退けた。セルビア当局は、この報道にまだコメントしていない。\n\nCBSは、AP配信の記事を載せている。捜査の枠組みを中心に据えた。当局は破壊工作を排除せず、検察はすでに国の関係者を事情聴取した。セルビアの報道は、その中に国防相がいると伝える。工場は1938年の創業で、欧州で数少ないTNTの生産者だ。ロシアは昨年、セルビア製の弾薬がウクライナへ渡ったことを批判した。ザハロワ氏は9月に、ウクライナ向けの兵器を作る欧州の工場は潜在的な標的だと述べた。\n\nストレーツ・タイムズ（ロイター配信）は、13日の記事である。警備強化と産業への打撃を軸にしている。チュピッチ氏は「他の防衛産業施設と電力系統の安全への懸念がある」と語った。専門家の見方として、ポーランドのニトロケムとトルコのMKEが、ロシア以外の主要なTNT生産者として残ると伝える。\n\nフランス24は、本文の取得に失敗し、冒頭の1文だけを読めた。同社は、ベオグラードが国際支援を求める中での報道として、米報道を伝えた。FTとブルームバーグは見出しだけだ。FTは「米情報機関がロシアを指す」、ブルームバーグは「ロシアの潜在標的だった」と見出しに掲げた。"
-        },
-        {
-          "label": "論点ごとの比較",
-          "text": "死者の数は、13日の14人から、21日のBBCとCBSの16人へ動いた。負傷者は、本文では1,700人超で揃う。CBSの写真説明だけは、12日時点で死者11人、負傷者ほぼ1,800人と書く。同じ記事の本文と数字が合わない理由は、資料から言えない。\n\n場所の記述も割れた。BBCとCBSは、ベオグラードの南西約30キロと書く。ストレーツ・タイムズは約20キロだ。また、BBCの「6,000人」は避難者数で、CBSの「6,000人」は町の人口である。\n\nロシアの関与の扱いも違う。BBCはロシアの否定を載せた。CBSはロシアの否定を載せず、昨年と9月の過去の発言を並べた。ストレーツ・タイムズは13日の記事なので、この論点を含まない。原因は、読めた3媒体のどれも特定していない。"
-        },
-        {
-          "label": "視点の差",
-          "text": "BBCは、国際捜査と米報道へのロシアの反応を前に出した。CBSは、国内の捜査と、ロシアの過去の発言を並べた。ストレーツ・タイムズは、警備強化と供給網への影響を軸にした。\n\n差の一部は、書かれた日の違いで説明できる。ストレーツ・タイムズは13日、BBCとCBSは20〜21日の記事だ。BBCは、10月の総選挙後の政治移行を添えた。CBSは、欧州の防衛供給への影響を添えた。"
-        },
-        {
-          "label": "この先の分岐",
-          "text": "資料に次の日程は示されていない。動くきっかけは、次の3つである。\n\n1つ目は、国際的な専門家が実際に加わるかどうかだ。加われば、捜査の結果をセルビア政府以外が確かめられる。加わらなければ、原因の発表は検察の判断に委ねられる。2つ目は、セルビア当局が米報道へコメントするかどうかだ。BBCは、当局がまだ応じていないと書く。3つ目は、米国務省の反応である。BBCは同省に問い合わせ中だ。\n\n破壊工作と認定されれば、13日にチュピッチ氏が懸念した他の防衛施設と電力系統の警備が、次の焦点になる。事故や管理の問題と認定されれば、ロシア関与論の位置づけが変わる。16日の短信は、許可量を超える爆薬の保管を伝えていた。\n\nここは推測。国際専門家の受け入れ手続きに時間がかかり、原因の公式発表は年明けにずれ込む可能性がある。米政府が公式に認めるかどうかが、ロシア関与論の分かれ目になりそうだ。"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "チュピッチ暫定大統領が捜査の国際化を表明。死者16人、負傷者1,700人超。ロシアは米報道を否定"
-        },
-        {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "CBS/AP。破壊工作を排除せず、国の関係者を事情聴取。工場は欧州で数少ないTNT生産者"
-        },
-        {
-          "outlet": "Reuters",
-          "url": "https://www.straitstimes.com/world/europe/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble",
-          "date": "2026-12-14",
-          "access": "body",
-          "via": "The Straits Times",
-          "note": "13日の記事。国防関連施設の警備を強化。TNTの供給網への打撃を分析"
-        },
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "読み取り代行経由で、読めたのは冒頭の1文のみ。米情報機関がロシア軍情報機関を疑うとNYTが報じた"
-        },
-        {
-          "outlet": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlN0V1NIVWpsaTN3ZUtVOTJQWWNobzdubWd3RmdGOG80V3F1Tl9qMFR1NkJlWk1pcnNHazFxcFgyNmpwNXpyUnVBUnY0UWZoaEpvUWVteDNIc3ByOFJ4NmtsZXJHS2Q0OHRPT3ZBMWRlSE0za1JXZkRJX0FLWVFhSHI1dTU?oc=5",
-          "date": "2026-12-21",
-          "access": "headline",
-          "via": "Google ニュース",
-          "note": "US intelligence points to Russia in deadly Serbian blast"
-        },
-        {
-          "outlet": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmhmNk5aNlF6LUNwdld1a2oybGt6dlJ1YnRUWWpKS1NlVGNhNTg4SHdfbm9KLW92VU1pdFlyWFpTUmU0UUdWOVE3cjBTT1ltWkthYXpFamxMbVdLbkxvMHlNUGZmd2xXTjkwS0FvdFUxY282dWwtci11TU1RMUZWVW9VRDY1U0wwcU95aWp1QWRGNUg2eWVBalMzbXdsVXBPcWllZlBxR1lFTWJzZW5QbFpLZ3Vodw?oc=5",
-          "date": "2026-12-21",
-          "access": "headline",
-          "via": "Google ニュース",
-          "note": "Destroyed Serbian TNT Maker Was Among Russia's Potential Targets"
-        }
-      ],
-      "continuity": {
-        "previousDate": "2026-12-14",
-        "previousScore": 14,
-        "note": "原因不明で警備を強化した段階から、捜査の国際化の表明と、米紙によるロシア軍情報機関の関与報道へ進んだ"
-      },
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-sonnet-5-5",
-      "coverage": { "world": "6/17", "jp": "2/6", "daysSeen": 2 }
+     "label": "要点",
+     "text": "米上院は20日、中国向けを含む半導体の輸出規制を強める3法案を全会一致で可決した。法案には同盟国にも同様の規制を求める条項があり、オランダのASMLのような装置大手が大きな影響を受けると伝えられている。次の山場は下院の採決で、結果次第で日本の装置メーカーの中国向け事業にも波及しうる。"
+    },
+    {
+     "label": "何が起きたか",
+     "text": "22日時点で、下院の採決結果を伝える資料はない。上院は20日（日曜）に3法案を可決した。BBCによれば全会一致である。下院は21日（月曜）に採決する予定だった。\n\n3法案の中身は次のとおりである。Chip Security Actは、輸出するチップの所在を確認する仕組みを設ける。認可を受けた輸出業者には、転用の疑いの報告も義務づける。AI Overwatch Actは、商務省の輸出判断に対する議会の監督を強める。MATCH Actは、米国の同盟国にも対中輸出で同様の規制を課す。従わない国は、米国製チップの輸入に支障が出うる。\n\n中国外務省は「断固たる措置をとる」と表明し、米国は国家安全保障の概念を拡大解釈していると非難した。シンガポール政府は、米国のチップ安全保障を守るため国内法の改正を検討している。同国はMegaspeedなど4社への調査も広げた。"
+    },
+    {
+     "label": "なぜ起きたか",
+     "text": "発端はエヌビディアを巡る醜聞である。ジェンスン・ファンCEOは、シンガポール企業Megaspeedの元トップ、アリス・ファン氏と不倫関係にあった。米情報当局は同氏を中国のスパイと疑っている。Megaspeedは、エヌビディアの先端チップを搭載した機器を数十億ドル分購入していた。\n\n商務省は11月23日、Megaspeedを取引制限の対象リスト（エンティティー・リスト）に加えた。上院銀行委員会は、ルトニック商務長官に対応の遅れを追及した。長官は、エヌビディアが2025年に自社の販売禁止リストへ載せており、実質的に同じだと反論した。\n\nファン氏は議会で、チップが中国へ密輸されている可能性を認めた。一方で、Megaspeedから中国への移転の証拠は見つかっていないと述べた。この問題で規制強化の声が与野党に広がった。トランプ大統領はファン氏とエヌビディアを擁護しており、議会とは逆の立場にある。"
+    },
+    {
+     "label": "何が変わるか",
+     "text": "短期では、下院の採決が分かれ目になる。議会の会期はクリスマス前の今週で終わる。下院で可決されなければ、1月上旬に新議員が就任した後、上院からやり直しになる。可決された場合の大統領の対応は、資料にない。\n\n中期では、チップの流通管理が輸出の条件になる。追跡機構が義務化されれば、設計は米国、製造は台湾、供給網は韓国などに広がるエヌビディアの事業全体に影響する。同社はすでに、海外の運用者にシステムを所有させず、設置場所を監視する方式へ移ると表明している。同盟国への適用は、規制の網を米国の外へ広げる。元商務次官補のケンドラー氏は、中国の報復が同盟国にも及びうると指摘した。"
+    },
+    {
+     "label": "日本への影響",
+     "text": "資料に日本への言及はない。\n\nここは推測。経路の一つは輸出規制である。MATCH Actが成立すれば、オランダと同様に日本にも対中輸出規制の同調を迫る圧力が強まりうる。日本の装置メーカーの中国向け販売が制約を受ける可能性がある。もう一つはサプライチェーンである。中国がレアアースの輸出規制を再び強めれば、日本の電子部品や自動車の生産にも響きうる。"
+    },
+    {
+     "label": "次の注目点",
+     "text": "最初の注目点は下院の採決結果である。21日の採決は結果が不透明と伝えられていた。可決なら法案は大統領へ送られ、署名するか拒否するかが焦点になる。否決や未採決なら、新議会が始まる1月上旬以降に上院からやり直しになる。\n\n次は中国の対抗措置である。中国は昨年、米国向けのレアアース輸出を禁じた。この措置は米中協議を受けて停止されたが、2027年1月10日に期限を迎える。\n\nここは推測。法案が成立すれば、中国はこの期限を交渉材料に使うおそれがある。"
     }
-  ],
-  "essays": [],
-  "productionNote": {
-    "reachedOutlets": ["BBC", "CBS News（AP配信）", "The Straits Times（Reuters配信、13日付）", "France 24（冒頭1文のみ）"],
-    "unreachedOutlets": ["New York Times", "Financial Times", "Bloomberg"],
-    "excluded": [],
-    "counts": { "deep": 1, "brief": 0, "essays": 0, "chars": 2000 },
-    "text": "本日の資料は1件。独立した本文は BBC・CBS・ストレーツ・タイムズ（ロイター配信）の3媒体。ストレーツ・タイムズは13日付で、21日の動きを含まない。France 24 の本文は取得失敗のページで、冒頭1文のみ使用。NYTは403で見出しのみ。前日の短信（12/14、12/16）と比べ、国際捜査の要請と米報道を差分とした。"
+   ],
+   "watch": [
+    {
+     "date": "2027-01-10",
+     "what": "中国のレアアース禁輸停止の期限",
+     "ifThen": "延長なら緊張は緩和、失効なら報復再燃の恐れ"
+    }
+   ],
+   "japanLink": "indirect",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22",
+     "access": "body",
+     "via": null,
+     "note": "China vows measures against US laws to restrict AI chip exports"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+     "date": "2026-12-22",
+     "access": "body",
+     "via": null,
+     "note": "US Senate passes AI chip export control bill in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+     "date": "2026-12-21",
+     "access": "excerpt",
+     "via": null,
+     "note": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+     "date": "2026-12-21",
+     "access": "body",
+     "via": null,
+     "note": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+     "date": "2026-12-22",
+     "access": "headline",
+     "via": null,
+     "note": "US House to vote on sweeping chips export-control legislation - Reuters"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+     "date": "2026-12-21",
+     "access": "headline",
+     "via": null,
+     "note": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - AP News"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+     "date": "2026-12-21",
+     "access": "headline",
+     "via": null,
+     "note": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-21",
+    "previousScore": null,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/15",
+    "jp": "0/6",
+    "daysSeen": 2
+   },
+   "selection": {
+    "reason": "通商規制の制度変更（基準1）。日本の半導体装置株が下落し、中国は対抗策を表明。下院採決が次の判断点",
+    "angle": "米AI半導体輸出規制の強化は、日本の半導体装置メーカーと中国事業にどう効くか"
+   },
+   "lint": [],
+   "productionNote": "資料に日本・日本企業への言及はなく、選定理由にある日本の装置株下落も資料で確認できないため書いていない。日本への影響は経路の推測のみ。下院の21日採決の結果は資料になく、22日時点で未確認と明記した。下院採決日（21日）は過ぎているため watch には入れていない。France 24は本文が取得できず、動画の紹介文のみ使用。報道の割れ方は事実の食い違いが乏しいため置かなかった。"
   }
+ ],
+ "productionNote": {
+  "counts": {
+   "deep": 1,
+   "brief": 0
+  },
+  "text": "米上院、半導体輸出規制3法案を可決　下院の採決へ：本文 3媒体。資料に日本・日本企業への言及はなく、選定理由にある日本の装置株下落も資料で確認できないため書いていない。日本への影響は経路の推測のみ。下院の21日採決の結果は資料になく、22日時点で未確認と明記した。下院採決日（21日）は過ぎているため watch には入れていない。France 24は本文が取得できず、動画の紹介文のみ使用。報道の割れ方は事実の食い違いが乏しいため置かなかった。"
+ }
 }

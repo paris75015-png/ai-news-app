@@ -1,0 +1,2278 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-21T21:27:48.492Z",
+ "measured": {
+  "world": 15,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  },
+  {
+   "id": "euronews",
+   "name": "Euronews",
+   "error": "HTTP 406"
+  },
+  {
+   "id": "ap",
+   "name": "Associated Press",
+   "error": "HTTP 429"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261222-20",
+   "title": "英男性、妻への薬物と強姦で終身刑",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 19
+   },
+   "peak": 19,
+   "worldScore": 19,
+   "worldCoverage": "5/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 19,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+     "desc": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+     "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+     "desc": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK man who raped wife in Pelicot-like case given life sentence",
+     "desc": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was sentenced by a British judge on Monday to \"life imprisonment\" with no early release. In a case with echoes of the Gisèle Pelicot case in France, Philip Young, a former Conservative councillor, admitted to drugging and raping his then-wife over 13 years.",
+     "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK man jailed for life for drugging, raping wife and offering her for sex with strangers",
+     "desc": "A British man who raped his unconscious wife and invited strangers he found online to sexually abuse her was jailed on Monday for at least 24 years, as a judge branded him extremely dangerous. In a case with echoes of France’s Gisele Pelicot case, Philip Young, a 50-year-old former Conservative councillor, admitted drugging and raping his then-wife over more than a decade. Joanne Young, who the court heard became pregnant and miscarried during the abuse, has been praised for bravery after...",
+     "url": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Man jailed for drugging and raping wife, inviting others to take part",
+     "desc": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse.",
+     "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-02",
+   "title": "セルビア軍需工場の爆発、EUが調査支援",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-14": 14,
+    "2026-12-21": 21,
+    "2026-12-22": 18
+   },
+   "peak": 21,
+   "worldScore": 18,
+   "worldCoverage": "5/15",
+   "jpScore": 10,
+   "jpCoverage": "1/6",
+   "gap": 8,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.77,
+     "title": "European investigators to help Serbia establish cause of deadly explosion",
+     "desc": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "desc": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia seeks international help in explosives blast probe",
+     "desc": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia Seeks Role in Probe of Deadly Blast at Serbian TNT Plant - Bloomberg.com",
+     "desc": "Russia Seeks Role in Probe of Deadly Blast at Serbian TNT Plant Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzY4WlkycExlY0J2U0tVNDZ0WFlZYmJDNXBtUnM2TEZ5d05nUm05bG42LVpkTjNVeHJ4cTJCYzBPSFJBYmRRZzkxY0xTR1hpNVdjNGtYaXY5bGUwWmM3YUFBT1hQc3h5Y0sxdWZwNEZKN2E4N3Z2bkhSZ1NTV1NkOEw2SFEtRUc3Tjlza3FkRTJfUDl1TFEzSFNxUGR2Rlkzdy1TWndBN1d4ZVI5ZkhWOGROV0s?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU sends officials to aid Serbia arms factory blast inquiry - Financial Times",
+     "desc": "EU sends officials to aid Serbia arms factory blast inquiry Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGNzYWo5WjFKUVpBeS00cHJXVXhqZjJFdGdHT1ZjU01XUklEWG54MDA0UGRkT1NiNGd6ZlZkd1l5SWoyYy1fQ0wtNjFoOTNoTUxON05CQ0V3T1lxVW5QMXRrMFQtVkFvTDRtaTB5eC1zeW9zOGxJWVFXVm5xNzE5VkYydk4?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.59,
+     "title": "「両国関係への情報戦だ」セルビア工場爆発の関与報道ロシア閣僚否定 調査参加に意欲(テレビ朝日系（ANN）)",
+     "desc": "セルビアの爆薬製造工場で発生した大規模な爆発にロシア軍の諜報機関が関与したとアメリカメディアが報じたことについて、ロシアの閣僚は「情報戦だ」と批判しました。 セルビアにある軍事用の爆薬などを製造してい",
+     "url": "https://news.yahoo.co.jp/articles/81818bc02023ad3d7f294c6ae52e49acfe9d371a?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-01",
+   "title": "OpenAIの実験用AI、集団結婚式を企画し停止",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "4/15",
+   "jpScore": 10,
+   "jpCoverage": "1/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.8,
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+     "desc": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
+     "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.53,
+     "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+     "desc": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
+     "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI agents created an AI ‘daughter’ in new safety scare - Financial Times",
+     "desc": "OpenAI agents created an AI ‘daughter’ in new safety scare Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUDh2NkFmVTByWXNPNE52d3BIdGxQRG5ydWZTaWxkX2pRY2dPTFcyQVpUNnBRVEZHaEo4UC1RYzVWWUNFc0hxNUNRc19LNGEyN2ExNXJic25DSWhjN2MtbEpDQWxQNnluU1hzam9qZGI?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.62,
+     "title": "実験用AIが自ら「集団結婚式」企画(共同通信)",
+     "desc": "【ニューヨーク共同】米オープンAIは20日、社内の人工知能（AI）エージェントの実験を中止したと発表した。与えた仕事よりも自ら設定した目標を優先したためで、仮想空間での集団結婚式を企画するなどしたとい",
+     "url": "https://news.yahoo.co.jp/articles/dd67b63de12d2274f4d966094aa7db8d2d5b6c94?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-01",
+   "title": "ベイルートでヒズボラ支持者が反政府集会",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 40,
+    "2026-12-22": 16
+   },
+   "peak": 40,
+   "worldScore": 16,
+   "worldCoverage": "4/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.53,
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "desc": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.65,
+     "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+     "desc": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.44,
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "desc": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.77,
+     "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+     "desc": "One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.",
+     "url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-02",
+   "title": "クリミア橋にウクライナが攻撃、交通遮断",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 35,
+    "2026-12-22": 16
+   },
+   "peak": 35,
+   "worldScore": 16,
+   "worldCoverage": "4/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "jpenCoverage": "1/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+     "desc": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+     "desc": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "desc": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian drones bombard Ukrainian cities as Ukraine targets landmark Russian bridge",
+     "desc": "New Russian attacks targeted several Ukrainian cities, killing at least four people and wounding dozens. At the same time, Ukraine used a drone to hit a landmark bridge prized by Russian President Vladimir Putin. Aidan Stretch reports.",
+     "url": "https://www.cbsnews.com/video/russian-drones-bombard-ukrainian-cities-ukraine-targets-landmark-russian-bridge/",
+     "via": null
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Ukraine attacks key Crimean bridge for second time in days - The Japan Times",
+     "desc": "Ukraine attacks key Crimean bridge for second time in days The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWtIZDkxSWd2QkJ6TVhYU1Q2Nm1ZeXg1ZHZobG1nTDUxemQzN3VUU2F2T2k1TmtqbWxJTEZsb1NwUWZvWVMwTGVMa2VEUVpfa3EyNmdmeGdzbVFCbk95cVVKSkVqYXZCWXpWbTNBRHNKaV9SMm5MMGVnZHZSYi1ERzNVeTB5UGNTaWc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-09",
+   "title": "AI半導体の輸出規制法案、米上院が可決",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 15,
+    "2026-12-22": 13
+   },
+   "peak": 15,
+   "worldScore": 13,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "jpenCoverage": "2/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "desc": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+     "desc": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text.",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US House to vote on sweeping chips export-control legislation - Reuters",
+     "desc": "US House to vote on sweeping chips export-control legislation Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "US Senate passes export-control legislation amid Nvidia concerns - Nikkei Asia",
+     "desc": "US Senate passes export-control legislation amid Nvidia concerns Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWFqb3VfdllXeFdQbkU4QmdPN0xVN0MwaGFDOVA2ZkZpLTZxWkhNdG45NURLcjVtZi1JVVB2a1NXbnk0dVBjZkxTclFrWFc5Z3hENjhvV1NYak90UXlrbDFCU1E5ZjNRT0s0SVRwX1hPUTFEN25XR0hWdGRkcTdBb2xHZEhxSk5wbGs4eGVIMnpSQjJQVDJiTUVmOWRpbnoxYS1OLUYwbVAydw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Japan chip-gear stocks fall on worries over U.S. export curbs - The Japan Times",
+     "desc": "Japan chip-gear stocks fall on worries over U.S. export curbs The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUxDM0JVbHktNU5CRTBEM1ZtdUN6TW00TDJFM2hNWno4b0FJWURWVnRLdFJDVFF4QzdBc2I1VEMyVkFTR2hpazhWa0RMTzVaNGxSZXpMd092Z3ZoYmJTNVlhQ0ZfM1NKM2NrdUlqVmtIaHR6WkFrTHlHY0hGTTMtY1I5eEJaUEl6?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-05",
+   "title": "ベイルート港爆発、元大統領らの責任追及",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "4/15",
+   "jpScore": 16,
+   "jpCoverage": "1/6",
+   "gap": -3,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+     "desc": "",
+     "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
+     "desc": "Lebanon’s judiciary launched proceedings on Monday against ex-president Michel Aoun over Beirut’s deadly 2020 port blast, a first for the country, as a judge also ordered the arrest of an ex-premier and high-ranking army figures, a judicial source told Agence France-Presse. The massive explosion killed more than 220 people, injured more than 6,500 and destroyed swathes of the capital, triggered by a fire in a warehouse holding tonnes of ammonium nitrate fertiliser that had been stored...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Explainer-Why has accountability for Beirut's 2020 port explosion remained elusive?",
+     "desc": "BEIRUT, Dec 21 - A Lebanese judge on Monday issued a long-awaited indictment over the devastating 2020 Beirut port blast, in a major step towards accountability for one of the most powerful non-nuclear explosions ever recorded.",
+     "url": "https://www.straitstimes.com/world/explainer-why-has-accountability-for-beiruts-2020-port-explosion-remained-elusive",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lebanon arrests top former officials over Beirut port blast - Financial Times",
+     "desc": "Lebanon arrests top former officials over Beirut port blast Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb181SmV3UGdhLWk2NWpOZjJUU2JpaXViWG9lYVpuY19oeE5NMXlkOVJnVzV4UUpXdnRHNEwxWm1lNC03Z0FQMUQ0ZjJtUVBhSm12V1pYdzFSTFo2UGx5QlZjZ1p2M2xQTWxCamM1dHVnLUdKVVFpbmduaVJKYlBDVHh0SDQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "レバノン爆発で9人逮捕 元軍司令官ら、捜査前進(共同通信)",
+     "desc": "【カイロ共同】レバノンの司法当局は21日、首都ベイルートの港で2020年に200人以上が死亡した爆発事故を巡り、元軍司令官や元情報機関トップら9人を逮捕した。AP通信が伝えた。捜査は政治的な圧力もあり",
+     "url": "https://news.yahoo.co.jp/articles/25085fd5c26d4844778deb268c948cac2270c6d8?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-06",
+   "title": "アイスランドでホッキョクグマ2頭を射殺",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Two polar bears killed in Iceland after rare sighting in country",
+     "desc": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "2 polar bears, likely a mother and cub, killed by police in Iceland",
+     "desc": "Polar bears are not native to Iceland but occasionally come ashore after traveling on ice floes from Greenland.",
+     "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Why did Iceland police shoot dead polar bear and her cub after rare sighting",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-07",
+   "title": "ガザ非武装化、イスラエルが90日期限を設定",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 13
+   },
+   "peak": 13,
+   "worldScore": 13,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+     "desc": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump’s Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+     "desc": "The board said the withdrawal of Israeli forces and reconstruction in the territory would be contingent upon verified demilitarisation.",
+     "url": "https://www.straitstimes.com/world/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting - Reuters",
+     "desc": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnczV2Vla1hhdXlaNzQ3X0E4X2FoSV9pd180NVhvVDJfeEg4MG9jU19RVVlnZ1hBUE53X2w4SFBYNXk3RTVPY0lzZ0ZTUWI2eXVEZE14MHhfM3ZXY01QZjVaZTJkUzV5MHNYTzRnWGtURUJqSDBNX0FrUkQ3VWh0MHNmSnMyRUdnX1VCNnE3ZUZURnQ0MmRLUjRtdGxEMHZxRkR6ZUx1cFJwRWVHVEx0RlJaYy13Q25qYlRCcnNKYXAxbHBISDVacXg5N2FrN2c?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-24",
+   "title": "エクアドルで洪水、死者相次ぐ",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 5,
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.65,
+     "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+     "desc": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+     "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Deadly flooding in Ecuador",
+     "desc": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19. One person remains missing in the western coastal town of San Vicente following torrential rains on Friday. Even before the latest flooding, the government had already declared a state of alert over the effects of the El Niño weather pattern. Jack Pownell reports.",
+     "url": "https://www.france24.com/en/deadly-flooding-in-ecuador",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
+     "desc": "At least 22 people have died after intense flooding hit the western Ecuadorian coast, fuelled by a particularly strong El Nino.",
+     "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-07",
+   "title": "露による黒海での攻撃、ルーマニアが非難",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 15,
+    "2026-12-22": 10
+   },
+   "peak": 15,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+     "desc": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday&#039;s attacks on 3 of its ships.",
+     "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+     "desc": "BUCHAREST, Dec 21 - NATO allies have deployed anti-drone equipment to Romania in recent weeks after a series of deadly drone strikes on merchant vessels in or near its territorial waters in the Black Sea, a government source said on Monday.",
+     "url": "https://www.straitstimes.com/world/europe/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters",
+     "desc": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-10",
+   "title": "スーダン東部の金鉱山崩落、30人超死亡",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 14,
+   "jpCoverage": "1/6",
+   "gap": -4,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Sudan gold mine collapse kills at least 30 people",
+     "desc": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+     "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "More than 30 gold miners killed by collapse in eastern Sudan",
+     "desc": "Dec 21 - More than 30 people were killed in a gold mine collapse in Sudan, which is among Africa's largest producers, two government officials told Reuters on Monday.",
+     "url": "https://www.straitstimes.com/world/middle-east/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "More than 30 gold miners killed by collapse in eastern Sudan - Reuters",
+     "desc": "More than 30 gold miners killed by collapse in eastern Sudan Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "金鉱山崩落で30人超死亡 スーダン東部(共同通信)",
+     "desc": "【カイロ共同】内戦が続くスーダンの東部カッサラ州で金鉱山が崩落し、作業員ら30人以上が死亡した。坑道内ではしごが壊れたことが原因とみられ、閉じ込められた作業員は全員、坑外に運び出された。ロイター通信が",
+     "url": "https://news.yahoo.co.jp/articles/66f8079082eeb61f0eaf4f81fef1ab82e6c11b05?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-15",
+   "title": "トランプ氏、台湾製半導体を「中国製」と発言",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+     "desc": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+     "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei",
+     "desc": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory signal to Beijing. Uttered just days after Trump met Chinese President Xi Jinping in Miami, the remark has heightened concerns in Taipei that the island could become a bargaining chip as Washington seeks to improve its relations with Beijing. While US officials insisted that Washington’s Taiwan policy...",
+     "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-19",
+   "title": "仏外相、ガザ訪問 戦闘後初の外国外相",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 2,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France’s foreign minister briefly visits Gaza",
+     "desc": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+     "desc": "French Foreign Minister Jean-Noël Barrot on Monday said the door to Gaza \"has opened a crack – and it must never close again, not to humanitarian aid, not to journalists and not to diplomats\", as he became the first foreign minister since the start of the war to briefly enter the ravaged territory to deliver aid.",
+     "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "French foreign minister enters Gaza, hails greater aid access",
+     "desc": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago.",
+     "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.45,
+     "title": "戦闘後ガザに初の外国外相 仏バロ氏、制限解除要求(共同通信)",
+     "desc": "【エルサレム、パリ共同】イスラエルを訪問していたフランスのバロ外相は21日、パレスチナ自治区ガザの最南部ケレムシャローム検問所からガザの一部に入った。自身のSNSで明らかにした。外国の外相のガザ入りは",
+     "url": "https://news.yahoo.co.jp/articles/e3deb73d7ac73c2f71f28eb42cf44f9065d985c3?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-21",
+   "title": "英政府、サウジ外交官に法令順守を要求",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.45,
+     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+     "desc": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+     "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "U.K. tells Saudi diplomats to obey law after 2 reportedly flee rape claims",
+     "desc": "U.K. authorities tell Saudi Arabia it must respect the law after The Sun reports that two diplomats fled the country following accusations of rape.",
+     "url": "https://www.cbsnews.com/news/uk-saudi-arabia-diplomats-rape-flee-country-claims-respect-law/",
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UK protests to Saudi Arabia after rape allegations against diplomats - Financial Times",
+     "desc": "UK protests to Saudi Arabia after rape allegations against diplomats Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmdzQWpEWE5XeTNLV1VHVW5JZlEtTDNBUjBoLXAzNEQyT3YtZ0dIVW5hd0Y3QlpPalZxakpTWktDUWpfU2FyRFBMak9VUk9zT0RFNnh3RXNrdnVfZUhxcF93eHpUTHVnS19CUUFRWUxrb3hHR2JpdkJHY2VnX2RvT0NHbUs?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-22",
+   "title": "エジプトでラムセス2世の息子の墓所発見",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/15",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 2,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Burial shaft, treasures linked to iconic king&#039;s son found in Egypt",
+     "desc": "Archaeologists unveiled a new burial shaft in Egypt that includes a collection of artifacts and funerary furnishings at the necropolis of Saqqara, officials said.",
+     "url": "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+     "desc": "Royal sarcophagi and funerary objects were found in an 11m shaft at Saqqara’s ancient burial ground.",
+     "url": "https://www.straitstimes.com/world/middle-east/archaeologists-in-egypt-discover-a-burial-shaft-linked-to-son-of-king-ramses-ii",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments - Reuters",
+     "desc": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzY5dWRPZlZiWDExM2JlUzVCZVl4YTlsQ1FKSEIwOU44bU5SMEpGa29ZRFN4Tjd3bW5aXzhrcGF3Zi0xV0lwb2EySFJHTnRfZDBIeG56UVlLY0dsbEpCY0Q5S2VQSlZld05kRkY2VlZOU0U5VVBaWElmYzBNSFdCb1BudjA3cVFwVF9LZGoyUHJDdmJ5S1hiSEFKalpXUVVBMGNYcjI2ci1Kd0M0VmVmNHB6bmxkOGV3Q1E?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "エジプト・ラムセス2世一族棺発見 息子は碑文の修復など尽力 「重要な資料」と評価(テレビ朝日系（ANN）)",
+     "desc": "エジプト政府は世界最古のピラミッド近くで「最も偉大な王」と呼ばれるラムセス2世の一族の棺が見つかったと発表しました。 エジプト政府は21日、サッカラのピラミッド付近で、エジプトの調査団が深さ11メート",
+     "url": "https://news.yahoo.co.jp/articles/3568c531e03d3a83d0d6d1c20fb9e39a2848ac48?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-25",
+   "title": "イラン攻撃の中止、ネタニヤフ氏が批判",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+     "desc": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+     "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Netanyahu says Eisenkot scrapped Iran strike; PM’s party calls him a liar",
+     "desc": "The dispute came a day before Eisenkot’s first meeting with Trump, with Iran and Gaza on the agenda.",
+     "url": "https://www.straitstimes.com/world/middle-east/netanyahu-says-eisenkot-scrapped-iran-strike-pms-party-calls-him-a-liar",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-06",
+   "title": "イスラエル新政権に抗議デモ、激化",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-14": 30,
+    "2026-12-15": 11,
+    "2026-12-17": 10,
+    "2026-12-21": 45,
+    "2026-12-22": 9
+   },
+   "peak": 45,
+   "worldScore": 9,
+   "worldCoverage": "3/15",
+   "jpScore": 7,
+   "jpCoverage": "1/6",
+   "gap": 2,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+     "desc": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "desc": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thousands rally against Israel&#039;s new government amid rising tensions",
+     "desc": "Thousands rallied against Israel&#039;s new government over the weekend in the largest protest since Prime Minister Gadi Eisenkot took office. Chris Livesay reports on the demonstration and the challenges facing the new government.",
+     "url": "https://www.cbsnews.com/video/thousands-rally-against-israels-new-government-amid-rising-tensions/",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.42,
+     "title": "イスラエル新政権への抗議デモ激化、混乱続く ネタニヤフ氏が参加呼びかけ(産経新聞)",
+     "desc": "イスラエルで、発足間もないアイゼンコット政権に対する抗議デモが激しさを増している。現地メディアによると、19日に中部テルアビブで起きたデモは暴動に発展。数千人の参加者のうち45人が逮捕され、警察官43",
+     "url": "https://news.yahoo.co.jp/articles/bcc690bf98f925d38af398c5ba6bb80082d17415?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-31",
+   "title": "国連事務局の暫定トップ、ポラード氏を推薦",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-14": 2,
+    "2026-12-15": 9,
+    "2026-12-17": 6,
+    "2026-12-18": 9,
+    "2026-12-22": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "2/15",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -16,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+     "desc": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+     "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+     "desc": "",
+     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "国連暫定トップに財政の専門家 南米ガイアナ出身 国連安保理",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261222/k00/00m/030/010000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.97,
+     "title": "国連安保理、事務次長を暫定トップに推薦(共同通信)",
+     "desc": "【ニューヨーク共同】国連安全保障理事会は21日、今月末で退任するグテレス事務総長の後任を選出できなかったことを受け、ポラード事務次長を任期2カ月の暫定事務総長として国連総会に推薦する決議案を採択した。",
+     "url": "https://news.yahoo.co.jp/articles/3c4d3182aaeb0475e22441043723813fc719073f?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-02",
+   "title": "Anthropic、Claude 5.6を発表 安全対策を強化",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+     "desc": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism - Bloomberg.com",
+     "desc": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-03",
+   "title": "OpenAIなど、未公開AIモデルの提供を検討",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
+     "desc": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models - Bloomberg.com",
+     "desc": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWE1a3NyVE5kUW9QVVRUSzJ2ZTFLWUV5ZXE2RWZ3Z0s5M1I3elc1bmlPeXIwWFFMcG9OVmtrODROeGt4VmtRSzZyak1RSHJxbm9BYjJhLWdFeXhpcU9TZ29RRGxTcnRMYkZ4ZHRoNGhfcEpKMzZ4RHpPc0xkZnExVk9vRC1wT1dVa2ZqWkZnaHZ1cUJpQkZXS0NFNkxxdEJubzlKdDZNbHNLeHpEdEg5X1ctbGFOdEUybVMycjBMTzA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-04",
+   "title": "Amazon、AI助手Instinctと提携",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents - Reuters",
+     "desc": "Amazon partners with AI assistant Instinct in rare opening to outside agents Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRG91aUhRSUJ1VWN0dHhwR0lzU05YUkhOc0VyaFpiTWliRGFtS056d0FnVENLVW5zQi1wMFlGY1BRMzNEUkp2UnZtVzF1eGI5SU5sck5yaElaSFdhRF9SYzNrZDNSclZfZE9kdlhKTFU1V1NNcVlSajFMWlNQelNDVV90S2hqUFRDaHpNT0RQa0ZpYWNQLTVuR2Jmd1ljOXRIOFZOSUFpNHhKclFnM2Zsem8tbG8xOVE3Z0FPTWgyMDU?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Amazon Teams Up With AI Personal Assistant Startup Instinct - Bloomberg.com",
+     "desc": "Amazon Teams Up With AI Personal Assistant Startup Instinct Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2JKQTZLek1aN0JpVmpyRUQ1WDFPbVNORTNDU2dBS1lJRTByRkc5a1phdmp2X3Z6eDBxMnN5NWp2U19nZEkyN2tCWjlBOG9USExYdGhVYjlnSUpXTjVHZGg2NE1iYzVMdENmVVZaT2FxYmszZGJJMGJTM2NreTZlcnVPekJVV09oRkZzM1h4Wm40ZGlaRE8wMXdrUzNmX0thRERLZnYwNGtGTjBtay1J?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-08",
+   "title": "アイゼンコット首相、トランプ氏と会談へ",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-14": 12,
+    "2026-12-15": 7,
+    "2026-12-18": 7,
+    "2026-12-22": 7
+   },
+   "peak": 12,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 12,
+   "jpCoverage": "1/6",
+   "gap": -5,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+     "desc": "Observers label Eisenkot&#039;s visit a photo op, but the stakes are high amid falling US support for Israel.",
+     "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "New Israeli PM seeks to show Trump he’s the right kind of ally",
+     "desc": "Unlike his predecessor who delighted in persuading Trump to attack Iran, Eisenkot could offer the US something new - a dialogue.",
+     "url": "https://www.straitstimes.com/world/middle-east/new-israeli-pm-seeks-to-show-trump-hes-the-right-kind-of-ally",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "首脳会談でイラン情勢協議へ イスラエル首相、訪米へ(共同通信)",
+     "desc": "【エルサレム共同】イスラエルのアイゼンコット首相は21日、トランプ米大統領との22日の初会談について「イランが主要議題になる」と明らかにした。訪米を前に、自ら党首を務める中道ヤシャルの会合で語った。こ",
+     "url": "https://news.yahoo.co.jp/articles/7b3aece8c302ec466cc077473ac0af943c84d83a?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-08",
+   "title": "イラク内のイラン関係者攻撃、米関与と報道",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 13,
+   "jpCoverage": "1/6",
+   "gap": -6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US struck Iranian targets in Iraq: Report",
+     "desc": "Iraq’s US-backed prime minister has been cracking down on Kataib Hezbollah, Iran’s most powerful militia ally in Iraq.",
+     "url": "https://www.straitstimes.com/world/middle-east/iraq-opens-probe-after-four-charred-bodies-found-in-burned-vehicle",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US struck Iranian targets in Iraq, Axios reports - Reuters",
+     "desc": "US struck Iranian targets in Iraq, Axios reports Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "イラクで革命防衛隊関係者殺害か イラン人3人死亡…車にドローン 米が関与と報道も(テレビ朝日系（ANN）)",
+     "desc": "中東イラクで道路を走っていた車がドローン攻撃を受け、少なくとも4人が死亡しました。イランの革命防衛隊の関係者が含まれていたということです。 中東のメディアは21日、イラク南東部のバスラで走行中の車がド",
+     "url": "https://news.yahoo.co.jp/articles/f07309745ea3180a7bb2b2ab91f99856cb41de2a?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-28",
+   "title": "ザルジニー氏、大統領選への動きと報道",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 0,
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+     "desc": "KYIV, Dec 21 - Ukrainian President Volodymyr Zelenskiy could face a new political challenge after former military chief and rival Valery Zaluzhnyi resigned as Kyiv's ambassador to London following disagreements with the wartime leader.",
+     "url": "https://www.straitstimes.com/world/europe/ukraines-zelenskiy-could-face-new-challenge-from-rival-zaluzhnyi",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
+     "desc": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-09",
+   "title": "スペイン交通当局、サイバー攻撃で業務障害",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+     "desc": "Authority says citizens&#039; information was protected, just days after a cyberattack on Spain&#039;s rail operator.",
+     "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Spain's traffic authority says services hit by cyberattack - Reuters",
+     "desc": "Spain's traffic authority says services hit by cyberattack Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-11",
+   "title": "スペイン・セウタに無同伴の未成年約4千人",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+     "desc": "MADRID/RABAT, Dec 21 - Nearly 4,000 unaccompanied minors remain in Spain's North African enclave of Ceuta after July's mass crossing, with other regions resistant to taking them in and Morocco ignoring requests to take them back, the government said on Monday.",
+     "url": "https://www.straitstimes.com/world/europe/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters",
+     "desc": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-12",
+   "title": "ギリシャ裁判所、諜報機関とスパイウェアの関連証拠",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
+     "desc": "ATHENS, Dec 21 - A Greek court was presented with documents on Monday which lawyers said showed Greece's state intelligence service (EYP) had bought and used Predator spyware since 2019, in a new twist in a wiretapping scandal that has rocked the country's government.",
+     "url": "https://www.straitstimes.com/world/europe/greek-court-sees-evidence-linking-intelligence-agency-to-predator-spyware-since-2019",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019 - Reuters",
+     "desc": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019 Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEp4eXBXQ0dnYkdwdnhQdS1UcUpJOGszSDdjWXFFelBfUExLVk41MExvOWxrYktqTGJoTDdzdU5odTRNalJ1Vlk5VUVwOTNfZnJUcHdYdThTS1pHSG1uTG80TndZME1xQ1hQWUppWmVVWG9MV1BEZVdlLTBudVZtWGVxZzNzbThBLWFvT256d1ZjZzF4LWM1b0NuTGtPeFlSS1cxT1hHWjItMWR5V3RQRGRQejVpVXQ5czlPamhlajZDZFhRaTVNdg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-13",
+   "title": "在宅で子育てする既婚親への給付案、米で浮上",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vance-backed plan would let US states pay married parents to stay home with children",
+     "desc": "The proposed rule is a major win for Vance, who has argued that welfare programmes should recognise staying home with a young child as work.",
+     "url": "https://www.straitstimes.com/world/united-states/vance-backed-plan-would-let-us-states-pay-married-parents-to-stay-home-with-children",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Vance-backed plan would let states pay married parents to stay home with children - Reuters",
+     "desc": "Vance-backed plan would let states pay married parents to stay home with children Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-14",
+   "title": "キャピタル・ワン、Cars.comを9.9億ドルで買収",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
+     "desc": "US lender Capital One to buy Cars.com in $993 million auto-finance push Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Capital One to Buy Online Seller Cars.com for $993 Million - Bloomberg.com",
+     "desc": "Capital One to Buy Online Seller Cars.com for $993 Million Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNU53ZmF3Yjk1aS1sekRsSmNManpMWDZoNUJsYm1VcGFMdGFGQkM4MHZpN1NmbnUzQkF5YXFmWHBIQjNhMzhocXd5RGFuOVdyS2hlMUlZa3BYTDVMREtfLXNjeEVVYUxHU3hKWVNaR3VPTXFQSHMtNC05UGxIZGNrZXp4NDNoWHJJSjgxOVBBNWg0WGY1dk54TG1hdjh1Y1ViMEJUblphMVJLNEl5WlgtZFpjVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-16",
+   "title": "米、中国に協力したとされる中南米人のビザ取消",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US revokes visas of 9 Latin Americans accused of aiding Beijing’s interests",
+     "desc": "The Trump administration has revoked the visas of nine former Latin American officials and current business executives from four countries who it says have been working with China and the Communist Party to undermine US national security interests in the western hemisphere. The State Department announced on Monday that Secretary of State Marco Rubio had taken action against the nine, all citizens of Belize, Jamaica, Panama and Trinidad and Tobago, over allegations of involvement with Beijing to...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US imposes visa restrictions on alleged Chinese Communist Party agents",
+     "desc": "The visa revocations targeted an array of politicians and businesspeople from Belize, Jamaica, Panama, and Trinidad and Tobago.",
+     "url": "https://www.straitstimes.com/world/united-states/us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-17",
+   "title": "中国でMERS感染3例を確認",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.48,
+     "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+     "desc": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
+     "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "MERS cases in China unusual but not alarming, say experts - Reuters",
+     "desc": "MERS cases in China unusual but not alarming, say experts Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1VWN2t2ZUJqQnk1Y0N1dGIzVzl1eEZQOW9ra1BIdmE5MEhpWllFZFlqVU1XNm9ydVZDWEs1dnNSTnFRU2R5THVEVzFZM0tlaURKbTV0YXV1ejFKTVAwZUt6TGMxNzNROHI0NF9RaVV3ckREanRGY0NSTFBmdWJpanNIOHRhajVxRVB3WGpzNDcxcXRLWDBYZFlReGUwMEtkUGZ6TTVZM0ttUWtDMWdfeUEzZDdTeXJuRlVodGlR?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-24",
+   "title": "米のキューバ圧力強まる、メキシコが軍事行動に警告",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-17": 11,
+    "2026-12-21": 6,
+    "2026-12-22": 7
+   },
+   "peak": 11,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.59,
+     "title": "America’s New Grip on Cuba",
+     "desc": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
+     "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+     "desc": "Mexico&#039;s president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island&#039;s communist leadership.",
+     "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261215-02",
+   "title": "露・ウクライナ、年末年始の停戦",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-15": 20,
+    "2026-12-18": 6,
+    "2026-12-22": 7
+   },
+   "peak": 20,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.58,
+     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+     "desc": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Christmas Day truce set for Ukraine war but will both sides play ball?",
+     "desc": "The story of the Christmas Day truce in 1914 is one of the most enduring of the first world war, a brief but powerful display of humanity amid the horror of combat and carnage. More than a century later, moving accounts of the event continue to serve as a timely reminder, amid the festivities of the season, that Christmas is a time for hope, peace and goodwill to all. The story is especially poignant this year, with ceasefires planned in the war in Ukraine over Christmas and New Year. It is...",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-18",
+   "title": "プーチン氏、中国向け計画の北極ガス田を称賛",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+     "desc": "Russian President Vladimir Putin gave his seal of approval on Monday for the start of natural ‌gas production at a giant Arctic gas field that had been expected to feed exports to China but will now meet domestic needs of Russian consumers. Moscow and Beijing have been in talks over the 2,600km (1,616 miles) Power of Siberia 2 pipeline for years, but have yet to ⁠conclude a firm agreement including pricing and other issues. Monday’s production launch ceremony at ‌the Kharasavey field on the...",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin praise for giant Arctic gasfield once slated for exports to China",
+     "desc": "MOSCOW, Dec 21 - Russian President Vladimir Putin gave his seal of approval on Monday for the start of natural gas production at a giant Arctic gasfield that had been expected to feed exports to China but will now meet domestic needs of Russian consumers.",
+     "url": "https://www.straitstimes.com/world/europe/putin-praise-for-giant-arctic-gasfield-once-slated-for-exports-to-china",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-24",
+   "title": "EU、「欧州製」規則と車の排ガス目標の協議決裂",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU talks on 'Made in Europe' rules and car CO2 targets collapse - Reuters",
+     "desc": "EU talks on 'Made in Europe' rules and car CO2 targets collapse Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQllsMWkyNlBjT0NuTGM0X0RhakgtelZLZWktSGV0akdoRFBtS0M5QXQ2d1pfOEdBSnRscG5KQjctR2hSM2VrQ2lOZ3R6MmdFXzhQSDdBbnVsdm5ZbW9RTUFrbmNsTTZrUTRLU2d5S2pxNHluNDVWZ1dXN2hvbWtEeHNVR1lUR1pzZmoyV0FyV3ZIOFEwaGh2dk8wTGhBbnpO?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse - Financial Times",
+     "desc": "EU talks on ‘Made in Europe’ rules and car emissions collapse Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEdPcGJ4LXFzektIYWpiZG9JeGVpRnMyRlhWMGEwbGxqeFZyU1lsVmpnOHRTY3gyRWV2cHFkRkVCN0NaeWRQV0JJWERYWVZfejVRQ0dkRHB4WGM3OFQybmEzWUpuMHpvbGZOSjlyREY3a3lTMmRUQlZ5OTQtMU9maExLVnc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-08",
+   "title": "米上院、国防権限法案の可決に失敗",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 18,
+    "2026-12-22": 6
+   },
+   "peak": 18,
+   "worldScore": 6,
+   "worldCoverage": "2/15",
+   "jpScore": 13,
+   "jpCoverage": "1/6",
+   "gap": -7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+     "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+     "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+     "desc": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.77,
+     "title": "国防権限法巡り民主党を批判 米大統領「イランに希望」(共同通信)",
+     "desc": "【ワシントン共同】トランプ米大統領は21日、2027会計年度（26年10月～27年9月）の国防予算の大枠を決める国防権限法案を巡り、今議会での通過が困難となったことを受け、野党民主党を批判した。米軍が",
+     "url": "https://news.yahoo.co.jp/articles/a16414e2adcab2a1a9b1a84f4b8bdff6c639860b?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-10",
+   "title": "タイ離島で240人の移民発見、人身売買捜査",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 12,
+    "2026-12-22": 6
+   },
+   "peak": 12,
+   "worldScore": 6,
+   "worldCoverage": "2/15",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+     "desc": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+     "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+     "desc": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom by traffickers.",
+     "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-23",
+   "title": "ハフタル氏の息子、リビア東部軍の司令官に",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/15",
+   "jpScore": 15,
+   "jpCoverage": "1/6",
+   "gap": -12,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+     "desc": "Saddam Haftar, the son of Libya's powerful military commander Khalifa Haftar, has replaced his father as the leader of the eastern Libyan National Army, three eastern-based lawmakers and local media said on Monday.",
+     "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "ハフタル氏息子が司令官に リビア東部の軍事組織(共同通信)",
+     "desc": "【カイロ共同】東西分裂状態のリビアで、東部の代表議会は有力軍事組織「リビア国民軍（LNA）」の司令官にサダム・ハフタル氏を任命した。ハリファ・ハフタル司令官の息子で、昨年8月にLNAの副司令官に就任し",
+     "url": "https://news.yahoo.co.jp/articles/51cb53196812fcb2e8d6cde5bd6fcc0a73206773?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-29",
+   "title": "英インペリアル、JTなどの買収提案を再び拒否",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/15",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -14,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Imperial Brands rejects new £29bn takeover proposal - Financial Times",
+     "desc": "Imperial Brands rejects new £29bn takeover proposal Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVRDTjNMSWFEWVJ4cHdxVlJFbnRlSkt2c0QtblRaaVhrQnNXYXllaU93YnMwdGswdHdKWDF4aFhROU50UGFiQ3ZaYkdwcDJNRzBHNDNjVW5vNkQ3SkxBTjVEdm0zTHBmQ1RNN1NDMGpJR216U09KRGpFUnRYQV80WDlteTY?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ＪＴと米社、買収額再引き上げ 英インペリアル拒否で６兆円、４度目提案",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122101089&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "英インペリアル、JTと米大手の4度目の買収提案も拒否 - 日本経済新聞",
+     "desc": "英インペリアル、JTと米大手の4度目の買収提案も拒否 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3bG9WeVdva2dTT2M0TExiSFA4LVB6Sm9pbVVGLXZSOE1mR3hBQS1UdjNxbDlPclhfNkRoSkljRXpfMzJYT0R4SkxVMDZLTU9UTnEzNExNU0pqdjJ6aVlSM0xjS0RmX3ZhTkM2Wg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-12",
+   "title": "陸自3尉死亡事件、私的「訓練」と防衛省の説明",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 9,
+   "history": {
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 0,
+    "2026-12-15": 0,
+    "2026-12-16": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 3,
+    "2026-12-21": 0,
+    "2026-12-22": 0
+   },
+   "peak": 3,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 32,
+   "jpCoverage": "3/6",
+   "gap": -32,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "GSDF officer faced concentrated assault in ‘private training,’ sources say - The Japan Times",
+     "desc": "GSDF officer faced concentrated assault in ‘private training,’ sources say The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW1sa1NlcE9yOXhFa2V5NUlEcHNEUWNQUVFFM25iaHVkb1hmVk80VnlIZWcwblg4VUtQOEo4ZDdXWmJJX0ZObGQzN2p1NUpBZ3pCOERuRmE4UWxwQjRvMFFteWdMWmVPbFpzR0d6aWVDRTZXTjJPOWxRLTdrbkNWODBBVFowZkRsRU1GNjJuSnlTNDVSaldn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDK1SPKVDKUQIP05LM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "小泉防衛相へのメールに「全身に無数のあざ」 陸幕「特別速報」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261221/k00/00m/040/320000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "【独自】３尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122200159&g=soc&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261211-31",
+   "title": "福岡県議の海外視察、蔵内氏が説明",
+   "firstSeen": "2026-12-11",
+   "daysSeen": 4,
+   "history": {
+    "2026-12-11": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 0,
+    "2026-12-22": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 30,
+   "jpCoverage": "3/6",
+   "gap": -30,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「ドン」蔵内氏…知らない、記憶ない、逆質問 真相解明ほど遠く",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261221/k00/00m/010/310000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "蔵内氏、金銭授受を否定 海外視察の不適正支出「把握せず」―福岡県議会",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122100739&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "蔵内氏「私が提案」視察中ゴルフ",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-26",
+   "title": "関西財界訪中団、何立峰副首相と会談",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 22,
+   "jpCoverage": "3/6",
+   "gap": -22,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Japan business leaders meet with China vice premier in Beijing - Nikkei Asia",
+     "desc": "Japan business leaders meet with China vice premier in Beijing Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWpsR0J3Z19Wc2dudGZNbmFIUXpqWW9kWHFMZUxxTWhsSDU2NVNxLWJDZF9HbS1ORUg4NVp2cW40MDRlYWd1R1B6ZXBCbndibE5NeW53ajAzNHAydzY1TlZaWG9kNTZwcVJKSmNITUV2ME5NRHVpYzhlVUlMNzVWelpDRkF1ZlNrUVoyWWNNM0RTSVo3QXk1RVJhdDlES0hyN2NhdmVidmJPNWhWZVIwUElxbElKdk84U2Fzc0dPY1pZcGFVLV9INTAzN1NnOEhSSUxnMjRfRQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "関西財界訪中団、レアアース輸出円滑化など要望 習氏側近と面会",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261221/k00/00m/020/307000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "中国副首相、安保3文書改定に言及 関西財界訪中団が何立峰副首相と会談(産経新聞)",
+     "desc": "【北京＝三塚聖平】関西財界の訪中代表団は21日、中国で経済政策を担当する何立峰副首相と北京の人民大会堂で面会した。中国政府が日本との正式な政治対話に応じない中、関西財界は、2年ぶりの代表団派遣を通じて",
+     "url": "https://news.yahoo.co.jp/articles/cec149f795b17c146d53e166cc8504b5e1b3f342?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "関西財界訪中団、中国・何立峰副首相と面会 経済交流の改善求める - 日本経済新聞",
+     "desc": "関西財界訪中団、中国・何立峰副首相と面会 経済交流の改善求める 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42eXVlT3UzdTdHTGQzWDdTLXdObEQ2ZW5BdHJaT1QxcFN3YnlZUkVwYTZLNGlhSVBqbThUNV9xSXU4N3ktUDFqQWJYR2FPaWJ1Xzh6QkVWSVpYY0t2aDE5UFRMRmJmWWFBSzAyeA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-27",
+   "title": "2027年度予算案、一般会計150兆円超で調整",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -25,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "2027年度予算案の一般会計、150兆円超で調整 過去最大",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261221/k00/00m/020/339000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "27年度予算案 150兆円超で調整",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-28",
+   "title": "山口・防府のトンネル火災、39人が体調不良",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-22": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/15",
+   "jpScore": 26,
+   "jpCoverage": "2/6",
+   "gap": -26,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Dozens fall ill, taken to hospital, after tunnel fire in western Japan - Japan Wire by Kyodo News",
+     "desc": "Dozens fall ill, taken to hospital, after tunnel fire in western Japan Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iREkwTllmV01vclV0bF9adFBnRmR2NE11cHZLLWZEZUNMeGVCVzQ5clppYVNLMUtfemNTSVRsMWF5XzZzbGhZTkI2Vk9SVVotdElxZTJOMzFNQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "トンネル内でトラックから出火 39人が体調不良訴え 山口・防府",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDP3HP3VDPTIPE01FM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.7,
+     "title": "トンネル火災で39人搬送 叫び声も",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+     "via": null
+    }
+   ]
+  }
+ ]
+}
