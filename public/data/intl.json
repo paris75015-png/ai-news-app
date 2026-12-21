@@ -1,200 +1,141 @@
 {
-  "date": "2026-12-22",
-  "stream": "intl",
-  "title": "国際深掘り",
-  "generatedAt": "2026-12-22T07:00:00+09:00",
-  "model": "claude-sonnet-5-5",
-  "editorialVersion": 4,
-  "articles": [
+ "date": "2026-12-22",
+ "stream": "intl",
+ "title": "解説",
+ "generatedAt": "2026-12-21T21:30:06.875Z",
+ "model": "claude-sonnet-5-5",
+ "editorialVersion": 5,
+ "articles": [
+  {
+   "id": "intl-2026-12-22-s-20261221-09",
+   "stream": "intl",
+   "depth": "deep",
+   "section": "kaisetsu",
+   "headline": "米上院、半導体輸出規制3法案を可決　下院の採決へ",
+   "originalTitle": "China vows measures against US laws to restrict AI chip exports",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 3,
+   "tier": "must",
+   "pubDate": "2026-12-22T07:00:00+09:00",
+   "summary": null,
+   "body": [
     {
-      "id": "intl-2026-12-22-s-20261221-01",
-      "stream": "intl",
-      "depth": "deep",
-      "section": "followup",
-      "headline": "ベイルート集会後の銃撃、政府とヒズボラ対立続く",
-      "originalTitle": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "outlet": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "region": "overseas",
-      "category": null,
-      "score": 14,
-      "tier": "interest",
-      "pubDate": "2026-12-22T07:00:00+09:00",
-      "summary": null,
-      "body": [
-        {
-          "label": "経過",
-          "text": "22日時点の整理である。20日（日曜）、ベイルート中心部でヒズボラ支持者の大規模な集会が開かれた。武装解除の方針と、押収した爆薬の事件の扱いに反発する動きだ。12月1日から続く抗議のなかでも、大きな集会になった。\n\n前日の短信は、集会と少なくとも1人の死亡までを伝えていた。その後の資料で、新しい点が3つある。ユーロニュースは、重傷だった女性が後に死亡し、死者は2人になったと書く。ストレーツ・タイムズ（ロイター配信）は、軍が銃撃犯を拘束したと伝える。\n\nBBCは、大統領府が「外国の指示で動いた」との非難を退けたことを載せた。注目度は、21日の40から22日の14へ下がった。続報が減ったことを示す。"
-        },
-        {
-          "label": "各社の見え方",
-          "text": "BBCは、集会の規模と、政府との対立の深さを軸にした。見出しは「数万人」だが、本文ではAFPが治安筋の話として伝えた15万人超も載せる。カセム指導者は米国のイサ大使の国外追放を求め、動員に「限界はない」と述べた。サラム首相は「もう一滴の血も流させてはならない」と団結を訴えた。\n\nBBCは世論調査も入れた。昨年12月のギャラップの調査では、国軍だけが武器を持つことに8割近くが賛成した。シーア派では、3分の2超が反対したという。\n\nNPRは、道路の封鎖と同盟勢力の不在を前に出した。数週間にわたり、支持者が空港への主要道路を含む幹線道路をふさいでいる。ヒズボラの幹部らは、抗議をシーア派共同体の存続を懸けた闘いと位置づける。ヒズボラの主要な政治的同盟勢力は、集会に加わっていない。\n\nNPRはアウン大統領の訴えも載せた。封鎖は、シーア派を含む様々な宗派の人々を傷つけるという。本文に銃撃の記述はない。\n\nユーロニュースは、示威の様子と死者の数を詳しく書く。見出しは「2人死亡」である。抗議者が米国旗を燃やし、巨大なイスラエル国旗を踏みつけたと、AFPの記者の話として伝える。アウン大統領とサラム首相を囚人服姿で描いた横断幕もあったという。\n\nまた、国際危機グループの警告を引く。力ずくで武装解除を進めれば、国軍が宗派で割れる恐れがあるという。\n\nストレーツ・タイムズ（ロイター配信）は、宗派対立への懸念を見出しに掲げた。銃撃は、スンニ派が多い地区の近くで起きたとする。首相は判事に迅速な捜査を命じ、関与が証明された者には「最も厳しい処罰」を科すと表明した。ヒズボラの主な同盟者であるベリ議会議長と、率いるアマル運動は、集会への参加を呼びかけなかったと書く。"
-        },
-        {
-          "label": "論点ごとの比較",
-          "text": "参加者の数は、媒体で大きく開く。NPRは「数千人」とする。BBCは見出しで「数万人」とし、AFPの15万人超を添える。ユーロニュースの治安筋は約20万人で、他の推計は15万人に近いと併記する。ロイター配信は数を書かない。開きの理由は、資料からは断定できない。\n\n死者の数も揃わない。BBCは少なくとも1人、ロイター配信は保健省の話として男性1人とする。ユーロニュースは、重傷の女性が後に死亡したと書き、2人とする。\n\n銃撃の経緯は、確定していない。ロイター配信とユーロニュースは、きっかけも、被害者が参加者だったかも不明とする。BBCは、集会を離れる際に銃撃があったと書くにとどまる。\n\n集会の位置づけは、言葉が割れる。NPRは「数週間で最大」、ロイター配信は「これまでで最大」と書く。ユーロニュースは、武装解除を約束し、3月に軍事活動を禁じて以来、初の大規模動員とする。比べる範囲は、各記事に書かれていない。"
-        },
-        {
-          "label": "視点の差",
-          "text": "見え方は、何を主題に据えたかで分かれた。BBCは規模と世論、NPRは封鎖と同盟勢力の不在を前に出した。ユーロニュースは示威の様子と国軍の分裂リスクを、ロイター配信は宗派対立の懸念を前に出した。\n\n差の一部は、銃撃を書いたかどうかで説明できる。NPRの本文は銃撃に触れず、ほかの3媒体は銃撃を含む。政府側の言葉の添え方も違う。BBCとユーロニュースは大統領府の否定を、NPRは封鎖をやめるよう求める大統領の訴えを載せた。"
-        },
-        {
-          "label": "この先の分岐",
-          "text": "資料に次の日程は示されていない。動きを決めそうな点は3つある。\n\n1つ目は、銃撃の捜査である。首相は判事に迅速な捜査を命じ、軍は銃撃犯を拘束したと伝わる。動機が宗派がらみと示されれば、対立は一段と強まる。偶発や個人の動機と示されれば、緊張は下がりうる。\n\n2つ目は、双方の要求の接点である。ヒズボラは、爆薬事件の関係者の釈放と、3月の決定の撤回を求める。政府は「後退しない」としつつ、憲法上の機関を通じた対話には応じる構えだ。どちらかが条件を動かせば、封鎖の解除や対話の場の設定が動く。\n\n3つ目は、ベリ議長のアマル運動の出方である。参加を呼びかけない現状が続けば、ヒズボラは孤立の色が濃い。加われば、シーア派内の足並みがそろい、政府への圧力は強まる。\n\nここは推測。動員に「限界はない」とする側と、後退しないとする側が並ぶため、短期の決着は考えにくい。封鎖が長引けば、政府は治安部隊を動かす判断を迫られる。国際危機グループの警告が、その際の焦点になりそうだ。"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-22",
-          "access": "body",
-          "via": null,
-          "note": "AFPの15万人超を引く。カセム氏が米大使の追放を要求。大統領府は外国の指示を否定。ギャラップ調査を紹介"
-        },
-        {
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "date": "2026-12-22",
-          "access": "body",
-          "via": null,
-          "note": "幹線道路の封鎖と、主要な同盟勢力の不参加を書く。大統領が封鎖の停止を訴えた。本文に銃撃の記述はない"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "死者2人、治安筋は約20万人。国際危機グループが国軍の分裂リスクを警告。カセム氏は抗議が平和的と強調"
-        },
-        {
-          "outlet": "Reuters",
-          "url": "https://www.straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": "The Straits Times",
-          "note": "保健省の話で死者1人。軍が銃撃犯を拘束。ベリ議長のアマル運動は集会に参加を呼びかけず"
-        }
-      ],
-      "continuity": {
-        "previousDate": "2026-12-21",
-        "previousScore": 40,
-        "note": "集会の速報から、2人目の死者と銃撃犯の拘束、宗派対立への懸念へ進んだ"
-      },
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-sonnet-5-5",
-      "coverage": { "world": "4/17", "jp": "0/6", "daysSeen": 2 }
+     "label": "要点",
+     "text": "米上院は20日、中国向けを含む半導体の輸出規制を強める3法案を全会一致で可決した。法案には同盟国にも同様の規制を求める条項があり、オランダのASMLのような装置大手が大きな影響を受けると伝えられている。次の山場は下院の採決で、結果次第で日本の装置メーカーの中国向け事業にも波及しうる。"
     },
     {
-      "id": "intl-2026-12-22-s-20261221-07",
-      "stream": "intl",
-      "depth": "deep",
-      "section": "followup",
-      "headline": "ルーマニア、露の商船攻撃を非難 NATOが対ドローン配備",
-      "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "outlet": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "region": "overseas",
-      "category": null,
-      "score": 12,
-      "tier": "interest",
-      "pubDate": "2026-12-22T07:00:00+09:00",
-      "summary": null,
-      "body": [
-        {
-          "label": "経過",
-          "text": "22日時点の整理である。18日（金）、ルーマニアのドナウ川河口に近い海域で、商船3隻がドローンの攻撃を受けた。ダン大統領は19日、クリミアから放たれたロシアのドローンだと断定した。同日、ルーマニア軍のF-16が、領空に入ったドローン1機を撃墜した。\n\n前日の短信は、ここまでを伝えていた。その後の資料で新しいのは、NATO諸国の動きである。ストレーツ・タイムズ（ロイター配信）は21日、政府筋の話として、同盟国が対ドローン装備を送ったと伝えた。装備は1月に運用を始める予定だ。\n\n注目度は、21日の15から22日の12へ小さく下がった。"
-        },
-        {
-          "label": "各社の見え方",
-          "text": "BBCは、攻撃を欧州の対ロシア警戒の流れに置いた。EUのコスタ大統領は、ロシアのドローン攻撃を強く非難した。民間船の安全な航行をロシアが認めるべきだとも述べた。英仏独などの8か国の外相は、黒海の穀物輸送の海上停戦を求めた。ロシア外務省は、ウクライナへの軍事支援国は「中立を主張する権利を失った」と述べたという。\n\nBBCは、ルーマニアが名指しに踏み切った理由も書く。従来は直接の非難を避けてきたが、NATOの監視強化と破片の分析で、証拠がそろったという。被弾した船の多くは空荷だったとも書く。欧州で相次ぐ破壊工作やサイバー攻撃の例も並べ、広い文脈に置いた。\n\nアルジャジーラは、なぜ商船が狙われるのかを軸にした。IMOによれば、黒海とアゾフ海では7〜12月に170件超の攻撃があった。船員53人が死亡し、23人が行方不明だ。ホルムズ海峡周辺の150件、死者26人と比べている。\n\nブルガリアは名指しに慎重で、10月にロシア大使を呼びつつ、決定的な証拠はないと認めた。ロシア外務省がウクライナ側に責任があると主張したことも載せる。\n\nストレーツ・タイムズ（ロイター配信）は、NATOの対応を中心に据えた。装備は、電波妨害と迎撃の両方だ。政府筋は「同盟国から、ほかに必要なものを言えとの明確なメッセージがある」と述べた。フランスは10月末、哨戒機アトランティック2を基地に一時移した。以後、4〜5か国が同様の機を黒海地域に出した。\n\nCBS（AP配信）とユーロニュースは、経過に絞る。両社とも、ダン氏が飛行経路と過去の残骸の調べを根拠に挙げたと書く。CBSは、ロシアが欧州との緊張を高め、ウクライナ支援を弱めようとするのではとの懸念も書く。ユーロニュースは、ロシアが関与を繰り返し否定してきたと添える。"
-        },
-        {
-          "label": "論点ごとの比較",
-          "text": "食い違う点が3つある。1つ目は、被弾した船の船長である。BBCとアルジャジーラは、トルコ人の船長が行方不明のままだと書く。CBSは、船長の捜索を始めたが、乗組員は後に全員の所在が確認されたと書く。記事の更新時刻の差かどうかは、資料からは断定できない。\n\n2つ目は、攻撃の時間帯である。BBCは、朝に1回、午後に2回の計3波とする。アルジャジーラは、午後に1隻、夕方に2隻の2波とする。CBSは、金曜の夕方に3隻が被弾したとする。\n\n3つ目は、撃墜である。ユーロニュース、CBS、BBCは、土曜にF-16が1機を撃墜したと書く。ストレーツ・タイムズは、金曜に8機目が撃墜された可能性が高いとするが、映像の確認はない。これまでの撃墜は少なくとも7機だ。同じ機かどうかは、記事に書かれていない。\n\n被害の規模は、数字の基準が違う。BBCは地域で最近18隻が被弾したとする。アルジャジーラは10〜11月に十数隻とし、IMOの170件超を添える。この数字はアゾフ海を含み、攻撃した側は書かれていない。アルジャジーラの数字では、黒海の死者53人はホルムズの26人の約2倍になる。BBCが引く9月のIMO報告は、ホルムズの死者を24人とする。"
-        },
-        {
-          "label": "視点の差",
-          "text": "BBCは欧州の政治的な反応と、ロシアによる攻撃の連なりを前に出した。アルジャジーラは被害の規模と、ロシア・ウクライナ双方の主張を並べた。ストレーツ・タイムズ（ロイター配信）は、NATOの具体的な備えを書いた。\n\n差の一部は、書かれた日の違いで説明できる。CBSは20日の更新で、ロイター配信は21日の記事だ。装備の配備という次の段階に触れるのは、ロイター配信だけである。"
-        },
-        {
-          "label": "この先の分岐",
-          "text": "資料にある日程は1つである。同盟国が送った対ドローン装備は、1月に運用を始める予定だ。それまでは、ルーマニアは戦闘機による撃墜で対応することになる。\n\n分岐は2つある。1つは、海上の安全をめぐる交渉だ。EUは、ロシアが民間船の安全な航行を認めるべきだとする。8か国の外相は、黒海の穀物輸送の停戦を求めた。BBCによれば、クレムリンは海上停戦の呼びかけを以前に退けている。ロシアが応じれば、被弾は減りうる。応じなければ、被害は続く。\n\nもう1つは、ルーマニアの次の措置である。BBCによれば、同国は従来、ロシアの名指しを避けてきた。名指しに踏み切ったあとの対応は、資料に書かれていない。装備の運用が始まれば、撃墜の数が増えるかが目安になる。\n\nここは推測。ロシアは、軍事貨物の輸送を理由に、商船への攻撃の正当性を主張し続けそうだ。海上停戦の合意より先に、1月の装備配備が現場の状況を変えるだろう。"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "EUと8か国外相の反応、ロシア外務省の主張、ルーマニアが名指しに踏み切った理由を書く。攻撃は朝1回と午後2回の3波"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": "IMOは黒海とアゾフ海で170件超、死者53人と発言。ブルガリアは証拠なしと認めた。攻撃は午後1隻、夕方2隻"
-        },
-        {
-          "outlet": "Reuters",
-          "url": "https://www.straitstimes.com/world/europe/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount",
-          "date": "2026-12-22",
-          "access": "body",
-          "via": "The Straits Times",
-          "note": "政府筋の話で、対ドローン装備が1月に運用開始。撃墜は少なくとも7機で、8機目の可能性がある"
-        },
-        {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
-          "date": "2026-12-22",
-          "access": "body",
-          "via": null,
-          "note": "CBS/AP。ダン氏が飛行経路を根拠に挙げた。船長の捜索を始めたが、乗組員は後に全員の所在が確認されたと書く"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/21/video-shows-romanian-f-16s-shooting-down-drone-over-black-sea",
-          "date": "2026-12-22",
-          "access": "body",
-          "via": null,
-          "note": "19日にF-16がドローン1機を撃墜。ダン氏は飛行経路と過去の残骸の調べを根拠に挙げた"
-        }
-      ],
-      "continuity": {
-        "previousDate": "2026-12-21",
-        "previousScore": 15,
-        "note": "大統領の非難と撃墜の段階から、同盟国による対ドローン装備の配備へ進んだ"
-      },
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-sonnet-5-5",
-      "coverage": { "world": "4/17", "jp": "0/6", "daysSeen": 2 }
+     "label": "何が起きたか",
+     "text": "22日時点で、下院の採決結果を伝える資料はない。上院は20日（日曜）に3法案を可決した。BBCによれば全会一致である。下院は21日（月曜）に採決する予定だった。\n\n3法案の中身は次のとおりである。Chip Security Actは、輸出するチップの所在を確認する仕組みを設ける。認可を受けた輸出業者には、転用の疑いの報告も義務づける。AI Overwatch Actは、商務省の輸出判断に対する議会の監督を強める。MATCH Actは、米国の同盟国にも対中輸出で同様の規制を課す。従わない国は、米国製チップの輸入に支障が出うる。\n\n中国外務省は「断固たる措置をとる」と表明し、米国は国家安全保障の概念を拡大解釈していると非難した。シンガポール政府は、米国のチップ安全保障を守るため国内法の改正を検討している。同国はMegaspeedなど4社への調査も広げた。"
+    },
+    {
+     "label": "なぜ起きたか",
+     "text": "発端はエヌビディアを巡る醜聞である。ジェンスン・ファンCEOは、シンガポール企業Megaspeedの元トップ、アリス・ファン氏と不倫関係にあった。米情報当局は同氏を中国のスパイと疑っている。Megaspeedは、エヌビディアの先端チップを搭載した機器を数十億ドル分購入していた。\n\n商務省は11月23日、Megaspeedを取引制限の対象リスト（エンティティー・リスト）に加えた。上院銀行委員会は、ルトニック商務長官に対応の遅れを追及した。長官は、エヌビディアが2025年に自社の販売禁止リストへ載せており、実質的に同じだと反論した。\n\nファン氏は議会で、チップが中国へ密輸されている可能性を認めた。一方で、Megaspeedから中国への移転の証拠は見つかっていないと述べた。この問題で規制強化の声が与野党に広がった。トランプ大統領はファン氏とエヌビディアを擁護しており、議会とは逆の立場にある。"
+    },
+    {
+     "label": "何が変わるか",
+     "text": "短期では、下院の採決が分かれ目になる。議会の会期はクリスマス前の今週で終わる。下院で可決されなければ、1月上旬に新議員が就任した後、上院からやり直しになる。可決された場合の大統領の対応は、資料にない。\n\n中期では、チップの流通管理が輸出の条件になる。追跡機構が義務化されれば、設計は米国、製造は台湾、供給網は韓国などに広がるエヌビディアの事業全体に影響する。同社はすでに、海外の運用者にシステムを所有させず、設置場所を監視する方式へ移ると表明している。同盟国への適用は、規制の網を米国の外へ広げる。元商務次官補のケンドラー氏は、中国の報復が同盟国にも及びうると指摘した。"
+    },
+    {
+     "label": "日本への影響",
+     "text": "資料に日本への言及はない。\n\nここは推測。経路の一つは輸出規制である。MATCH Actが成立すれば、オランダと同様に日本にも対中輸出規制の同調を迫る圧力が強まりうる。日本の装置メーカーの中国向け販売が制約を受ける可能性がある。もう一つはサプライチェーンである。中国がレアアースの輸出規制を再び強めれば、日本の電子部品や自動車の生産にも響きうる。"
+    },
+    {
+     "label": "次の注目点",
+     "text": "最初の注目点は下院の採決結果である。21日の採決は結果が不透明と伝えられていた。可決なら法案は大統領へ送られ、署名するか拒否するかが焦点になる。否決や未採決なら、新議会が始まる1月上旬以降に上院からやり直しになる。\n\n次は中国の対抗措置である。中国は昨年、米国向けのレアアース輸出を禁じた。この措置は米中協議を受けて停止されたが、2027年1月10日に期限を迎える。\n\nここは推測。法案が成立すれば、中国はこの期限を交渉材料に使うおそれがある。"
     }
-  ],
-  "essays": [],
-  "productionNote": {
-    "reachedOutlets": [
-      "BBC",
-      "NPR",
-      "Euronews",
-      "The Straits Times（Reuters配信）",
-      "Al Jazeera",
-      "CBS News（AP配信）"
-    ],
-    "unreachedOutlets": ["New York Times", "Sky News", "France 24", "South China Morning Post", "Financial Times", "Associated Press"],
-    "excluded": [
-      {
-        "topic": "クリミア橋にウクライナが攻撃、交通遮断",
-        "reason": "同じ日にロシア・ウクライナ戦争の資料が2件ある。ルーマニアの話題の方が材料が厚く、記事間の食い違いも多いため、そちらだけを書いた。クリミア橋は、本文を読めた5媒体の記述が概ね揃っている"
-      }
-    ],
-    "counts": { "deep": 2, "brief": 0, "essays": 0, "chars": 4500 },
-    "text": "本日の資料は3件で、2件を書いた。ヒズボラの話題は独立した本文が4媒体（BBC、NPR、ユーロニュース、ロイター配信のストレーツ・タイムズ）。NPRの本文はAPの写真提供の表記があるが、通信社の署名は検出されず、独立した1媒体として数えた。ルーマニアの話題は独立した本文が5媒体（BBC、アルジャジーラ、ロイター配信のストレーツ・タイムズ、CBS、ユーロニュース）。前日（12/21）の短信と比べ、差分を経過の冒頭に置いた。"
+   ],
+   "watch": [
+    {
+     "date": "2027-01-10",
+     "what": "中国のレアアース禁輸停止の期限",
+     "ifThen": "延長なら緊張は緩和、失効なら報復再燃の恐れ"
+    }
+   ],
+   "japanLink": "indirect",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22",
+     "access": "body",
+     "via": null,
+     "note": "China vows measures against US laws to restrict AI chip exports"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+     "date": "2026-12-22",
+     "access": "body",
+     "via": null,
+     "note": "US Senate passes AI chip export control bill in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+     "date": "2026-12-21",
+     "access": "excerpt",
+     "via": null,
+     "note": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+     "date": "2026-12-21",
+     "access": "body",
+     "via": null,
+     "note": "US Senate passes chip export restrictions in wake of Nvidia scandal"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+     "date": "2026-12-22",
+     "access": "headline",
+     "via": null,
+     "note": "US House to vote on sweeping chips export-control legislation - Reuters"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+     "date": "2026-12-21",
+     "access": "headline",
+     "via": null,
+     "note": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - AP News"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+     "date": "2026-12-21",
+     "access": "headline",
+     "via": null,
+     "note": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-21",
+    "previousScore": null,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/15",
+    "jp": "0/6",
+    "daysSeen": 2
+   },
+   "selection": {
+    "reason": "通商規制の制度変更（基準1）。日本の半導体装置株が下落し、中国は対抗策を表明。下院採決が次の判断点",
+    "angle": "米AI半導体輸出規制の強化は、日本の半導体装置メーカーと中国事業にどう効くか"
+   },
+   "lint": [],
+   "productionNote": "資料に日本・日本企業への言及はなく、選定理由にある日本の装置株下落も資料で確認できないため書いていない。日本への影響は経路の推測のみ。下院の21日採決の結果は資料になく、22日時点で未確認と明記した。下院採決日（21日）は過ぎているため watch には入れていない。France 24は本文が取得できず、動画の紹介文のみ使用。報道の割れ方は事実の食い違いが乏しいため置かなかった。"
   }
+ ],
+ "productionNote": {
+  "counts": {
+   "deep": 1,
+   "brief": 0
+  },
+  "text": "米上院、半導体輸出規制3法案を可決　下院の採決へ：本文 3媒体。資料に日本・日本企業への言及はなく、選定理由にある日本の装置株下落も資料で確認できないため書いていない。日本への影響は経路の推測のみ。下院の21日採決の結果は資料になく、22日時点で未確認と明記した。下院採決日（21日）は過ぎているため watch には入れていない。France 24は本文が取得できず、動画の紹介文のみ使用。報道の割れ方は事実の食い違いが乏しいため置かなかった。"
+ }
 }
