@@ -104,7 +104,8 @@ export const STREAMS = [
   // 一面は他の系統と米国マーケットから組み立てる（自分のファイルを持たない。2026-12-04 新設）
   { id: 'front',    title: '一面',       virtual: true },
   { id: 'domestic', title: '国内深掘り', file: 'domestic.json', archiveOnly: true },
-  { id: 'intl',     title: '国際深掘り', file: 'intl.json' },
+  // v5（2026-12-22）：国際深掘りを「解説」に改めた。短信と同じタブ（id とファイル名は intl のまま）
+  { id: 'intl',     title: '解説・短信', file: 'intl.json' },
   // AI日報は 2026-12-04 に10本へ絞り、画面の名前を「テック」にした（id とファイル名は ai のまま）
   { id: 'ai',       title: 'テック',     file: 'ai.json' },
 ];

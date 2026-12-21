@@ -60,7 +60,7 @@ const schema = {
 
 function dossierText(d) {
   const src = d.sources.map((s, i) => [
-    `### 資料${i + 1}：${s.outlet}（access: ${s.access}${s.wire ? `／通信社 ${s.wire} の配信` : ''}${s.via ? `／${s.via} 経由` : ''}）`,
+    `### 資料${i + 1}：${s.outlet}（access: ${s.access}${s.wire ? `／通信社 ${s.wire} の配信` : ''}${s.via ? `／${s.via} 経由` : ''}${s.japanDesk ? '／日本を英語で報じる媒体。日本への影響の手がかり' : ''}）`,
     `日付：${s.date}　見出し：${s.headline}`,
     s.text ? s.text : '（見出しのみ）',
   ].join('\n')).join('\n\n');

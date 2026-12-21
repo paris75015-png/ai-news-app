@@ -107,9 +107,11 @@ for (const r of picked) {
   const taken = new Set(sources.map(x => x.outlet));
   for (const d of Object.keys(s.days).sort().reverse()) {
     for (const o of s.days[d].outlets) {
-      if (o.region !== 'world' || taken.has(o.name)) continue;
+      // v5：日本を英語で報じる媒体（jpen）の見出しも渡す。解説の「日本への影響」の手がかりにするため
+      //     （12/22 の試験で The Japan Times「Japan chip-gear stocks fall…」が資料から落ち、解説が「日本への言及はない」と書いた）
+      if ((o.region !== 'world' && o.region !== 'jpen') || taken.has(o.name)) continue;
       taken.add(o.name);
-      headlineOnly.push({ outlet: o.name, date: d, url: o.url, headline: o.title, access: 'headline' });
+      headlineOnly.push({ outlet: o.name, date: d, url: o.url, headline: o.title, access: 'headline', ...(o.region === 'jpen' ? { japanDesk: true } : {}) });
     }
   }
 

@@ -142,21 +142,26 @@ function featureCard(market, article, techArticles) {
     </article>`;
 }
 
-function intlList(edition) {
-  const deep = (edition?.articles || []).filter((a) => a.depth === 'deep');
+function intlList(edition, below = '') {
   const briefs = (edition?.articles || []).filter((a) => a.depth !== 'deep');
+  // 解説を書かなかった日は intl.json が前回分のまま残る。短信と日付が違う解説は出さない（v5）
+  const briefDate = briefs[0]?.id?.match(/\d{4}-\d\d-\d\d/)?.[0];
+  const deep = (edition?.articles || []).filter((a) => a.depth === 'deep' && (!briefDate || !/\d{4}-\d\d-\d\d/.test(a.id) || a.id.includes(briefDate)));
   const deepHtml = deep.map((a) => `
     <a class="front-intl-item open-modal-btn" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">
       <span class="front-intl-title">${escapeHtml(a.headline)}</span>
       <span class="front-intl-lead">${escapeHtml(splitParagraphs(a.body?.[0]?.text || '')[0]?.split('。')[0] || '')}${a.body ? '。' : ''}</span>
-    </a>`).join('') || '<p class="front-note">本日は深掘りの資料がありませんでした。</p>';
+    </a>`).join('') || '<p class="front-note">本日の解説はありません（選ぶに値する話題がないか、資料が足りなかった日）。</p>';
   const briefHtml = briefs.slice(0, 12).map((a) => `
     <a class="front-brief-item open-modal-btn" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">${escapeHtml(a.headline)}${a.why ? `<span class="front-brief-why">${escapeHtml(a.why)}</span>` : ''}</a>`).join('');
   return `
     <div class="front-row">
-      <section class="front-intl" aria-label="国際深掘り">
-        <h2 class="front-kicker ruled">${deep.some((a) => a.section === 'kaisetsu') ? '解説　何が起き、日本にどう効くか' : '国際深掘り　各社の見え方の違い'}</h2>${deepHtml}
-      </section>
+      <div class="front-left">
+        <section class="front-intl" aria-label="解説">
+          <h2 class="front-kicker ruled">${deep.some((a) => a.section !== 'kaisetsu') ? '国際深掘り　各社の見え方の違い' : '解説　何が起き、日本にどう効くか'}</h2>${deepHtml}
+        </section>
+        ${below}
+      </div>
       <section class="front-briefs" aria-label="世界の短信">
         <h2 class="front-kicker ruled">世界の短信</h2>${briefHtml || '<p class="front-note">—</p>'}
       </section>
@@ -229,8 +234,7 @@ export function renderFront(state) {
       ${topThree(state.v5?.front)}
       ${marketBand(market)}
       ${market ? `<div class="front-row">${featureCard(market, feature, state.editions.ai?.articles || [])}${sectorGrid(market)}</div>` : ''}
-      ${intlList(state.editions.intl)}
-      ${watchList(state.v5?.watchlist)}
+      ${intlList(state.editions.intl, watchList(state.v5?.watchlist))}
       ${techList(state.editions.ai)}
       <footer class="front-footer">
         <span>相場の数値は取得元（${escapeHtml(market?.groups?.[0]?.items?.[0]?.source || 'Yahoo Finance')}）の終値をそのまま表示（AI は数値を書かない）</span>
