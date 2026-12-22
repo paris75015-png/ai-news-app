@@ -6,23 +6,23 @@
 import { escapeHtml, formatEditionDate } from '../utils.js';
 
 export function renderFilterBar(state) {
+  // 2026-12-22：制作記録はページの末尾へ。検索は一面では出さない（一面は全体を見渡す場所）
+  const search = state.currentStream === 'front' && !state.isBookmarkMode ? '' : `
+      <div class="search-wrapper">
+        <i data-lucide="search" class="search-icon"></i>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="キーワードで探す"
+          enterkeyhint="search"
+          value="${escapeHtml(state.searchQuery)}"
+        />
+      </div>`;
   return `
     <div class="filter-bar">
       ${renderDateNav(state)}
-      <button id="production-note-btn" class="action-btn btn-ghost" title="この紙面がどう作られたかの記録">
-        <i data-lucide="clipboard-list"></i>
-        <span>制作記録</span>
-      </button>
-      <div class="search-wrapper">
-        <i data-lucide="search" class="search-icon" style="width:16px;height:16px;"></i>
-        <input
-          type="text"
-          id="search-input"
-          class="search-input"
-          placeholder="キーワードで検索..."
-          value="${escapeHtml(state.searchQuery)}"
-        />
-      </div>
+      ${search}
     </div>
   `;
 }
@@ -43,11 +43,11 @@ function renderDateNav(state) {
   return `
     <div class="date-nav">
       <button class="date-btn" data-date="${older || ''}" ${older ? '' : 'disabled'} aria-label="前の日">
-        <i data-lucide="chevron-left" style="width:16px;height:16px;"></i>
+        <i data-lucide="chevron-left"></i>
       </button>
       <span class="date-label">${current ? escapeHtml(formatEditionDate(current)) : '—'}${isLatest ? '' : ' <span class="date-past">過去</span>'}</span>
       <button class="date-btn" data-date="${newer || ''}" ${newer ? '' : 'disabled'} aria-label="次の日">
-        <i data-lucide="chevron-right" style="width:16px;height:16px;"></i>
+        <i data-lucide="chevron-right"></i>
       </button>
       ${isLatest ? '' : '<button class="date-btn date-latest" data-date="latest">最新へ</button>'}
     </div>

@@ -1,6 +1,6 @@
 import {
-  createIcons, AlertTriangle, Bookmark, ChevronLeft, ChevronRight, ClipboardList,
-  ExternalLink, Inbox, Newspaper, RotateCw, Search, X
+  createIcons, AlertTriangle, ArrowLeft, Bookmark, ChevronLeft, ChevronRight, ClipboardList,
+  Cpu, ExternalLink, Globe, Inbox, Landmark, Newspaper, RotateCw, Search, X
 } from 'lucide';
 import { NewsFetcherService } from './services/newsFetcher.js';
 import { StorageService } from './services/storage.js';
@@ -15,8 +15,8 @@ import { escapeHtml, splitParagraphs } from './utils.js';
 
 // 使用するアイコンだけを読み込む（全アイコンを含めるとバンドルが大きくなるため）
 const icons = {
-  AlertTriangle, Bookmark, ChevronLeft, ChevronRight, ClipboardList,
-  ExternalLink, Inbox, Newspaper, RotateCw, Search, X,
+  AlertTriangle, ArrowLeft, Bookmark, ChevronLeft, ChevronRight, ClipboardList,
+  Cpu, ExternalLink, Globe, Inbox, Landmark, Newspaper, RotateCw, Search, X,
 };
 
 const LAST_STREAM_KEY = 'lastStream';
@@ -151,7 +151,8 @@ function renderGroup(label, items, id = 'spare') {
   if (items.length === 0) return '';
   const sorted = [...items].sort((a, b) => (b.score ?? 0) - (a.score ?? 0));
   const cards = sorted
-    .map(a => renderNewsCard(a, StorageService.isBookmarked(a.id), labelOf(a)))
+    // 節の見出しの下では、カードごとに同じ節の名前を繰り返さない（保存・検索の一覧では出す）
+    .map(a => renderNewsCard(a, StorageService.isBookmarked(a.id), (state.isBookmarkMode || state.searchQuery.trim()) ? labelOf(a) : ''))
     .join('');
   return `
     <section class="tier-section">
@@ -215,6 +216,9 @@ function renderApp() {
     <main class="app-container">
       ${renderFilterBar(state)}
       ${contentHtml}
+      <div class="page-end">
+        <button id="production-note-btn" class="text-btn"><i data-lucide="clipboard-list"></i>この紙面の制作記録</button>
+      </div>
     </main>
   `;
 
@@ -286,7 +290,7 @@ function attachEventListeners() {
   document.querySelectorAll('.stream-pill').forEach(pill => {
     pill.addEventListener('click', (e) => {
       const id = e.currentTarget.getAttribute('data-stream');
-      if (id === state.currentStream) return;
+      if (id === state.currentStream && !state.isBookmarkMode) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
       state.currentStream = id;
       state.currentSection = 'all';
       state.currentDepth = 'all';
@@ -358,6 +362,7 @@ function attachEventListeners() {
     state.isBookmarkMode = !state.isBookmarkMode;
     filterArticles();
     renderApp();
+    window.scrollTo({ top: 0 });
   });
 
   document.getElementById('logo-btn')?.addEventListener('click', (e) => {

@@ -21,8 +21,8 @@ export function renderNewsCard(article, isBookmarked, sectionLabel) {
   return `
     <article class="news-card ${size} ${deep ? 'card-deep' : 'card-brief'} ${showLead && leadText ? 'has-lead' : ''} open-modal-btn" data-article-id="${id}" tabindex="0" role="button">
       <div class="card-meta">
-        ${deep ? '<span class="depth-badge">深掘り</span>' : ''}
-        ${sectionLabel ? `<span class="card-category">${escapeHtml(sectionLabel)}</span>` : ''}
+        ${deep ? `<span class="depth-badge">${article.section === 'kaisetsu' ? '解説' : '深掘り'}</span>` : ''}
+        ${sectionLabel && !(article.section === 'kaisetsu' && sectionLabel === '解説') ? `<span class="card-category">${escapeHtml(sectionLabel)}</span>` : ''}
         <span class="card-source">${escapeHtml(article.outlet)} ・ ${formatDate(article.pubDate)}</span>
       </div>
 

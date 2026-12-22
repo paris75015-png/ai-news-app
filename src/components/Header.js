@@ -1,7 +1,7 @@
 /**
  * Header Component
- * 画面上部に固定表示される。系統のタブ（国内深掘り／国際深掘り／AI日報）と、
- * その中の絞り込みタブをここに置き、スクロールしても常に切り替えられるようにする。
+ * 上は題字と日付の細い帯（＋絞り込みのタブ）、系統の切り替えは画面下のタブバー。
+ * 2026-12-22：スマホ（9割）に合わせて刷新。親指の届く下端にタブを置く。
  */
 
 import { escapeHtml } from '../utils.js';
@@ -19,51 +19,44 @@ export function renderHeader(state) {
   const title = front ? '毎朝のニュース' : (STREAMS.find(s => s.id === state.currentStream)?.title || 'ニュース');
   const usLine = front && state.market?.asOf ? `米国 ${state.market.asOf.slice(5).replace('-', '/').replace(/^0/, '')}引けまで・` : '';
 
+  const day = shownDate ? new Date(`${shownDate}T12:00:00+09:00`) : null;
+  const dayLabel = day ? `${day.getMonth() + 1}月${day.getDate()}日（${'日月火水木金土'[day.getDay()]}）` : '';
+
+  // 2026-12-22 スマホ向けに刷新：上は題字と日付だけの細い帯。系統の切り替えは画面下のタブバー（親指の届く位置）へ移した
   return `
     <header class="app-header">
-      <div class="header-content">
+      <div class="masthead">
         <a href="#" class="logo-group" id="logo-btn">
-          <div class="logo-icon-wrapper">
-            <i data-lucide="newspaper"></i>
-          </div>
-          <div class="logo-text-group">
-            <span class="logo-title">${escapeHtml(title)}</span>
-            <span class="logo-subtitle">${escapeHtml(usLine)}${stale ? `<span style="color:#f59e0b">${escapeHtml(stale.slice(5).replace('-', '/'))} の紙面（本日分は未更新）</span>` : updated ? `${updated} 更新` : '平日更新'}</span>
-          </div>
+          <span class="logo-title">${escapeHtml(title)}</span>
+          <span class="logo-subtitle">${stale ? `<span class="stale">${escapeHtml(stale.slice(5).replace('-', '/'))} の紙面（本日分は未更新）</span>` : updated ? `${escapeHtml(usLine)}${updated} 更新` : escapeHtml(dayLabel)}</span>
         </a>
-
-        <div class="header-actions">
-          <button id="bookmarks-toggle-btn" class="action-btn ${state.isBookmarkMode ? 'btn-amber' : 'btn-ghost'}">
-            <i data-lucide="bookmark"></i>
-            <span>保存（${state.bookmarks.length}）</span>
-          </button>
-
-          <button id="refresh-btn" class="action-btn btn-primary" aria-label="再読み込み">
-            <i data-lucide="rotate-cw"></i>
-          </button>
-        </div>
+        <button id="refresh-btn" class="icon-btn header-refresh" aria-label="再読み込み">
+          <i data-lucide="rotate-cw"></i>
+        </button>
       </div>
-      <nav class="stream-nav" aria-label="系統">${renderStreamTabs(state)}</nav>
       ${state.isBookmarkMode || front ? '' : `<nav class="category-nav" aria-label="絞り込み">${renderSectionTabs(state)}</nav>`}
     </header>
+    <nav class="tabbar" aria-label="系統">${renderStreamTabs(state)}
+      <button id="bookmarks-toggle-btn" class="tab ${state.isBookmarkMode ? 'active' : ''}" aria-label="保存した記事">
+        <i data-lucide="bookmark"></i><span class="tab-label">保存${state.bookmarks.length ? `<span class="tab-badge">${state.bookmarks.length}</span>` : ''}</span>
+      </button>
+    </nav>
   `;
 }
 
-/** 系統のタブ。3系統はスコアの尺度が違うため、必ずどれか1つだけを表示する */
+const TAB_ICONS = { front: 'newspaper', intl: 'globe', ai: 'cpu', domestic: 'landmark' };
+
+/** 系統のタブ（画面下のタブバー）。3系統はスコアの尺度が違うため、必ずどれか1つだけを表示する */
 function renderStreamTabs(state) {
-  return `<div class="stream-tabs">${STREAMS.filter(s => !s.archiveOnly || state.editions[s.id]).map(s => {
-    if (s.virtual) {
-      return `<button class="stream-pill ${state.currentStream === s.id ? 'active' : ''}" data-stream="${escapeHtml(s.id)}">${escapeHtml(s.title)}</button>`;
-    }
-    const n = state.editions[s.id]?.articles.length ?? 0;
-    const missing = state.editions[s.id] == null;
+  return STREAMS.filter(s => !s.archiveOnly || state.editions[s.id]).map(s => {
+    const active = state.currentStream === s.id && !state.isBookmarkMode;
+    const missing = !s.virtual && state.editions[s.id] == null;
     return `
-      <button class="stream-pill ${state.currentStream === s.id ? 'active' : ''} ${missing ? 'missing' : ''}"
-              data-stream="${escapeHtml(s.id)}"
+      <button class="tab stream-pill ${active ? 'active' : ''} ${missing ? 'missing' : ''}" data-stream="${escapeHtml(s.id)}"
               ${missing ? 'title="本日分はまだありません"' : ''}>
-        ${escapeHtml(s.title)}<span class="cat-count">${missing ? '—' : n}</span>
+        <i data-lucide="${TAB_ICONS[s.id] || 'circle'}"></i><span class="tab-label">${escapeHtml(s.title)}</span>
       </button>`;
-  }).join('')}</div>`;
+  }).join('');
 }
 
 /** セクションのタブと、深掘り／短信の切り替え */
@@ -78,7 +71,8 @@ function renderSectionTabs(state) {
     </button>`).join('');
 
   // AI日報は全件が短信なので、深掘り／短信の切り替えは出さない
-  const hasDeep = list.some(a => a.depth === 'deep');
+  // v5 の解説はセクション（解説／短信）で分かれているので、深掘り／短信の切り替えは重ねて出さない
+  const hasDeep = list.some(a => a.depth === 'deep') && !list.some(a => a.section === 'kaisetsu');
   const depth = !hasDeep ? '' : `
     <div class="depth-toggle">
       ${DEPTHS.map(d => {

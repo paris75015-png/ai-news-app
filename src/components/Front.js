@@ -57,26 +57,26 @@ function marketBand(market) {
     </section>`;
 }
 
-/** 業種の色。青＝上昇、橙＝下落。濃さは普段の値動きの何倍か（z） */
-function heatColor(s) {
-  const z = Math.max(-3, Math.min(3, s.z ?? 0));
-  const k = Math.min(1, Math.abs(z) / 2.5);
-  if (Math.abs(z) < 0.2) return '#1C2433';
-  const mix = (a, b) => Math.round(a + (b - a) * k);
-  return z > 0 ? `rgb(${mix(28, 31)},${mix(42, 95)},${mix(62, 160)})` : `rgb(${mix(40, 122)},${mix(36, 64)},${mix(40, 24)})`;
+/** 業種の濃淡（2026-12-22 明るい地に合わせ、色面ではなく左の色帯の濃さで示す）。普段の値動きの何倍か（z）で3段階 */
+function heatClass(s) {
+  if (s.error || typeof s.pct !== 'number') return '';
+  const z = Math.abs(s.z ?? 0);
+  if (z < 0.2 || s.pct === 0) return '';
+  const lv = z >= 1.5 ? 3 : z >= 0.7 ? 2 : 1;
+  return `${s.pct > 0 ? 'up' : 'down'}-${lv}`;
 }
 
 function sectorGrid(market) {
   const featured = market.feature?.sym;
   const cells = market.sectors.map((s) => `
-    <div class="sector-cell ${s.defensive ? 'defensive' : ''} ${s.sym === featured ? 'featured' : ''}" style="background:${s.error ? '#1C2433' : heatColor(s)}" title="${escapeHtml(s.error ? '取得できず' : `普段の動きの ${Math.abs(s.z ?? 0)} 倍`)}">
+    <div class="sector-cell ${heatClass(s)} ${s.defensive ? 'defensive' : ''} ${s.sym === featured ? 'featured' : ''}" title="${escapeHtml(s.error ? '取得できず' : `普段の動きの ${Math.abs(s.z ?? 0)} 倍`)}">
       <span>${escapeHtml(s.name)}</span><span class="mono">${s.error ? '—' : escapeHtml(fmtPct(s.pct))}</span>
     </div>`).join('');
   return `
     <aside class="front-sectors" aria-label="業種別の騰落">
       <h2 class="front-kicker">業種別の騰落（S&amp;P 500 の11業種）</h2>
       <div class="sector-grid">${cells}</div>
-      <p class="front-note">青＝上昇　橙＝下落　色の濃さ＝普段の値動きに比べた大きさ<br>点線の枠＝ディフェンシブ。大きく動いた日か、静かな日にだけ特集する</p>
+      <p class="front-note">青＝上昇　橙＝下落　左の帯の濃さ＝普段の値動きに比べた大きさ。点線の枠＝ディフェンシブ（大きく動いた日か、静かな日にだけ特集する）</p>
     </aside>`;
 }
 

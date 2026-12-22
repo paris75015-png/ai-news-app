@@ -23,14 +23,14 @@ export function renderArticleModal(article, isBookmarked, sectionLabel) {
     <div class="modal-backdrop active" id="article-modal">
       <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-topbar">
-          <div class="card-meta">
-            ${article.depth === 'deep' ? '<span class="depth-badge">深掘り</span>' : ''}
-            ${tierLabel ? `<span class="tier-label tier-label-${article.tier}">${tierLabel}</span>` : ''}
-            ${sectionLabel ? `<span class="card-category">${escapeHtml(sectionLabel)}</span>` : ''}
-          </div>
-          <button class="modal-close-btn" id="close-modal-btn" aria-label="閉じる">
-            <i data-lucide="x" style="width:20px;height:20px;"></i>
+          <button class="modal-close-btn" id="close-modal-btn" aria-label="戻る">
+            <i data-lucide="arrow-left"></i><span>戻る</span>
           </button>
+          <div class="card-meta">
+            ${article.depth === 'deep' ? `<span class="depth-badge">${article.section === 'kaisetsu' ? '解説' : '深掘り'}</span>` : ''}
+            ${tierLabel ? `<span class="tier-label tier-label-${article.tier}">${tierLabel}</span>` : ''}
+            ${sectionLabel && !(article.section === 'kaisetsu' && sectionLabel === '解説') ? `<span class="card-category">${escapeHtml(sectionLabel)}</span>` : ''}
+          </div>
         </div>
 
         <div class="modal-body">
