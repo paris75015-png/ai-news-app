@@ -1,0 +1,2604 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-24T21:27:56.731Z",
+ "measured": {
+  "world": 17,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261215-02",
+   "title": "露・ウクライナ、クリスマス停戦 違反主張も維持",
+   "firstSeen": "2026-12-15",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-15": 20,
+    "2026-12-18": 6,
+    "2026-12-22": 7,
+    "2026-12-23": 12,
+    "2026-12-25": 50
+   },
+   "peak": 50,
+   "worldScore": 50,
+   "worldCoverage": "14/17",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": 28,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+     "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+     "desc": "Zelenskyy and EU call for short pauses to become long-term peace.",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+     "desc": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "desc": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "desc": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+     "desc": "Ukraine and Russia have agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January.",
+     "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "desc": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
+     "desc": "A two-day ceasefire between Russia and Ukraine has begun, with both sides warning they would \"respond\" if the other side violated the terms.",
+     "url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.74,
+     "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+     "desc": "Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.",
+     "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine and Russia accuse each other of violating holiday truce",
+     "desc": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "desc": "Ukrainian President Volodymyr Zelensky said a number of civilians had died in Russian attacks on the front line.",
+     "url": "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+     "desc": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
+     "desc": "Russia and Ukraine accuse each other of violating Christmas ceasefire AP News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia and Ukraine largely observe holiday ceasefire - Financial Times",
+     "desc": "Russia and Ukraine largely observe holiday ceasefire Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONmphMFloYlRkRkU5R0w2ekloWWJkeGg3UkxsZHQzZk9HekR2eDBxS1AxTWtZOWxoNEtPTUxVRWZCSGQyd3p0bk1JNW5CUW13ZVBYRUoxVFd6RFl1Y2dHTzNMdzdROGIxMFpIMUx5ZGpyd19QZ0hUdzduSlBWMzJwNDRjOHM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ロシア国防省は、ウクライナが停戦に違反したと主張した",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122401008&g=flash&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.82,
+     "title": "停戦中のイブ、平和祈る ロシア大統領「おおむね順守」(共同通信)",
+     "desc": "【キーウ共同】ロシアによる侵攻を受けるウクライナは24日、クリスマスイブを迎え、首都キーウの修道院では市民が平和を祈る姿が見られた。一時停戦期間に入って間もなく双方が停戦違反を主張したが、ロシアのプー",
+     "url": "https://news.yahoo.co.jp/articles/961371113726a8f18cacd4f291624c63694c07a8?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-03",
+   "title": "パキスタン葬儀で自爆攻撃、27人死亡",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 30
+   },
+   "peak": 30,
+   "worldScore": 30,
+   "worldCoverage": "8/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 22,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.94,
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "desc": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+     "desc": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "desc": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.",
+     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "desc": "Mourners had gathered for funeral prayers for a mediator at a local peace committee when a suicide bomber detonated his explosive vest among mourners.",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.84,
+     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "desc": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+     "desc": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of the deadliest attacks in the country in recent years, police and rescue officials said. The bombing took place in the village of Qambar Khel in Khyber Pakhtunkhwa province, which borders Afghanistan, said Bilal Faizi, a spokesman for Pakistan’s emergency services. He said that the death toll was...",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
+     "desc": "At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.",
+     "url": "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+     "desc": "Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "パキスタン 葬儀で爆発 27人死亡 30人以上けが タリバン支持勢力による報復か(テレビ朝日系（ANN）)",
+     "desc": "パキスタンの葬儀会場で爆発があり、少なくとも27人が死亡、30人以上がけがをしています。 地元メディアによりますと、24日、アフガニスタンと接するパキスタン北西部のカイバル・パクトゥンクワ州で葬儀の集",
+     "url": "https://news.yahoo.co.jp/articles/a17e0d040cf196ab7adbfe06674a672c2d4fa9b3?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-04",
+   "title": "オランダ、Meta製スマートグラスの販売禁止",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 25
+   },
+   "peak": 25,
+   "worldScore": 25,
+   "worldCoverage": "8/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 25,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "desc": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+     "desc": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert ‌filming. Though limited in scope to the Netherlands, the interim ruling represents one of the world’s most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta and its rivals as they...",
+     "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.45,
+     "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
+     "desc": "A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.",
+     "url": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+     "desc": "The court said the glasses’ discreet design made it easier to film people without their knowledge.",
+     "url": "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+     "desc": "Meta ordered to halt sales of smart glasses in the Netherlands Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns - AP News",
+     "desc": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns AP News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns - Bloomberg.com",
+     "desc": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-05",
+   "title": "SpaceX、ウクライナでStarlinkの速度を制限",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 20
+   },
+   "peak": 20,
+   "worldScore": 20,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 20,
+   "jpenCoverage": "1/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.97,
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+     "desc": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "desc": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.",
+     "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+     "desc": "Elon Musk&#039;s company&#039;s statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - AP News",
+     "desc": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use AP News",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "SpaceX confirms it slowed satellite communication system in Ukraine - Financial Times",
+     "desc": "SpaceX confirms it slowed satellite communication system in Ukraine Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ2tibnJPU241a0tLcVpsdDR6R09UcXpGbnVUUXVRNDlXbEJUQ3ZVbmlfRmtGN2toUEFvcWJsQkJBdHRkSElFQ3gwMFVPRFljX1duUklXcHpLTTlWNUNOUzZ3NGJfdFQ3TU1VdE1KZDZBRklHYnhYaXU2X3Z2dS1IcGVPbGk?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use - The Japan Times",
+     "desc": "SpaceX acknowledges throttling Starlink over Ukrainian drone use The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVBMQ0E0aUNNeEhEbGNuOVNTU1FEZ2VrVkhnbzVXREx1Zm96ZFpTS1VLcjZhX0Y5c1NUZGFFUmItZXdId0h0YkJQX2tHOWhsbnpZUkZuOE1CNDlfTGk4cUNqX0RkRklCTkRCQjlkVlRxLXBCTFBNc3dteVF5Vlo1TXhNYUk4cjI1NWMzNg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-01",
+   "title": "米中、貿易休戦を6カ月延長",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 19
+   },
+   "peak": 19,
+   "worldScore": 19,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 19,
+   "jpenCoverage": "2/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.73,
+     "title": "US and China agree to extend trade truce by six months",
+     "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "desc": "Washington and Beijing have agreed to extend their trade truce by six months, offering temporary stability to global markets even as proposed US semiconductor restrictions draw opposition from China and American allies.",
+     "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.53,
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "desc": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+     "desc": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growing frustrations over a lack of progress on key outcomes from both sides and an erosion of trust among leading negotiators, multiple sources said. During the discussions, China expressed little interest...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - AP News",
+     "desc": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law AP News",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China Extends US Trade Truce, Delaying Showdown Over Chips - Bloomberg.com",
+     "desc": "China Extends US Trade Truce, Delaying Showdown Over Chips Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "US and China extend trade truce by 6 months to July 10 - Nikkei Asia",
+     "desc": "US and China extend trade truce by 6 months to July 10 Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0Rhb2Z4TloxVk56UUtGSG1Ialk0VDdLMmcyUWdzMkF6TE83dEZ0RDhIVGMwUFJNT2NWUVpEYlZpblBlampBQzlQTS1TSTZycHI4R1hKUkJ2c3RVRUQySEdMYzNKMnBVWW1BSE1qcl9xejhELWhuZjRab2Z6bmVrZFR6QzNJMXI0S0x3eHdWMTlobTdYYjY2VUJ4ZTFWamVZVE5BT0V6QkhHeGRPMm1FZkNJMTJKcWNSRlJWLWFqZGY2RndKakRQWA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "U.S. and China agree to extend trade truce by another six months - The Japan Times",
+     "desc": "U.S. and China agree to extend trade truce by another six months The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHNfd1k1RHdmY0FPc0RYMEVrT3VzR1YxUEh0N2d3V2JjUm5SX2c4OVh1Z2hRaFZ1UW1lMGhjSGp5T1owOHVoclRyWUl4VnVmbFp6d0pMWkczOEVHQnI2Uk9WdmNadDViVmVCVEZKLTlQMGU2WDdkZXJSbFVVYzRSOFp3cUVBZVFN?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-21",
+   "title": "米各地で嵐、25万戸停電 休暇移動も混乱",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 18
+   },
+   "peak": 18,
+   "worldScore": 18,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 18,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "desc": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+     "desc": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "desc": "A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm’s shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Wretched weather in US prompts holiday travel chaos",
+     "desc": "Heavy rain and wind prompted Christmas Eve flight disruptions in New York and elsewhere.",
+     "url": "https://www.straitstimes.com/world/united-states/wretched-weather-in-us-prompts-holiday-travel-chaos",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
+     "desc": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads AP News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "NYC Flights Disrupted as Holiday Storm Snarls Northeast Travel - Bloomberg.com",
+     "desc": "NYC Flights Disrupted as Holiday Storm Snarls Northeast Travel Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261223-04",
+   "title": "米、対中AI半導体輸出規制法に署名へ",
+   "firstSeen": "2026-12-23",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-23": 19,
+    "2026-12-25": 16
+   },
+   "peak": 19,
+   "worldScore": 16,
+   "worldCoverage": "5/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 8,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.69,
+     "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+     "desc": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "desc": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he would sign the legislation “soon, as it gets sent to me.” The US and China agreed on Wednesday to...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+     "desc": "Dec 24 - US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, drawing a warning of countermeasures from Beijing and raising the prospect of renewed trade tensions between the world's two biggest economies.",
+     "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+     "desc": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure - Bloomberg.com",
+     "desc": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say - The Japan Times",
+     "desc": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSk5KV2ZmanhCQkRFRzMtaWg4SGV3VDdMS1BwWnFieXRJMkI2cHhsRnVWRFNrdW1jd0lvVFpfTTBoZjBIUFp5cXY2d04tOW1SWEdXSWFIZGVTTTJUcExrOTRTakxqdDF1RG90c084RDlObVhMMWxLS1VMbUZEX25qdVN2NTE0TEN4b1pVag?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "半導体規制法案に署名へ 米大統領が言明―報道",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122500093&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-24",
+   "title": "米のキューバ軍事行動、観測強まる",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 5,
+   "history": {
+    "2026-12-17": 11,
+    "2026-12-21": 6,
+    "2026-12-22": 7,
+    "2026-12-23": 11,
+    "2026-12-25": 16
+   },
+   "peak": 16,
+   "worldScore": 16,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 16,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.45,
+     "title": "Why talk of US military action against Cuba is growing",
+     "desc": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Months after Trump threat to 'take' Cuba, US starts military exercise",
+     "desc": "After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump tells NBC he’ll decide within weeks on possible Cuba military action",
+     "desc": "Trump was speaking in a Christmas Eve phone call to NBC News.",
+     "url": "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+     "desc": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Democrats say they will oppose any US military action in Cuba - Financial Times",
+     "desc": "Democrats say they will oppose any US military action in Cuba Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazd4eEU4SG9NcTRBOHFKNExWSVoyUkNRZ3ZXekRLdDdreTdlMFlCNTVfeXJLekw3aWlQYklwRVNvQzNqOVFVV18wSjQ4Y2V3Qm5EQ3AtTnp1bHVCcExqc29zdnlOWklweHd6cm9YTkE2MnloMzZ6UGdvbGRvcm9TSFhZRXI?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-17",
+   "title": "コンゴ東部でエボラ拡大、紛争が対策阻む",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 8,
+    "2026-12-25": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+     "desc": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+     "desc": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
+     "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+     "desc": "DAKAR, Dec 24 - Health authorities in rebel-held eastern Democratic Republic of Congo have recorded four times as many Ebola cases as the numbers published by the national government, according to documents reviewed by Reuters.",
+     "url": "https://www.straitstimes.com/world/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Ebola cases in rebel-held Congo exceed official figures, documents show - Reuters",
+     "desc": "Ebola cases in rebel-held Congo exceed official figures, documents show Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUdxVjlXNHBqZ3hsWFJSV21WbW9pZVdJWGdyMTV1UVFGa3pxQkFnRGk5dklvZWZpWDdCZGNPSHNKSGJQNDRUSVg4UHhwQ3hWZHo0Nl9Wc0hFbTlwV0dJY0szWHNOblBJNHBDUzhHcXl5eWxVRWhHWG5HWmotSDBWVG1aN1BzdWVGRWRIblhPZDJLcHpqbEkxZVZ6QzQ3QXlsemZQQi0wRG1UT0t3N3ctQ0lkSC11SFpkUTdtand5dmN2SWJsbzZGMVg0SEhsLTlhbkF5dXB3?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-09",
+   "title": "ISS船外活動、冷却ポンプ交換へ",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "desc": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+     "desc": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.",
+     "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "desc": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at 7.22am, the first of three forays outside the ISS that Nasa says may be needed to replace the external cooling loop which shut down unexpectedly on Monday. Video of the spacewalk is being streamed live at Nasa.gov. Nasa has stressed that the seven-person crew...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+     "desc": "The Dec 24 spacewalk is the first of what may be three needed to fix a failed cooling pump.",
+     "url": "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-07",
+   "title": "コンゴで洪水、115人死亡",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 11
+   },
+   "peak": 11,
+   "worldScore": 11,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.91,
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "desc": "As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+     "desc": "KINSHASA, Dec 24 - Flooding caused by torrential rains killed 115 people in Congo's capital this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters.",
+     "url": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters",
+     "desc": "Floods kill 115 in Congo's capital this week, health ministry report shows Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-01",
+   "title": "ヒズボラ、クリスマス期間の抗議を中断",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-21": 40,
+    "2026-12-22": 16,
+    "2026-12-25": 11
+   },
+   "peak": 40,
+   "worldScore": 11,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+     "desc": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.33,
+     "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+     "desc": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "desc": "BEIRUT, Dec 24 - The Lebanese armed group Hezbollah said on Thursday that it would suspend anti-government protests on December 24 and 25, after growing fears that its demonstrations would disrupt Christmas celebrations.",
+     "url": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
+     "desc": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261221-37",
+   "title": "ハシナ元首相、帰国表明で治安強化",
+   "firstSeen": "2026-12-21",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-21": 9,
+    "2026-12-25": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "1/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.36,
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "desc": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.82,
+     "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+     "desc": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bangladesh: Hasina plans return despite death sentence",
+     "desc": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November.",
+     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+     "via": null
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says - Japan Wire by Kyodo News",
+     "desc": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWm0tamJCUjFiczRKdGs1ZnZQVnhOWDZrcHRMNWJqVGZBQnd0ZjM3OVJWbjhua1NtQTQxQ1dDX0UxZTdKNm56WEVrdmMxWVNHeVA1UWxwQjdCdw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261218-23",
+   "title": "ペルー土砂崩れ、死者61人に",
+   "firstSeen": "2026-12-18",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-18": 3,
+    "2026-12-23": 16,
+    "2026-12-25": 7
+   },
+   "peak": 16,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.67,
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "desc": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+     "desc": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
+     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-31",
+   "title": "韓国「世紀の離婚」、約7億ドルの分与確定",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 7
+   },
+   "peak": 7,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.7,
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "toi",
+     "name": "Times of India",
+     "region": "world",
+     "weight": 0.5,
+     "title": "South Korea's 'divorce of the century': AI chip billionaire ordered to pay ex-wife $707 million in divorce settlement; faces nearly $100,000 daily interest if there is any delay",
+     "desc": "",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/south-koreas-divorce-of-the-century-ai-chip-billionaire-ordered-to-pay-ex-wife-707-million-in-divorce-settlement-faces-nearly-100000-daily-interest-if-there-is-any-delay/articleshow/137026674.cms",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-02",
+   "title": "米農業法が成立、5年間の新法",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+     "desc": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports.",
+     "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law - AP News",
+     "desc": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-06",
+   "title": "クリント・イーストウッド氏死去、96歳",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.57,
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "desc": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "desc": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-08",
+   "title": "ダマスカスで車両爆発、3人死亡",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Three killed, several injured in Damascus taxi explosion",
+     "desc": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Three dead, seven injured in Damascus taxi explosion",
+     "desc": "The bombing occurred on Christmas Eve, and no group has claimed responsibility for it so far.",
+     "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-10",
+   "title": "仏、膵臓がん薬の早期利用を確保",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+     "desc": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
+     "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+     "desc": "The drug Rasonque, a new treatment authorised in the EU since November, was inaccessible to French patients under health insurance. After the mobilisation of Valérie Paecht, who has pancreatic cancer, the situation has now been resolved.",
+     "url": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-11",
+   "title": "米の食品名規制、欧州「ブリー」に反発",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+     "desc": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
+     "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Howls of protest in Europe as US could allow ‘Brie’ and ‘prosciutto’ exports",
+     "desc": "A new Bill clears the way for US-made exports of foods protected under EU rules.",
+     "url": "https://www.straitstimes.com/world/europe/howls-of-protest-in-europe-as-us-could-allow-brie-and-prosciutto-exports",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-29",
+   "title": "インペリアル、JTなどの買収提案に賛同へ",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-22": 3,
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -11,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Imperial Brands Says It’s Ready to Agree to a Takeover - Bloomberg.com",
+     "desc": "Imperial Brands Says It’s Ready to Agree to a Takeover Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0VQaVZkZEVhM3dpUDJEZDlqV1cyOXNVUVpTbGZ0RnVYaGZ0SkdnTHRfVHlTRnJLZWpCYWlfRHdzRjZOeVB4SUctajZReWE2bl9GcmJDVlNjczIwMGhFRVl4SVJpZGtSMGJvbUVuUW84SjZmSHpBRjR2ODdvLW15VnlrQVkxNDZYYjBxeFhMUUNqZ05RVEp0aGRrdXpBeTRKbnM3OGtYUEg5ZVl5QThqTTJQOA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid - Financial Times",
+     "desc": "Imperial Brands board ‘minded’ to back £30bn takeover bid Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWlab1VGMFBPUzJNVDFoTmJ6QU1GSndDNWZROG5PSFF5bzRSV2NxeDZ5Q2lrbGlweGt5MEZ3dE9lbzdMOFVYSC1QV1pXZzNORFpjVVp2Mjc0NG05cnpORTh5RWUteUtmNDZsX2NIQ2JoSFRpamFXaVpFOHZGeU5CRGwzVEo?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria - Nikkei Asia",
+     "desc": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUo4MWlJZnB6dWh6VUZiU1EzOFY3UFFjNnFfV0hhR2x1ejRLNUNLQThrY1NMMkh0emxTbXotWVNxUlFQRUx0dFo2M3JKSFZIWk9Ndjc1b2V3TldWLWFKQkwydVhXMEwyZXNHZjZoeEZRby1ZOEFRaVFlQmllRDNOYXBlWFBFMDI0UmtTS25Fd1JxbWhvUkpVaExPdXJWRzBrbFpBUC00Um02VWRLb0tySXRGbU1IeEh6dTB3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.53,
+     "title": "JTと米大手の買収提案、英たばこ大手が賛同へ 総額6.2兆円規模",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS42K6VDSULFA01CM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "英インペリアル、JTと米社の6.2兆円買収案に賛同 1月に正式提案へ - 日本経済新聞",
+     "desc": "英インペリアル、JTと米社の6.2兆円買収案に賛同 1月に正式提案へ 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leHN6Z1UzbkFxTXBvMTg4UE5hNFZNZExIZDJhMDUtVGVnTXg5MjhON2pSeG1LcEtyU3VxSDk1NzBWOENYT1JfY0M0YlFCWU9hdHVGUWRuTHA4bE9GNmhzWnVMSlp6VW9ZSkd4bw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-01",
+   "title": "OpenAI、実験用AIの仮想結婚式を公表",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-22": 16,
+    "2026-12-23": 0,
+    "2026-12-25": 6
+   },
+   "peak": 16,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI reveals details on virtual wedding arranged by agents",
+     "desc": "Fears around out-of-control AI systems have fuelled a global debate over how to regulate the technology.",
+     "url": "https://www.straitstimes.com/world/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI Resumes Use of Experimental AI Under Stronger Controls - Bloomberg.com",
+     "desc": "OpenAI Resumes Use of Experimental AI Under Stronger Controls Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-23",
+   "title": "ハフタル氏、息子に東部軍の指揮権移譲",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-22": 3,
+    "2026-12-23": 6,
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
+     "desc": "BENGHAZI, Dec 24 - Libya's eastern commander Khalifa Haftar said on Thursday he was handing over command of the armed forces to his son Saddam Haftar, formally stepping back in a succession that consolidates his family's grip over the east and much of the south of the divided country.",
+     "url": "https://www.straitstimes.com/world/middle-east/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
+     "desc": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-22",
+   "title": "トルコ、露製S-400のインドネシア移転へ",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+     "desc": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
+     "desc": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-23",
+   "title": "バーリー氏、英住宅大手バラットに出資",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt - Reuters",
+     "desc": "Burry of 'Big Short' fame takes stake in UK's largest housebuilder Barratt Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGd2b29xeHlmakdlTlJYNW5UQnBnZUo1ZEw1cmhDVG5UM2ctYVJVOVFKcl81QnBSelYwWDU3RGxlTkM3bzlDNjdPbkhvNGROWUpaUUJ0RGNkU1RLSXBwa0NVX0VldUlvUmN0d0FwOXdNb1pnc2pYOXlrVjVPOG9DUGVfLVZ4VjRkUGVLQ2JrQTZIV3lFc1dqcC1MZ0JqdFJmaHQtY1BkMmlMMnc2R1FXclZhRnE3S1BNMUE?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Big Short’s Michael Burry Places a Bet on British Housing Market - Bloomberg.com",
+     "desc": "Big Short’s Michael Burry Places a Bet on British Housing Market Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-24",
+   "title": "バングラデシュ、中国製J-10戦闘機を発注",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+     "desc": "Bangladesh is set to join Pakistan and Uzbekistan in operating China’s J-10CE multi-role fighters after signing an agreement to acquire what local media reported would be 20 of the jets, marking another breakthrough for Beijing in the global market for advanced combat aircraft. The government-to-government agreement was signed on Thursday between the Bangladesh Air Force and China National Aero-Technology Import and Export Corporation (CATIC) at the air force’s headquarters in Dhaka,...",
+     "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet - Bloomberg.com",
+     "desc": "Bangladesh Becomes Latest Customer of China’s J-10 Fighter Jet Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpyZU1KV0p2VEFrQVQ3ZnloNk5oOHFFcjl0aHppbldqV1VOc0NfMDFHelRNc0dyTE5qdUZuYUVZUUNNbHJ3NTlmT0E1UjJ0dE83cHdhRGNoOGItcjRqT29YQVNtMWc0TlMtckNRRTFTWHU4d2U1TjJzOVIzem13OF9jRGViLWxFRW9PTk4wR3pxMDBkYWt6UmhnZjBuQWlHdGdZSlJvbWpXcnJUb3dYX1JHVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-25",
+   "title": "アルトマン氏、連邦当局の監督強化を要求",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
+     "desc": "The company's CEO says it has slowed its capability improvements to focus on security.",
+     "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
+     "desc": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight AP News",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-26",
+   "title": "英政府、ジミー・ライ氏の釈放を要求",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.42,
+     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+     "desc": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.65,
+     "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+     "desc": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+     "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-29",
+   "title": "オマーン沖でタンカー攻撃、印船員不明",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "desc": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Two Indian sailors missing after tanker struck off Oman",
+     "desc": "The oil tanker MT AL TARF was carrying 13 Indian seafarers, said India’s shipping minister in an online post.",
+     "url": "https://www.straitstimes.com/world/middle-east/two-indian-sailors-missing-after-tanker-struck-off-oman",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-30",
+   "title": "ケープタウンの集落で大火、数百戸焼失",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fire destroys several hundred homes in Cape Town settlement",
+     "desc": "CAPE TOWN, Dec 24 - A fierce fire destroyed hundreds of homes in an informal Cape Town settlement overnight, with city officials saying on Thursday that although more than 600 people had been affected, no injuries or fatalities had been reported.",
+     "url": "https://www.straitstimes.com/world/fire-destroys-several-hundred-homes-in-cape-town-settlement",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters",
+     "desc": "Fire destroys several hundred homes in Cape Town settlement Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-08",
+   "title": "アイゼンコット首相、トランプ氏と会談",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 6,
+   "history": {
+    "2026-12-14": 12,
+    "2026-12-15": 7,
+    "2026-12-18": 7,
+    "2026-12-22": 7,
+    "2026-12-23": 24,
+    "2026-12-25": 5
+   },
+   "peak": 24,
+   "worldScore": 5,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.36,
+     "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+     "desc": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.46,
+     "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+     "desc": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+     "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-27",
+   "title": "米、アフガン系実業家の死亡を確認",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 5
+   },
+   "peak": 5,
+   "worldScore": 5,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 5,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.39,
+     "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+     "desc": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+     "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples - AP News",
+     "desc": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples AP News",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-12",
+   "title": "日産、ホンダ・トヨタとの提携協議",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": -5,
+   "jpenCoverage": "2/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China competition, software costs push Nissan towards Japanese rivals - Reuters",
+     "desc": "China competition, software costs push Nissan towards Japanese rivals Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NzSTFFdUttakFLcTJhaXY3Yjk2a3ZmdVdkVFEzaThfaEZzUGxvZXRfb2tvR3RSYmU2TlJ4UXhzdDl1aXl4MUpMNGY1ZjhZX0JyYXlMTVBQSFRxMmp1VVJZdXJjSk83LVdrRmI4b3lTc3BFeWdOelZZNlYzcmtYb004T2hseG9Md000NV9PYmt1MnZXcTVnTHc4VGc3eHdYeUVYRlRQZkZHUHI4bEdBa004MVM0WFNzMGlPZEF1cGZEQ1hZQTVFZThQYWVJYTA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Nissan shares jump 14% on report of engine tie-up talks with Toyota - Nikkei Asia",
+     "desc": "Nissan shares jump 14% on report of engine tie-up talks with Toyota Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHRmcXZ6QTc3cG55WXlRb2dVZUhINDRmSlVwblMyY2NMUll0eHR3dnQ3TVQ5a3dCV3dmN3pNbEpRT0ZYYUF5anRxY3A2Y3RreFZGYjhPT2pRWU5iUFZLb3Fhc1dlOFljRlZ6RTVQMHV5WXp0X0tMb2p5dERBbHFEdm9GUUw0VFcyQ1g4RGhZUW5jU3JFNVVnVTJuN2otZWwyMF9VYThjSHA1bGc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Toyota and Nissan set to begin hybrid system supply talks - The Japan Times",
+     "desc": "Toyota and Nissan set to begin hybrid system supply talks The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzRmczhPUVp3U3NwcHp1cE8zbEtMU0VZc2pvV1VRT2k2RjFzaDNvbFNLb0FNSnpUZFZEQUtPeXhKTVlyZnJSWEJobmxIa2dpNWtRa3ZrZ2RmZXV3ckNSNlF1cXhWTGw4eTRRWU9MS3hsNFRNc3lnZmFYQW1kaDdqUEF0U2RUSTJsbGFGZkln?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "苦境の日産、ホンダ・トヨタと提携の行方は？ 交錯する3社の思惑",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS363VVDSULFA019M.html?ref=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-13",
+   "title": "大使館侵入の元自衛官に猶予判決、中国反発",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": -11,
+   "jpenCoverage": "2/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
+     "desc": "China has lodged a protest with Japan and accused it of downplaying the seriousness of the offence after a former armed forces officer was given a suspended sentence for breaking into the Chinese embassy and threatening to kill diplomatic staff. Kodai Murata, who was a 23-year-old second lieutenant at the time of the incident, climbed over a wall into the embassy compound while carrying a knife on March 24. He handed staff a note saying “a distinguished individual will kill you all on behalf of...",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term",
+     "via": null
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident - The Japan Times",
+     "desc": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeC1zeE9IUTBNSGwwMFl1Qms0MkJLVU1vT01SbEVWQmNkNzRiM25sMkpVOW9nbzlvRlhNOFZQVkFTcFdzeGRSbm85cUJpREk1THl3b081NXhmMUI0TG9EaTdLc2NmT216X0JxZW1YV2xVSDVaTWJtZWpkd3pvVW9CcUF2RjRzaVNGZzNxZXMxcw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "BREAKING NEWS: Ex-SDF officer gets suspended term after unlawful entry to Chinese Embassy - Japan Wire by Kyodo News",
+     "desc": "BREAKING NEWS: Ex-SDF officer gets suspended term after unlawful entry to Chinese Embassy Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YS0hvOWZEUEZnUG4ydDNvQXpwc2ZIN0hibm81NEtlODAxWDdVMEU2b0oxY0ZzWUxIV0hXY0VIRV93dlIyZUlYQ2NSV1BpUmdQSHdXOUtyLS14QQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "中国、大使館侵入の元自衛官への判決に「形式的対応」と不満表明",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/030/425000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.36,
+     "title": "中国、猶予判決に「不満」 元自衛官巡り日本に抗議(共同通信)",
+     "desc": "【北京共同】中国外務省の郭嘉昆副報道局長は24日の記者会見で、在日中国大使館に侵入したとして建造物侵入の罪などに問われた元陸上自衛官が保護観察付き執行猶予の判決を受けたことを巡り「強烈な不満」を表明し",
+     "url": "https://news.yahoo.co.jp/articles/c540668d934a0b96ab4c053cfec2483a09951e32?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-04",
+   "title": "シンガポール、メガスピードを起訴へ",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 6,
+   "history": {
+    "2026-12-09": 40,
+    "2026-12-10": 28,
+    "2026-12-11": 9,
+    "2026-12-16": 10,
+    "2026-12-17": 6,
+    "2026-12-25": 3
+   },
+   "peak": 40,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 16,
+   "jpCoverage": "1/6",
+   "gap": -13,
+   "jpenCoverage": "2/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Megaspeed to face criminal charges in Singapore",
+     "desc": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+     "via": null
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Singapore to charge Megaspeed over criminal proceeds, court records show - Nikkei Asia",
+     "desc": "Singapore to charge Megaspeed over criminal proceeds, court records show Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTRfQ0tTcDVaSjdfbXJPX01pOXNOeTZGdjR2d201T3NJZjhxaEZBcERuSEd5LWFwb1JnSUFpcHVlOGhUVmppamZGSDg0Xy0wZG9SN0U5TU9CWG9ZYm9uMlN3RmFCS3dlVVFpVExzdFYzZzYzcEd6TjMyakZhSk1rSVBPUWhnbGtFUlZoY21XRFNwWERQSC15SUFhbklpTl9OYlRzVUtkUHg3Wm1mSlBTektoVGhQQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Megaspeed International to be charged in Singapore court on Monday - Japan Wire by Kyodo News",
+     "desc": "Megaspeed International to be charged in Singapore court on Monday Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XZmE1Z1lhTFBVZkE5M1pSSmNkV3BQaFpOOE5EVktEWmhGV3JZTDJpSFlHMElmc2R1UXR6amp5WGZYVG95dXM0U0R0YWE3NmlpdDV2SDVzZ2ZzZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "メガスピード起訴へ シンガポール、収益移転罪(共同通信)",
+     "desc": "【バンコク共同】シンガポールのメディアは24日、検察当局が28日、犯罪収益の移転に関わる罪などで、米エヌビディアの半導体を中国に密輸した疑いがあるシンガポール拠点のデータセンター企業「メガスピード」を",
+     "url": "https://news.yahoo.co.jp/articles/83204482e4c08bd4ac0023da99c14559314a1714?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-28",
+   "title": "ボリビア北部の金鉱水没、26人救出",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 3
+   },
+   "peak": 3,
+   "worldScore": 3,
+   "worldCoverage": "1/17",
+   "jpScore": 9,
+   "jpCoverage": "1/6",
+   "gap": -6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+     "desc": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.53,
+     "title": "鉱山に閉じ込められた作業員を救出 南米ボリビアでエルニーニョ現象の影響で大雨(テレビ朝日系（ANN）)",
+     "desc": "南米のボリビアで洪水によって作業員約30人が鉱山に閉じ込められましたが、2日経って26人が救出されました。 鉱山の中から23日、救助隊に両脇を抱えられながら出てくるのは約2日間、地下に閉じ込められてい",
+     "url": "https://news.yahoo.co.jp/articles/6744618861d47d85574822f6d3195a4544242423?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-12",
+   "title": "陸自隊員死亡、私的訓練で防衛監察が初期報告",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 11,
+   "history": {
+    "2026-12-09": 0,
+    "2026-12-10": 0,
+    "2026-12-11": 0,
+    "2026-12-15": 0,
+    "2026-12-16": 0,
+    "2026-12-17": 0,
+    "2026-12-18": 3,
+    "2026-12-21": 0,
+    "2026-12-22": 0,
+    "2026-12-23": 0,
+    "2026-12-25": 0
+   },
+   "peak": 3,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 40,
+   "jpCoverage": "3/6",
+   "gap": -40,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Takaichi critical of delay in defense ministry report of GSDF officer’s death - The Japan Times",
+     "desc": "Takaichi critical of delay in defense ministry report of GSDF officer’s death The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUt0SXJ2S3lTMDFSZlI2R3NkZmhxZUhxaFFGbzRJZml5ZndXYklRUlc4MEhGcVV6dHc1OHFLdE5WZ3hsV0VHT0Z2b3B3ZF8zRmZtUnUzZGx6M2E4VVFGOEVZUzVZSEd5WVp6NVhkd3ZkaHZDZ2ZxdXp5dDJOYVJ4d3pTTm0yVDMxak1razRVQzNaYy1aaXIwbUJwNlRTQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.91,
+     "title": "押収スマホに暴行動画、死亡の陸自3尉にスタンガンか 私的訓練事件",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS25VNVDSOXIE01TM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "小泉氏への報告の課題指摘 背広、制服組双方に―私的「訓練」巡る防衛監察初期報告",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122401207&g=soc&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "特別防衛監察の初期報告 概要判明",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607489?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261217-34",
+   "title": "立憲系「民主改革の会」解党へ",
+   "firstSeen": "2026-12-17",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-17": 0,
+    "2026-12-23": 0,
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 32,
+   "jpCoverage": "3/6",
+   "gap": -32,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "民主改革、解党へ 離党１４人、所属「５人」割る",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122400909&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.9,
+     "title": "民主改革の会解党へ 離党者相次ぎ",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属 - 日本経済新聞",
+     "desc": "民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vaV9jYzUtSkNxdDhoeXUxV1ZXZlczZjkxNFgtU3FoSFd6dmdnbjQ2d2Q3djBBYnZYYS1aSjZRWU85NmEyZjRtTnQzdUdpTThkOWlPZFJjcjFZUDhFeURKeUZYSkxDWWloYjZYYg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-14",
+   "title": "日本版DBS、システム延期も法施行",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 25,
+   "jpCoverage": "2/6",
+   "gap": -25,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 1,
+     "title": "「一日も早く安心して通える場所に」DBSシステム延期に親の思いは",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS1FYLVDSUTFL014M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "教育のいま:ぼやく自治体、悩みは人手不足 日本版DBS、空白期間の懸念も",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/100/131000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-15",
+   "title": "競輪、不正アクセスで開催順延相次ぐ",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -23,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Cycling: Keirin races across Japan postponed after suspected cyberattack - Japan Wire by Kyodo News",
+     "desc": "Cycling: Keirin races across Japan postponed after suspected cyberattack Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ISi1UYjFLSTZwQ012dDBGQWNSaGNkMmFWLTF5SUtUb0JiUC1tWWw2dzRRY3RMVVZCSk1qMVdtMXBVd0Z3bTk3RjByVTFtZEpzWVBnMWxlSzU3UQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.88,
+     "title": "競輪、25日も一部を除き順延・打ち切り 不正アクセスで情報漏洩か",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS4KGNVDSOXIE03CM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "競輪、25日開催初日のレースも順延 不正アクセスの影響続く",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/040/414000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-16",
+   "title": "富山市の国勢調査不正、職員21人書類送検",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -22,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "国勢調査の不正問題、富山市職員ら21人を書類送検 統計法違反容疑",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDH1HVTVDHPUZB006M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "なぜ水増し？職員21人関与の衝撃 富山市長も首かしげた説明",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/040/380000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-17",
+   "title": "京成線脱線、運転再開めざす",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 21,
+   "jpCoverage": "2/6",
+   "gap": -21,
+   "jpenCoverage": "1/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Recovery work continues after train derailment in Tokyo - The Japan Times",
+     "desc": "Recovery work continues after train derailment in Tokyo The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblZkbDFxU084bk5kTWc5cGhhZU1md0dqWGZVZGdnWDFhTDZXeEhTQWhRZlhfeXFDZFd3VzcyVkp3YUtfczN4Tjl5VFM0Q0RaUS04ejNtSUhuQmRfU3VmQTNzamc2UXFZaFBONEhFT2lDUVNQQTc2MlZpdU56RERzVUt6eWxCc0dBblRsRFdKNEdBdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "脱線車両の撤去作業進む 京成「25か26日中の運転再開めざす」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS2QFNVDSUTIL00KM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "脱線事故の押上線、25日か26日中の運転再開目指す 京成電鉄",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/040/382000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261222-27",
+   "title": "2027年度予算案、過去最大151兆円",
+   "firstSeen": "2026-12-22",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-22": 0,
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 18,
+   "jpCoverage": "2/6",
+   "gap": -18,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.56,
+     "title": "過去最大151兆円予算案「これだけ増やせたのは税収増のおかげ」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS4PY8VDSULFA00VM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "【独自】２７年度予算案、１５１兆６６００億円 過去最大、税収９９兆７６００億円―２５日決定・政府",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122400565&g=pol&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-18",
+   "title": "ロシア、日本企業幹部16人の入国禁止",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 23,
+   "jpCoverage": "2/6",
+   "gap": -23,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "日本企業幹部１６人を入国禁止 ロシア",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122500110&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.85,
+     "title": "日本企業幹部ら16人を入国禁止とロ外務省(共同通信)",
+     "desc": "【モスクワ共同】ロシア外務省は24日、ウクライナ侵攻開始後の日本政府による制裁の対抗措置として、日本企業幹部ら計16人のロシア入国を無期限で禁止すると発表した。無人機開発を手がける「テラドローン」（東",
+     "url": "https://news.yahoo.co.jp/articles/6adbc604a79f077a3b0fe5d0d45dccceac43fb0a?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-19",
+   "title": "高橋まつりさん過労死から11年",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -22,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "高橋まつりさん過労死11年 働き方新たな局面で母が会見と手記",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/040/211000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "電通過労自殺11年 問題の風化懸念",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261225-20",
+   "title": "東松山のコーヒー店にシカ侵入",
+   "firstSeen": "2026-12-25",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-25": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 32,
+   "jpCoverage": "3/6",
+   "gap": -32,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.82,
+     "title": "埼玉・東松山のコーヒー店にシカ侵入 「出血で鼻の辺りが赤かった」",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDS4138VDSULZU00DM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「トナカイかと思った」 聖夜のコーヒー店に「珍客」シカが侵入",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261224/k00/00m/310/431000c",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.6,
+     "title": "トナカイかと 聖夜にシカが店侵入",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
+     "via": null
+    }
+   ]
+  }
+ ]
+}

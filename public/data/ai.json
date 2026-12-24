@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "stream": "ai",
   "title": "AI日報",
-  "generatedAt": "2026-12-22T21:37:32.565Z",
+  "generatedAt": "2026-12-24T21:36:40.020Z",
   "model": "claude-haiku-5-5",
   "editorialVersion": 14,
   "categories": [
@@ -24,26 +24,26 @@
   ],
   "articles": [
     {
-      "id": "972dd767b109",
+      "id": "cd2da7871ea3",
       "stream": "ai",
       "depth": "brief",
-      "section": "science",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "headline": "スペースX、スターシップの一段目と宇宙船を初めて同時に回収",
-      "originalTitle": "SpaceX recovered Starship and its booster together for the first time",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "outlet": "TechCrunch",
       "region": "overseas",
-      "category": "science",
+      "category": "ai",
       "score": 92,
       "tier": "must",
-      "pubDate": "2026-12-22T20:30:12.000Z",
+      "pubDate": "2026-12-23T18:51:10.000Z",
       "body": null,
-      "summary": "スペースXは、大型ロケット「スターシップ」の第16回試験飛行で、一段目のブースターと宇宙船の両方を初めて回収した。月曜日の打ち上げでは、33基のRaptorエンジンを備えたブースターが宇宙船を周回軌道へ向かう軌道に送り出し、テキサス州ブラウンズビル近郊のStarbase発射施設に着陸した。宇宙船は一晩地球を周回した後、大気圏へ再突入し、前日にブースターを捕らえたのと同じ発射塔へエンジンを使って降下した。\n\nマスク最高経営責任者（CEO）はXへの投稿で、両機体は状態が良く再び飛ばすと述べた。スペースXのケイト・ティス技術者は生中継で、スターシップが完全かつ迅速な再使用の時代に入ったと語った。ただし記事は、完全な再使用と言えるには、一度飛んだ機体を実際に再び打ち上げる必要があると指摘している。\n\n従来、スペースシャトルを除くほとんどのロケットは使い捨てだったが、スペースXはFalcon 9の一段目を再使用して打ち上げ費用を下げた。スターシップは二段目も再使用して費用をさらに下げることを目指している。一方、搭載能力や、低軌道へ100トンを運ぶという目標を達成できるかは明らかではない。完全な再使用が実現すれば、軌道データセンターのような構想も現実味を帯びると記事は述べる。",
+      "summary": null,
       "sources": [
         {
           "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "date": "2026-12-22",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "date": "2026-12-23",
           "access": "body",
           "via": null,
           "note": null
@@ -52,38 +52,29 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "SPCX",
-          "name": "スペースX",
-          "close": 150.35,
-          "pct": -0.94,
-          "date": "2026-12-22"
-        }
-      ]
+      "summarizedBy": null
     },
     {
-      "id": "4f1781f0ccba",
+      "id": "59aa7564c363",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "headline": "グーグル、AI検索でサイト流入が減ると述べた投稿を削除",
-      "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "originalTitle": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "outlet": "The Verge",
       "region": "overseas",
       "category": "ai",
-      "score": 87,
+      "score": 88,
       "tier": "must",
-      "pubDate": "2026-12-22T13:27:18.000Z",
+      "pubDate": "2026-12-24T10:50:37.000Z",
       "body": null,
-      "summary": "Google Cloudのブログ記事（12月15日付）で、担当者のVinod MuralidharとMike Hansenは、AI回答エンジンが引用する元サイトをクリックして見る人が「はるかに少ない」と書いた。記事は、ウェブサイトとクローラー（巡回ボット）の関係は「壊れつつある」とし、多くのサイトはこの状況に対応するよう作られていなかったと述べた。その後、この投稿は削除された。\n\n記事は、AIの機能が多くのサイトの頼るクリック流入を置き換えるという将来像を「グーグル・ゼロ」と呼ぶ見方に触れている。グーグルはこれまでこの見方を否定してきた。検索部門責任者のLiz Reid氏は昨年、オープンウェブは「急速に衰退している」と認めつつ、検索からの流入は「比較的安定している」と主張した。ピチャイCEOも先月のインタビューで、グーグル・ゼロが現実だという見方に強く反対し、「ここ数年そうしたことは起きていない」と語った。\n\nグーグル広報のLaura Wheeler氏は、この投稿はAIエージェントのクロールに関する特定の用途の顧客向けにネットワーク部門が書いたもので、対象が広すぎて検索の指針を反映していなかったと説明した。検索は数百万のサイトに大きなトラフィックをもたらしているとし、混乱を避けるため削除したと述べて、編集上の不手際を謝罪した。投稿によれば、クローラーがページを解析できなければ、そのページの内容は回答に含まれず、順位の低下ではなく単に表示されなくなる。",
+      "summary": null,
       "sources": [
         {
           "outlet": "The Verge",
-          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "date": "2026-12-22",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "date": "2026-12-24",
           "access": "body",
           "via": null,
           "note": null
@@ -92,38 +83,29 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "GOOGL",
-          "name": "アルファベット",
-          "close": 289.92,
-          "pct": -0.08,
-          "date": "2026-12-22"
-        }
-      ]
+      "summarizedBy": null
     },
     {
-      "id": "70e02b673f88",
+      "id": "c5dd11cfe308",
       "stream": "ai",
       "depth": "brief",
-      "section": "ai",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "headline": "マイクロソフトのナデラCEO、AI各社を批判 サイバー危機で利益を得ていると",
-      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "section": "it",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "originalTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "outlet": "TechCrunch",
       "region": "overseas",
-      "category": "ai",
-      "score": 84,
+      "category": "it",
+      "score": 82,
       "tier": "must",
-      "pubDate": "2026-12-21T21:55:48.000Z",
+      "pubDate": "2026-12-23T16:43:29.000Z",
       "body": null,
-      "summary": "マイクロソフトのサティア・ナデラCEOは日曜日に個人ブログで寄稿し、最先端AIの開発企業がサイバーセキュリティの危機を生み出し、その危機で利益を得ていると批判した。ジェイミー・ダイモン氏が、こうした企業に防御の支払いをすることを「放火犯から消火器を買うようなものだ」と例えたことに触れ、AIの進歩によって「作るより多くを壊しているのではないか」と問いかけた。\n\nナデラ氏は、AI企業は実行ファイル（バイナリ）の悪用手段を探すことよりも、設計段階から検証可能にするなどの防御技術に力を注ぐべきだと主張した。また、インフラを提供する事業者（マイクロソフトを含む）が協力し、そこから発生する攻撃を検知・遮断すべきだと提案した。防御側が最先端モデルを計算資源の原価で使える仕組みも挙げたが、ナデラ氏自身、それには業界標準と市場の誘因が必要だと認めている。\n\nナデラ氏は、新モデルが出るたびに企業が以前と同じ安全性を保つためにより多くを支払わされる状況にも警鐘を鳴らした。今月に入り、ナデラ氏とブラッド・スミス社長は、危険なモデルの開発防止や、クラウド事業者への「顧客確認（know your customer）」ルールの拡大を含むAI規制を求めていた。マイクロソフトはOpenAIから大きな収益を得ており、OpenAIは2025年末時点で同社の商用受注残の約45%を占めた。防御側が低価格でモデルを使える仕組みは、業界標準と市場の誘因がなければ実現しないとナデラ氏自身が認めており、企業の負担が増え続けるかどうかはその行方にかかっている。",
+      "summary": null,
       "sources": [
         {
           "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "date": "2026-12-21",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "date": "2026-12-23",
           "access": "body",
           "via": null,
           "note": null
@@ -132,110 +114,29 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "MSFT",
-          "name": "マイクロソフト",
-          "close": 458.91,
-          "pct": 0.03,
-          "date": "2026-12-22"
-        }
-      ]
+      "summarizedBy": null
     },
     {
-      "id": "5d589a2e6ed1",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "science",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "headline": "Anthropic、250超の科学的仮説を公開 生物学者の評価は割れる",
-      "originalTitle": "Why biologists sense an AI reckoning ahead",
-      "outlet": "MIT Technology Review",
-      "region": "overseas",
-      "category": "science",
-      "score": 83,
-      "tier": "should",
-      "pubDate": "2026-12-21T19:26:41.000Z",
-      "body": null,
-      "summary": "Anthropicは、公開されているゲノムデータを分析するようClaudeに指示し、「新規性があり、事実であれば生物学の理解を変えたり新たなツールの手がかりになったりする」発見を探させた。その結果、サメの遺伝子から自己免疫疾患まで250件を超える科学的仮説（未検証の仮説）を公表した。Claudeは約230万件の候補を生成し、人間の科学者がそのうち6万件を確認して、690件を専門家チームに示したという。\n\n評価は割れている。ジョンズ・ホプキンズ大学の教授は仮説を「些末なもの」で時間の無駄だと批判し、Google DeepMindの研究者は、科学に不足しているのは未検証の仮説ではないとXに投稿した。一方、ニューヨーク大学のニコライ・ククシュキンは、説得力のある課題が多数示されたことに畏敬と不安を覚えたと語る。カリフォルニア大学バークレー校のマイケル・アイゼンは、大学院の研究計画を自動で生み出す仕組みだとして「本当にかっこいい」と評価した。\n\nAnthropicは、外部の研究室に仮説ごとに最大12万ドルの助成金を配り、プログラム全体では最大1億ドルを投じる計画だ。成果の公表は6カ月以内に求めており、インペリアル・カレッジ・ロンドンのトム・エリスは、大半は期限内に検証できないとみている。また、Claudeとの会話の内容が盗用されたと主張する研究者もおり、Anthropicの研究者はこれを否定した。Anthropicは取材依頼に直ちには応じなかった。一部の生物学者はClaudeの利用を控え始めており、企業が科学の進め方を左右しかねないことへの懸念が広がっている。",
-      "sources": [
-        {
-          "outlet": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "ANT",
-          "name": "アンソロピック",
-          "close": 137.85,
-          "pct": -7.17,
-          "date": "2026-12-22"
-        }
-      ]
-    },
-    {
-      "id": "996a2b0ffaad",
+      "id": "c29eb8b8bb33",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "headline": "OpenAI、脆弱性の発見と修正に特化した「GPT-6.2 Cyber」発表",
-      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "outlet": "OpenAI",
-      "region": "overseas",
-      "category": "ai",
-      "score": 81,
-      "tier": "should",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "body": null,
-      "summary": "OpenAIは、エクスプロイト（脆弱性を悪用するコード）の発見、バグの修正、自らのパッチの耐性検証に強いモデル「GPT-6.2 Cyber」を発表した。あわせて、サイバーセキュリティ作業で拒否される場面を減らした汎用モデル3種の提供範囲を広げる。提供は防御側向けのプログラム「Daybreak」を通じて行う。\n\n提供先は二つに分かれる。Daybreak Redでは、一部の顧客にGPT-6.2 CyberをAmazon Bedrockなどを通じて提供し、全顧客には拒否を減らしたGPT-6.3 Astraを開放する。Daybreak Blueでは、より多くの個人や企業を招き、GPT-6 AstraとGPT-6.1 Solを試せるようにする。同社によると、ExploitBench Plusで任意のコード実行に成功した割合はGPT-6.2 Cyberが82.7%で、Gemini Titaniumの63.5%、Mythos 5.2の36.5%を上回った。RemoteExploitBenchでは、GPT-6.2 Cyberが全タスクを完了した一方、GPT-6.3 Astraは0%だった。認可された攻撃的テストを支援するよう設計したためだと説明している。\n\n社内試験では、Greg Brockmanが同モデルを使い、OSや機器、ルーターなどで悪用可能な脆弱性の連鎖を見つけたという。ルーターのファームウェアは同モデルが直接修正した。不正利用を防ぐため、アカウント保護の強化、監視の改善、高リスクな行為の遮断を導入したとしている。ソースコードがなくても出荷済みのバイナリやファームウェアを分析して修正できるため、防御側はベンダーの更新を待つ間も古い機器を保護できるようになるとしている。",
-      "sources": [
-        {
-          "outlet": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "date": "2026-12-21",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "38a456ba2018",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-      "headline": "Meta、AIエージェント同士が連携する新機能「Muse Network」発表",
-      "originalTitle": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+      "headline": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
+      "originalTitle": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
       "outlet": "ITmedia AI+",
       "region": "domestic",
       "category": "ai",
-      "score": 78,
+      "score": 74,
       "tier": "should",
-      "pubDate": "2026-12-22T01:31:26.000Z",
+      "pubDate": "2026-12-24T03:21:42.000Z",
       "body": null,
-      "summary": "米Metaは12月21日（現地時間）、パーソナルAIエージェント「Muse」の新機能「Muse Network」を発表した。家族や友人、同僚のMuseと自分のMuseを接続し、エージェント同士で情報交換や日程調整、共同プロジェクトの進行などを任せられるようにする。日本を含むMuseの全提供地域で利用できるが、追加料金や利用上限は明示していない。\n\n接続は、Museアプリの「Museのネットワーク」タブから相手を招待して行う。なりすましを防ぐため、Facebookで友達になっている相手かInstagramで相互フォローしている相手に限り、双方の承認で成立する。夕食の日程調整、夫婦での子どもの送迎の調整、航空便の遅延に伴う旅行計画の変更などが用途として挙げられている。WhatsAppからも利用できるようにする予定だ。\n\n相手ごとに情報共有のルールを設定でき、初期設定では共通の予定の調整以外の個人情報を共有する際にユーザーの許可を求める。エージェント間の通信は各ユーザーの仮想マシン同士を直接結ぶ暗号化方式で、Metaの中央サーバは接続の認証と管理を担うが、メッセージは中継せず復号鍵も持たないとしている。一方、Metaは18日、Museとの会話から得た興味関心を広告のパーソナライズに使うと発表した。Muse Network上の会話がその対象になるかは明らかにしていない。利用者は、相手ごとに共有範囲を決めたうえで、日程調整などを自分のAIエージェントに任せられるようになる。",
+      "summary": null,
       "sources": [
         {
           "outlet": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-          "date": "2026-12-22",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+          "date": "2026-12-24",
           "access": "body",
           "via": null,
           "note": null
@@ -244,38 +145,29 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "META",
-          "name": "メタ",
-          "close": 732.04,
-          "pct": 1.32,
-          "date": "2026-12-22"
-        }
-      ]
+      "summarizedBy": null
     },
     {
-      "id": "4bb9fe875a5a",
+      "id": "01bbcf162a1a",
       "stream": "ai",
       "depth": "brief",
       "section": "it",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "headline": "Linuxカーネルの8年前の欠陥「Dirty Wrap」、権限のないユーザーがroot取得可能に",
-      "originalTitle": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "outlet": "Ars Technica",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "originalTitle": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "outlet": "The Verge",
       "region": "overseas",
       "category": "it",
-      "score": 67,
+      "score": 72,
       "tier": "should",
-      "pubDate": "2026-12-22T20:30:45.000Z",
+      "pubDate": "2026-12-23T21:09:22.000Z",
       "body": null,
-      "summary": "Linuxカーネルに2018年から含まれていた欠陥「Dirty Wrap」（CVE-2026-145930、CVSSによる深刻度は7.8で「高」）により、権限のないローカルユーザーが数秒でroot権限を取得できるとArs Technicaは報じている。攻撃手法の公開は12月16日で、欠陥の元になったコードは2018年12月にリリースされたLinux 4.20に含まれていた。攻撃には対象機器でローカルのコードを実行できる足場が既に必要で、遠隔から単独で行えるものではない。\n\n原因は、暗号化処理をカーネルに任せる仕組みであるkTLS（kernel Transport Layer Security）と、ファイル内容をメモリ上に保持するページキャッシュの連携で生じる単純なコーディングミスだという。これにより、書き込み権限のないユーザーがキャッシュ上のファイル内容を書き換えられ、ディスク上の元ファイルは変わらないため整合性チェックで見つけにくい。研究者のJuan Agustin Niccoliniは、LLMを使った監査で発見したと述べ、Docker（アプリを隔離して動かすコンテナ技術）の隔離を抜けてUbuntu 22.04と24.04のホストでroot権限を得られた例も示したとしている。\n\nDebianとAlmaLinuxは修正版カーネルを公開したが、Canonicalは自社のUbuntuにはなお影響を受ける版が残るとして、緩和策の実施を呼びかけている。TuxCareの報告では、12月17日以降に共有ホスティングサーバーで攻撃ファイルが見つかり、CloudLinux 9のサーバーが侵害された可能性があるというが、未確認である。利用者は修正パッチを適用して新しいカーネルで再起動すべきで、修正を待つ間はkTLSを無効化する方法もあるが、ネットワーク機能に影響する可能性がある。ソフトウェアを更新しても脆弱なカーネルは修正されないため、共有環境の管理者はカーネルの更新と再起動が必要になる。",
+      "summary": null,
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-          "date": "2026-12-22",
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "date": "2026-12-23",
           "access": "body",
           "via": null,
           "note": null
@@ -284,30 +176,29 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
+      "summarizedBy": null
     },
     {
-      "id": "1d47a6f0d842",
+      "id": "18eedc814dc8",
       "stream": "ai",
       "depth": "brief",
-      "section": "it",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
-      "headline": "マイナポータルへの不正アクセス、自治体への電子申請など一部停止",
-      "originalTitle": "マイナポータルに不正アクセス 自治体への電子申請など一部停止 デジタル相が明らかに",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "headline": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+      "originalTitle": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
       "outlet": "ITmedia NEWS",
       "region": "domestic",
-      "category": "it",
+      "category": "ai",
       "score": 66,
       "tier": "should",
-      "pubDate": "2026-12-22T04:21:24.000Z",
+      "pubDate": "2026-12-24T11:25:45.000Z",
       "body": null,
-      "summary": "マイナポータルに不正アクセスがあり、自治体への電子申請など一部の機能が停止したことが、デジタル相の発表で明らかになった。\n\n提供された本文には、不正アクセスの範囲や被害の内容、停止の期間と再開の見通しは含まれていない。停止の対象となった自治体への電子申請は、現時点では利用できない。",
+      "summary": null,
       "sources": [
         {
           "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
-          "date": "2026-12-22",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+          "date": "2026-12-24",
           "access": "body",
           "via": null,
           "note": null
@@ -316,8 +207,69 @@
       "continuity": null,
       "bodyAvailable": true,
       "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
+      "summarizedBy": null
+    },
+    {
+      "id": "c24083719180",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "headline": "Hundreds of papers include randomly generated data",
+      "originalTitle": "Hundreds of papers include randomly generated data",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 58,
+      "tier": "should",
+      "pubDate": "2026-12-23T17:50:51.000Z",
+      "body": null,
+      "summary": null,
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": null
+    },
+    {
+      "id": "c1acc2c1cde9",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "headline": "One of the most intricate planetary missions ever stung by its own complexity",
+      "originalTitle": "One of the most intricate planetary missions ever stung by its own complexity",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 50,
+      "tier": "should",
+      "pubDate": "2026-12-23T19:00:10.000Z",
+      "body": null,
+      "summary": null,
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "date": "2026-12-23",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": null
     }
   ],
   "essays": [],
@@ -325,11 +277,9 @@
     "reachedOutlets": [
       "TechCrunch",
       "The Verge",
-      "MIT Technology Review",
-      "OpenAI",
       "ITmedia AI+",
-      "Ars Technica",
-      "ITmedia NEWS"
+      "ITmedia NEWS",
+      "Ars Technica"
     ],
     "unreachedOutlets": [],
     "excluded": [
@@ -342,8 +292,8 @@
       "deep": 0,
       "brief": 8,
       "essays": 0,
-      "chars": 4836
+      "chars": 0
     },
-    "text": "候補79件から8件を掲載。本文が取れず不採用0件。"
+    "text": "候補73件から8件を掲載。本文が取れず不採用0件。"
   }
 }
