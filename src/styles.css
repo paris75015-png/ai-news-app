@@ -266,6 +266,10 @@ svg.lucide { width: 20px; height: 20px; stroke-width: 1.8; flex-shrink: 0; }
 .watch-what { font-size: 15px; line-height: 1.65; }
 .watch-if, .watch-result { display: block; font-size: 13px; color: var(--ink-2); margin-top: 2px; }
 .watch-item.reviewed .watch-date { color: var(--ink-3); }
+.watch-later { font-size: 13px; color: var(--ink-2); line-height: 1.8; padding: 10px 0 2px; }
+.watch-later > span:first-child { font-weight: 700; color: var(--accent); display: block; }
+.watch-later-item { display: block; padding: 3px 0; }
+.watch-story { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
 
 /* 株価の札 */
 .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }

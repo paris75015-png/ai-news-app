@@ -7,6 +7,8 @@
  * 予定は、解説の「次の注目点」（watch）と、短信の材料に日付が書かれていたもの（watch）から集める。
  * 一覧は data/v5/watchlist.json（台帳）に積み、画面用に public/data/v5/watchlist.json を書く。
  *   upcoming … 今日から21日先までの予定
+ *   later    … それより先の予定（画面では小さく並べる）
+ * 毎日、その日の紙面で予定が変わった・決着したかを Haiku で1回確かめる（--no-ai で省ける）
  *   reviewed … 答え合わせを済ませた予定（直近14日分）
  *   due      … 日付が過ぎて、答え合わせを待っている予定
  * 答え合わせは、紙面に載った記事だけを材料にする。確かめられなければ「紙面からは不明」とする。
@@ -44,6 +46,51 @@ for (const a of sources) {
     known.add(key(item));
     ledger.items.push(item);
     added++;
+  }
+}
+
+// 1b. その日の紙面で、まだ来ていない予定が変わった・決着したかを確かめる（Haiku を1回。2026-12-26）
+//     12/25 は米中の貿易休戦が7月10日まで延長され、「1/10 のレアアース禁輸停止の期限」は意味を失ったのに、一覧に残った
+if (!process.argv.includes('--no-ai')) {
+  const open = ledger.items.filter((w) => !w.review && w.date >= date && w.addedOn < date);
+  if (open.length && sources.length) {
+    try {
+      const { initGemini, generateJson } = await import('../gemini.js');
+      initGemini(process.env.GEMINI_API_KEY || 'unused');
+      const prompt = `これまでの紙面で拾った「今後の予定」と、今日（${date}）の紙面の記事を渡します。
+今日の記事によって、予定の日付が変わった・予定そのものが決着した・意味を失った（例：期限が延長された）ものだけを挙げてください。
+今日の記事に書かれていないことは推測しないでください。該当がなければ空の配列を返してください。
+
+- i：予定の番号
+- change：「日付が変わった」「決着した」「意味を失った」のどれか
+- note：今日の記事に書かれた事実を40字以内で（例：休戦を7月10日まで延長）
+- newDate：日付が変わった場合だけ YYYY-MM-DD。それ以外は空文字
+
+予定
+${open.map((w, i) => `${i}｜${w.date}｜${w.what}｜話題：${w.story}`).join('\n')}
+
+今日の紙面
+${sources.map((a) => `- ${a.headline}｜${(a.summary || (a.body || []).slice(0, 2).map((x) => x.text).join(' ')).slice(0, 300)}`).join('\n')}`;
+      const schema = {
+        type: 'object',
+        properties: { changes: { type: 'array', items: { type: 'object', properties: { i: { type: 'integer' }, change: { type: 'string' }, note: { type: 'string' }, newDate: { type: 'string' } }, required: ['i', 'change', 'note', 'newDate'] } } },
+        required: ['changes'],
+      };
+      const { changes } = await generateJson({ models: ['gemini-3.8-flash'], system: '紙面の記録だけで、予定の変更を確かめる校閲者。', prompt, schema });
+      for (const c of changes || []) {
+        const w = open[c.i];
+        if (!w) continue;
+        if (c.change === '日付が変わった' && /^\d{4}-\d\d-\d\d$/.test(c.newDate)) {
+          w.history = [...(w.history || []), { on: date, from: w.date, note: c.note }];
+          w.date = c.newDate;
+        } else {
+          w.review = { on: date, result: c.change, note: c.note || null, hit: null };
+        }
+        console.log(`予定の更新：${w.what} → ${c.change}（${c.note}）`);
+      }
+    } catch (e) {
+      console.warn(`予定の更新を確かめられなかった（${e.message.slice(0, 80)}）。一覧はそのまま`);
+    }
   }
 }
 
@@ -92,7 +139,9 @@ fs.mkdirSync(path.dirname(LEDGER), { recursive: true });
 fs.writeFileSync(LEDGER, JSON.stringify(ledger, null, 1));
 const view = {
   date,
-  upcoming: ledger.items.filter((w) => w.date >= date && w.date <= addDays(date, AHEAD_DAYS)),
+  upcoming: ledger.items.filter((w) => !w.review && w.date >= date && w.date <= addDays(date, AHEAD_DAYS)),
+  // 3週間より先の予定も、小さく並べる（12/25 の7月10日の休戦期限などが一覧に出なかった）
+  later: ledger.items.filter((w) => !w.review && w.date > addDays(date, AHEAD_DAYS)),
   due: ledger.items.filter((w) => w.date < date && !w.review),
   reviewed: ledger.items.filter((w) => w.review).sort((a, b) => b.date.localeCompare(a.date)),
 };

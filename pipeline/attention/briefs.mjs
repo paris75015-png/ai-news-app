@@ -23,10 +23,10 @@ const ROOT = path.resolve(import.meta.dirname, '../..');
 const DIR = path.join(ROOT, 'public', 'data', 'attention');
 const MODELS = ['gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite'];
 const TOP_CANDIDATES = 14; // (A) 注目度の上位からこの数を候補にし、
-const TOP_MAX = 10;        //     スポーツ・芸能・ローカル・前回と同じ話を除いて最大この数を載せる
+const TOP_MAX = 8;         //     スポーツ・芸能・ローカル・前回と同じ話を除いて最大この数を載せる
 const PREV_ISSUES = 3;     // 「前回の短信」として見る直近の号数
 const GAP_CANDIDATES = 12; // (B) の候補数。ここから Gemini が最大 GAP_MAX 件を選ぶ
-const GAP_MAX = 5;
+const GAP_MAX = 4;   // 2026-12-26：(A)8＋(B)4＝12本。v5 の上限12本を機械的に守る（12/23 は15本載った）
 const BODIES_PER_STORY = 2;   // 要約の材料に、直接読める媒体の本文冒頭を最大この数だけ足す
 const BODY_CHARS = 1800;
 const MIN_WORLD_COVERAGE = 3; // (A) は海外 3 媒体以上が取り上げた話題だけ
@@ -137,11 +137,22 @@ const tier = s => (s >= 50 ? 'must' : s >= 30 ? 'should' : 'interest');
 const model = lastUsedModel();
 const seen = new Set();
 const articles = [];
+// 企業名の見分けには、株価の札と同じ対応表（pipeline/market/tickers.json）を使う
+const FIRMS = JSON.parse(fs.readFileSync('pipeline/market/tickers.json', 'utf8'));
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const firmRes = FIRMS.map((f) => ({ sym: f.sym, res: f.aliases.map((a) => (/^[\x00-\x7F]+$/.test(a) ? new RegExp(`(^|[^A-Za-z])${esc(a)}([^A-Za-z]|$)`) : new RegExp(esc(a)))) }));
+const companiesIn = (text) => firmRes.filter((f) => f.res.some((r) => r.test(text || ''))).map((f) => f.sym);
+const usedFirms = new Set();
 for (const it of items) {
   const r = byId[it.id];
   if (!r || seen.has(it.id) || !it.summary || !it.headline) continue;
   const gap = !topIds.has(it.id);
   if (articles.filter(a => (a.section === 'gap') === gap).length >= (gap ? GAP_MAX : TOP_MAX)) continue; // 件数の上限は機械的にも守る
+  // 同じ企業は1日1本（12/23 はエヌビディアが格下げと暫定チームの2本）。先に出た方（注目度の高い方）を残す
+  const firms = companiesIn(it.headline);
+  const clash = firms.find((f) => usedFirms.has(f));
+  if (clash) { console.log(`  同じ企業（${clash}）の2本目を見送り：${it.headline}`); continue; }
+  firms.forEach((f) => usedFirms.add(f));
   seen.add(it.id);
   const world = r.outlets.filter(o => o.region === 'world').sort((a, b) => b.weight - a.weight);
   const lead = world[0];

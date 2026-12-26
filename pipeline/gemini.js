@@ -11,6 +11,7 @@
  * JSON の形は強制できないので、指示文の末尾でスキーマを示す。
  */
 
+import { isLimitError, waitForReset } from './limit.mjs';
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import { GoogleGenAI, ApiError } from '@google/genai';
@@ -137,6 +138,12 @@ async function claudeJson({ system, prompt, schema, retryWaitsMs }) {
       lastError = e;
       console.warn(`[claude] ${CLAUDE_MODEL}: ${e.message.slice(0, 200)}`);
       if (e.fatal) break;
+      // 使用上限（12/24・12/25）：解除が紙面に間に合うなら解除まで待ち、やり直しの回数を数え直す。
+      // 待った後は同じ処理の残りの呼び出しも通る。間に合わなければ、30秒の再試行は無駄なのでやめる
+      if (isLimitError(e.message)) {
+        if (await waitForReset(e.message, '[claude] ')) { round = -1; continue; }
+        break;
+      }
     }
   }
   throw lastError;

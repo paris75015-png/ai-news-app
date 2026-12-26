@@ -14,6 +14,7 @@ import { spawn } from 'node:child_process';
 import { XMLParser } from 'fast-xml-parser';
 import { fetchArticleBody } from '../fetchArticle.js';
 import { SECTORS } from './symbols.mjs';
+import { waitForReset } from '../limit.mjs';
 
 const FILE = 'public/data/market.json';
 const DICT = JSON.parse(fs.readFileSync('pipeline/market/tickers.json', 'utf8'));
@@ -215,7 +216,11 @@ async function attempt(pick) {
     return { status: 'error', sym: pick.sym, name: pick.name, why: pick.why, ranking: pick.ranking };
   }
   recordUsage(res, Date.now() - started, res.is_error ? 'エラー' : '');
-  if (res.is_error) { console.error('[market]', String(res.result).slice(0, 200)); return { status: 'error', sym: pick.sym, name: pick.name }; }
+  // 使用上限なら、解除が紙面に間に合うときだけ待って1回やり直す（12/25 は上限で特集が欠けた）
+  if (res.is_error && (await waitForReset(String(res.result), '[market] '))) {
+    try { res = await runClaude(prompt); recordUsage(res, Date.now() - started, res.is_error ? 'エラー（上限の解除後）' : '上限の解除後にやり直し'); } catch { /* 下で扱う */ }
+  }
+  if (!res || res.is_error) { console.error('[market]', String(res?.result).slice(0, 200)); return { status: 'error', sym: pick.sym, name: pick.name }; }
   const article = extractJson(res.result);
   if (article.explains === false) {
     console.log(`[market] ${pick.name}: 資料が値動きを説明していないと判断（書かない）`);

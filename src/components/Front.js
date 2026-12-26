@@ -170,7 +170,10 @@ function intlList(edition, below = '') {
 
 function techList(edition) {
   const list = [...(edition?.articles || [])].sort((a, b) => (b.score ?? 0) - (a.score ?? 0)).slice(0, 10);
-  if (!list.length) return '';
+  if (!list.length) {
+    // 要約を作れなかった日（使用上限など）は、空のまま黙って消さずに知らせる
+    return edition ? `<section class="front-tech" aria-label="テック"><div class="front-section-head ruled"><h2 class="front-kicker">テック</h2></div><p class="front-note">本日のテックは、記事の要約を作れなかったため載せていません。</p></section>` : '';
+  }
   const tierLabel = { must: '必読', should: '読むべき' };
   return `
     <section class="front-tech" aria-label="テック">
@@ -207,11 +210,11 @@ const mdLabel = (d) => {
 
 /** v5：今後の予定と答え合わせ */
 function watchList(w) {
-  if (!w || (!w.upcoming?.length && !w.reviewed?.length)) return '';
+  if (!w || (!w.upcoming?.length && !w.reviewed?.length && !w.later?.length)) return '';
   const up = (w.upcoming || []).slice(0, 10).map((x) => `
     <li class="watch-item ${x.ref ? 'open-modal-btn' : ''}" ${x.ref ? `data-article-id="${escapeHtml(x.ref)}" tabindex="0" role="button"` : ''}>
       <span class="watch-date mono">${escapeHtml(mdLabel(x.date))}</span>
-      <span class="watch-what">${escapeHtml(x.what)}${x.ifThen ? `<span class="watch-if">${escapeHtml(x.ifThen)}</span>` : ''}</span>
+      <span class="watch-what">${escapeHtml(x.what)}${x.ifThen ? `<span class="watch-if">${escapeHtml(x.ifThen)}</span>` : ''}${x.story ? `<span class="watch-story">${escapeHtml(x.story)}</span>` : ''}</span>
     </li>`).join('');
   const rv = (w.reviewed || []).slice(0, 5).map((x) => `
     <li class="watch-item reviewed">
@@ -222,6 +225,7 @@ function watchList(w) {
     <section class="front-watch" aria-label="今後の予定">
       <h2 class="front-kicker ruled">今後の予定　何がいつ決まるか</h2>
       ${up ? `<ul class="watch-list">${up}</ul>` : '<p class="front-note">3週間以内の予定はまだありません。</p>'}
+      ${(w.later || []).length ? `<p class="watch-later"><span>その先</span>${w.later.slice(0, 6).map((x) => `<span class="watch-later-item">${escapeHtml(mdLabel(x.date))}　${escapeHtml(x.what)}${x.story ? `（${escapeHtml(x.story.length > 22 ? x.story.slice(0, 21) + '…' : x.story)}）` : ''}</span>`).join('')}</p>` : ''}
       ${rv ? `<h3 class="front-kicker">答え合わせ</h3><ul class="watch-list">${rv}</ul>` : ''}
     </section>`;
 }

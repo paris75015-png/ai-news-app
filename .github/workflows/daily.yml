@@ -19,6 +19,8 @@ on:
     # GitHub の定時実行は数時間遅れたり抜けたりするため、その保険として残している。
     # 21:37 UTC + 9時間 = 06:37 JST。UTC では日〜木に当たる。本日分がすでにあれば、ニュース処理はしない
     - cron: '37 21 * * 0-4'
+    # 予備の2本目（日本時間 9:41）。6:24 の起動も 6:37 の予備も使用上限や遅れで動かなかった日に拾う（12/24）
+    - cron: '41 0 * * 1-5'
   workflow_dispatch:        # Actions 画面の「Run workflow」で手動実行できる
   push:
     branches: [main, v5]    # コードを更新したときは、ニュース処理なしで公開ページだけ作り直す（v5 は成果物だけ）。
@@ -36,7 +38,8 @@ concurrency:
 jobs:
   daily:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    # 使用上限の解除を待つことがあるため長め（GitHub の上限は360分。待たない日は20分ほどで終わる）
+    timeout-minutes: 330
     outputs:
       run: ${{ steps.gate.outputs.run }}
     env:
@@ -88,9 +91,20 @@ jobs:
           TOKEN="$(printf %s "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')"
           echo "::add-mask::$TOKEN"
           echo "CLAUDE_CODE_OAUTH_TOKEN=$TOKEN" >> "$GITHUB_ENV"
-          echo "OK とだけ返す" | CLAUDE_CODE_OAUTH_TOKEN="$TOKEN" claude -p --model "$CLAUDE_MODEL" --tools "" --output-format json --no-session-persistence \
-            | python3 -c "import json,sys; d=json.load(sys.stdin); print('認証:', 'NG ' + str(d.get('result'))[:200] if d.get('is_error') else 'OK'); sys.exit(1 if d.get('is_error') else 0)" \
-            || { echo "::error::Claude の認証が通らない。claude setup-token で作り直し、リポジトリの Secrets の CLAUDE_CODE_OAUTH_TOKEN を登録し直す"; exit 1; }
+          check() {
+            echo "OK とだけ返す" | CLAUDE_CODE_OAUTH_TOKEN="$TOKEN" claude -p --model "$CLAUDE_MODEL" --tools "" --output-format json --no-session-persistence \
+              | python3 -c "import json,sys; d=json.load(sys.stdin); print(('NG ' + str(d.get('result'))[:200]) if d.get('is_error') else 'OK')"
+          }
+          RES="$(check || echo "NG 応答なし")"
+          echo "認証: $RES"
+          # 使用上限（5時間・週）は認証の失敗ではない。解除が日本時間 12:00 より前なら待ってから確かめ直す
+          #（12/24 は「resets 2:50am (UTC)」を認証の失敗と誤って表示し、号が丸ごと欠けた）
+          if [ "${RES#NG}" != "$RES" ] && node pipeline/limit.mjs is-limit "$RES"; then
+            node pipeline/limit.mjs wait "$RES" || { echo "::error::Claude の使用上限に当たっている。解除（${RES##*resets }）が紙面に間に合わないので、今日は作らない"; exit 1; }
+            RES="$(check || echo "NG 応答なし")"
+            echo "上限の解除後: $RES"
+          fi
+          [ "$RES" = "OK" ] || { echo "::error::Claude の認証が通らない（$RES）。claude setup-token で作り直し、リポジトリの Secrets の CLAUDE_CODE_OAUTH_TOKEN を登録し直す"; exit 1; }
 
       - name: 1. 世界の注目度（見出し → 話題 → 解説の題材 → 資料）
         id: attention

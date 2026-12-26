@@ -8,6 +8,7 @@
  *   npm run news -- --dry-run … AI を呼ばずに流れだけ確認（見出し・要約は仮のもの）
  */
 
+import { limitState } from './limit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { SOURCES } from './sources.js';
@@ -47,6 +48,16 @@ function readEarlierStreams(today) {
       for (const src of a.sources || []) if (src.url) urls.add(normalizeUrl(src.url));
     }
     console.log(`[build] intl.json の ${(data.articles || []).length}件を除外対象として読み込み`);
+  }
+  // 同じ日の短信も除外対象にする（12/23 は SpaceX のスターシップ回収が短信とテックの両方に載った）
+  const briefs = readJson(path.join(OUT_DIR, 'attention', 'briefs-latest.json'), null);
+  if (briefs?.date === today) {
+    for (const a of briefs.articles || []) {
+      if (a.headline) headlines.push(a.headline);
+      if (a.url) urls.add(normalizeUrl(a.url));
+      for (const src of a.sources || []) if (src.url) urls.add(normalizeUrl(src.url));
+    }
+    console.log(`[build] 短信の ${(briefs.articles || []).length}件を除外対象として読み込み`);
   }
   return { headlines, urls };
 }
@@ -170,6 +181,20 @@ async function main() {
     await verifyHeadlines(selected);
   }
 
+  // 要約か日本語の見出しが作れなかった記事は載せない（12/25 は使用上限で8本すべてが要約なし・5本が英語の見出しのまま載った）
+  // 残りが3本未満なら、その日のテックは出さない（画面は「本日は作れなかった」と表示する）
+  const isJa = (t) => /[ぁ-んァ-ヶ一-龠]/.test(t || '');
+  const unusable = dryRun ? [] : selected.filter(a => !a.summary || !isJa(a.headline));
+  if (unusable.length) {
+    console.warn(`[build] 要約か日本語の見出しがない ${unusable.length}件を載せない: ${unusable.map(a => (a.headline || a.title).slice(0, 30)).join(' / ')}`);
+    for (const a of unusable) selected.splice(selected.indexOf(a), 1);
+  }
+  const failedToday = !dryRun && selected.length < 3;
+  if (failedToday) {
+    console.error(`::error::テックは要約を作れた記事が ${selected.length}本しかなく、本日は載せない`);
+    selected.length = 0;
+  }
+
   const now = new Date();
   const model = dryRun ? 'dry-run' : [...usedModels, ...(groqUsed ? [FALLBACK_MODEL] : [])].join(' / ');
   const output = {
@@ -215,7 +240,7 @@ async function main() {
       unreachedOutlets: [],
       excluded: excludedNote,
       counts: { deep: 0, brief: selected.length, essays: 0, chars: selected.reduce((n, a) => n + (a.summary || '').replace(/\s/g, '').length, 0) },
-      text: `候補${all.length}件から${selected.length}件を掲載。本文が取れず不採用${dropped}件。`,
+      text: failedToday ? '本日は記事の要約を作れなかったため、テックを載せていない（Claude の使用上限など）。' : `候補${all.length}件から${selected.length}件を掲載。本文が取れず不採用${dropped}件。${unusable.length ? `要約・見出しが作れず不採用${unusable.length}件。` : ''}`,
     },
   };
 
@@ -226,6 +251,7 @@ async function main() {
     writeJson(SEEN_FILE, pruneSeen(seen, now));
   }
   console.log(`[build] 完了: ${path.relative(ROOT, path.join(OUT_DIR, 'ai.json'))}`);
+  if (failedToday) process.exitCode = 1; // 結果の確認で通知メールが届くように
 }
 
 /** 全候補を1回の呼び出しで採点する（同じ基準で相対評価させ、重複も判定させるため） */
@@ -372,7 +398,10 @@ async function summarize(articles) {
   await rewriteShortSummaries(articles, deadline);
 
   const missing = articles.filter(a => !a.summary).length;
-  if (missing) console.warn(`[summary] 要約なしで掲載: ${missing}件`);
+  if (missing) console.warn(`[summary] 要約が作れなかった: ${missing}件`);
+  // 字数の記録（目安300〜550字。週ごとの検証で見る）
+  const lens = articles.filter(a => a.summary).map(summaryChars);
+  if (lens.length) console.log(`[summary] 字数 平均${Math.round(lens.reduce((x, y) => x + y, 0) / lens.length)}字・最長${Math.max(...lens)}字・550字超 ${lens.filter(n => n > 550).length}件`);
 }
 
 /** 要約の字数（空白を除く） */
@@ -397,7 +426,7 @@ async function rewriteShortSummaries(articles, deadline) {
 
 async function summarizeWithGemini(articles, deadline) {
   for (let i = 0; i < articles.length; i += SUMMARY_BATCH) {
-    if (Date.now() > deadline) return;
+    if (Date.now() - limitState.waitedMs > deadline) return; // 上限の解除を待った時間は数えない
     const batch = articles.slice(i, i + SUMMARY_BATCH);
     try {
       const result = await generateJson({
@@ -416,7 +445,7 @@ async function summarizeWithGemini(articles, deadline) {
 
 async function summarizeWithGroq(articles, deadline) {
   for (const a of articles) {
-    if (!groqAvailable() || Date.now() > deadline) return;
+    if (!groqAvailable() || Date.now() - limitState.waitedMs > deadline) return;
     const result = await groqJson({ system: SUMMARY_PROMPT, prompt: summaryPrompt([a], GROQ_BODY_CHARS), schema: SUMMARY_SCHEMA });
     if (result) applySummaries([a], result, FALLBACK_MODEL);
     console.log(`[groq] 要約 ${a.summary ? '成功' : '失敗'} ${a.id}`);
