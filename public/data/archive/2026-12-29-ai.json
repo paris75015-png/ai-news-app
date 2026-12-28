@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-29",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-28T21:34:53.343Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 14,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "fcfdabd1d7b1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+      "headline": "イケア、会員情報約288万人分が漏えいの可能性 委託先に不正アクセス",
+      "originalTitle": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 74,
+      "tier": "must",
+      "pubDate": "2026-12-28T00:35:10.000Z",
+      "body": null,
+      "summary": "イケアの会員情報約288万人分が漏えいした可能性があると伝えられた。見出しによれば、委託先に不正アクセスがあったという。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "b44cc5a7effb",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+      "headline": "Anthropic、対話で3D設計できる「Claude 3D Builds」のβ版を公開",
+      "originalTitle": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 72,
+      "tier": "must",
+      "pubDate": "2026-12-28T02:00:00.000Z",
+      "body": null,
+      "summary": "Anthropicは2026年12月21日、生成AI「Claude」との対話で3Dモデルを生成・編集できる新機能「Claude 3D Builds」のβ版を公開した。Claudeとの対話でコンテンツを作成・編集する「Artifacts」の新機能として提供され、有料プラン「Pro」「Max」「Ultra」の利用者が使える。作りたいモノの特徴や寸法、製作方法を自然言語で指示すると、写真やスケッチ、CADファイルを基に3Dモデルを生成できる。\n\n生成したモデルはチャットやコメントで修正でき、物理シミュレーションでは玩具の動きや荷重による部品の変形・破損の可能性を確認できる。ただし荷重を支える部品や安全性に関わる部品は実物での試験も行うよう同社は呼び掛けており、製作時はClaudeが部品や組み立て手順を提示する。CADの操作経験がなくても、3D設計から動作確認、製作までを対話で進められる点が利用者にとっての変化となる。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "ANT",
+          "name": "アンソロピック",
+          "close": 154.16,
+          "pct": -1.84,
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "2649afe55420",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "headline": "古いiOSを狙う攻撃が一般利用者に広がる、広告表示で感染の恐れ",
+      "originalTitle": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 67,
+      "tier": "must",
+      "pubDate": "2026-12-28T10:04:15.000Z",
+      "body": null,
+      "summary": "神戸新聞は12月19日、三井住友銀行アプリの利用者が、更新を促す表示を操作すると画面が暗くなり、その後口座から数百万円が不正送金された被害を報じた。被害端末はいずれもiOS 16のiPhoneだったが、技術的な調査結果は公表されておらず原因は断定できない。セキュリティ企業ラックの仲上竜太部長は、AIや攻撃ツールの普及により古い脆弱性も広く狙われ得る時代になったと指摘する。\n\n仲上氏は、ブラウザの脆弱性があれば悪意のある広告を表示しただけで不正プログラムが動く場合があり、技術的に十分起こり得るとみる。米iVerifyは10月、Instagramで不正な広告を表示しただけの従業員の端末が攻撃ツールに感染した事例を公表しており、CorunaとDarkSwordの新規感染割合も11月に上昇した。金融サービスでは、三井住友、三菱UFJ、みずほの3メガバンクがiOS 18未満のiPhoneで銀行アプリや振込機能を順次使えなくするなど、古いiOSの利用制限が広がっており、更新していない端末は取引に使いにくくなる。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "AAPL",
+          "name": "アップル",
+          "close": 343.76,
+          "pct": -0.55,
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "d7670e9703d8",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "headline": "日立、Sakana AIと提携 フィジカルAIとセキュリティを強化",
+      "originalTitle": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "ai",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-27T23:00:00.000Z",
+      "body": null,
+      "summary": "日立製作所は2026年12月11日の説明会で、現場の自律化を進めるフィジカルAIを「剣」、サイバーセキュリティを「盾」と位置付け、両輪で強化する方針を示した。同日、AIスタートアップのSakana AIとの提携も発表した。デジタルサービス群「HMAX」の2026年度の売上収益は、前年度比70％増の5100億円を見込んでいる。\n\nAIが設備を自律的に動かすようになると、サイバー攻撃の被害は設備や社会インフラの停止に及ぶため、守りの強化が必要だと日立は説明する。日立は制御系統と安全系統を設計段階から分けており、通常はAIの指令を制御バリアが監視し、危険が迫ればAIから独立した安全装置が機械を止める。2026年9月公表の自動走行のシミュレーションでは、従来の非常停止方式に比べ過度な停止を89％減らしたという。セキュリティ関連の売上高は、2030年代前半に現在の約2倍となる5000億円を目指すとしている。顧客にとっては、被害を抑えるためにどこまで設備を止めるかを事前に合意し、訓練で確かめておくことが重要になる。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+          "date": "2026-12-27",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "89a3a6fec923",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "headline": "OpenAIが提案したパープレキシティで AI開発の速度を管理できるか",
+      "originalTitle": "Can a word-guessing game keep AI under control?",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 62,
+      "tier": "should",
+      "pubDate": "2026-12-28T21:27:00.000Z",
+      "body": null,
+      "summary": "OpenAIのチーフサイエンティストPachockiは11月、次の語をどれだけ予測できるかを示す指標「パープレキシティ」を使い、AI開発の速度を抑える案を提案した。AI企業が指標に基づく共通の上限に合意する仕組みを想定しているという。OpenAIは社内の測定値を公開し、Anthropicも約2週間後に自社の数値を公表した。\n\nただし指標には限界がある。AI評価団体METRの予備分析では、GPT-4oとo1の事前学習終了時のパープレキシティは同じだったが、推論能力には大きな差があった。事後学習による改善は指標に表れず、両社は測定基準や単位が異なるため数値を直接比べられない。Pachockiは指標が約0.7に達すると能力が再び飛躍すると見込むが、どの能力が現れるかは分からないと述べている。そのため、指標を共通の上限として使うには、事後学習の効果をどう測るかが課題になる。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "e8592df635a0",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "headline": "ネオンテトラの細胞からレーザー光を出すことに成功、研究チーム",
+      "originalTitle": "Scientists turned fish cells into lasers",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 60,
+      "tier": "should",
+      "pubDate": "2026-12-28T19:35:02.000Z",
+      "body": null,
+      "summary": "フロリダ工科大学のDawson氏らの研究チームは、APL Photonics誌に掲載した論文で、熱帯魚ネオンテトラの虹色の細胞からレーザー発光を確認したと報告した。同チームは前年に孔雀の羽根でも同様の発光を示していた。今回は、魚の皮膚の細胞に蛍光色素（フルオレセイン塩）を染み込ませ、パルス光を当てて発光を測定した。発光色は観察する角度によって変わった。\n\n発光の仕組みは、細胞内にあるグアニンの薄い板（約24ナノメートル）が積み重なった多層構造にあるとしている。この構造がブラッグ反射鏡のような役割を果たし、レーザー発振を起こすという。研究チームは、体内に埋め込んでも安全な生体適合性のあるレーザーの開発につながり、センシングや画像化、治療への応用が考えられると述べている。構造を検出することで医療診断に使える可能性にも言及しているが、実用化までの道筋は示されていない。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "a756c943cc04",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "headline": "イオンネットスーパーに不正アクセス、サービス一時停止　影響範囲は調査中",
+      "originalTitle": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 58,
+      "tier": "should",
+      "pubDate": "2026-12-28T07:53:46.000Z",
+      "body": null,
+      "summary": "イオンのネットスーパーで不正アクセスが確認され、サービスを一時停止したと報じられている。影響範囲は調査中である。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "2f3cdb65c801",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "headline": "2026年に蓄電池導入が急増、2027年は約640GWhの見通し",
+      "originalTitle": "Energy storage had a big 2026. Its future looks even brighter.",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "science",
+      "score": 55,
+      "tier": "should",
+      "pubDate": "2026-12-28T14:04:00.000Z",
+      "body": null,
+      "summary": "2026年は蓄電池の導入が急増した年となり、2027年はさらに拡大する見通しだとTechCrunchが報じている。ベンチマーク・ミネラルズによると2026年の世界の導入量は約500GWh（ギガワット時）に達する見込みで、BloombergNEFは2027年に約640GWhへ増えると予測している。導入の90%超は依然としてリチウムイオン電池が占めるが、リチウムイオン電池は最長でも8時間程度しか電力を供給できず、数十時間にわたる長時間の蓄電を目指す新技術が注目されている。\n\n代表的な代替技術は、ナトリウムイオン電池と鉄空気電池である。ナトリウムイオン電池はリチウムに近い性質を持ち、安価な材料と簡素な構造で低コストを実現できるという。鉄空気電池については、Ore Energyが仏で100時間級の電池を試験し、Form EnergyはGoogleとの30GWh規模の契約などを発表した。ほかにも、有機化合物を使うフロー電池や、黒鉛に熱を蓄える方式が実用化に向けて開発されている。長時間蓄電が低コストで実現すれば再生可能エネルギーを導入できる地域が広がる可能性があり、記事は2027年がその成否を左右すると述べている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+          "date": "2026-12-28",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "ITmedia NEWS",
+      "ITmedia AI+",
+      "TechCrunch",
+      "Ars Technica"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った13件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 8,
+      "essays": 0,
+      "chars": 2704
+    },
+    "text": "候補59件から8件を掲載。本文が取れず不採用0件。"
+  }
+}

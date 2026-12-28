@@ -1,0 +1,3108 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-28T21:28:43.210Z",
+ "measured": {
+  "world": 17,
+  "jp": 6
+ },
+ "unreachable": [
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "error": "HTTP 403"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "s-20261229-01",
+   "title": "米がキューバの軍事施設を空爆",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 39
+   },
+   "peak": 39,
+   "worldScore": 39,
+   "worldCoverage": "13/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": 22,
+   "jpenCoverage": "3/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Why has the US launched an attack on Cuba?",
+     "desc": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Damage and destruction at Cuban site after US strikes",
+     "desc": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.36,
+     "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+     "desc": "At least one person was injured, residents and workers at the industrial complex said.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+     "desc": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana and accused Washington of violating international law. We discuss the developme",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Why the United States attacked Cuba after months of pressure",
+     "desc": "Trump has ramped up sanctions and repeatedly raised the possibility of military action against Cuba since returning to the White House in January 2025.",
+     "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.92,
+     "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+     "desc": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+     "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The US attack on Cuba: what, where and why it was carried out",
+     "desc": "Smoke rising from a warehouse at a Cuban naval base gave a glimpse of a dramatic escalation in the Caribbean on Monday. Cuban President Miguel Diaz-Canel said one person was wounded in a US attack on the base in Havana but the full extent of the damage remained unclear. Nearly a year after the United States seized Venezuelan leader Nicolas Maduro in a military raid in Caracas, US President Donald Trump said American forces carried out a “precision strike” targeting Cuba’s “offensive drone and...",
+     "url": "https://www.scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+     "desc": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island&#039;s drone and missile program.",
+     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
+     "desc": "The military-industrial facility, which was used to construct floating docks and refit fishing vessels, was also secretly building drones, according to Trump.",
+     "url": "https://www.straitstimes.com/world/us-hit-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-docks",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks - Reuters",
+     "desc": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Here’s what to know about the US military strikes on Cuba - AP News",
+     "desc": "Here’s what to know about the US military strikes on Cuba AP News",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "What’s Behind the US Attack on Cuba - Bloomberg.com",
+     "desc": "What’s Behind the US Attack on Cuba Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHBJWmd5Rk93T1Jxa3JtRGVJZVBhcmFBeFNXVXhjSnZad3BpU3dzMm43YWNuVVBrQXhHTDM4eXUtNUlTRjdWdVVmeVhHbFozeW5xVndRVTFBckdnQTZwVmFYcE1HMEdaNGRNejVxVDdoZVJtV3BnWlVyX1UzeWE2dFVBSkZMb2hiQnZLRVp5blUyQlV5dlhzYWRwOGpwTGFw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Donald Trump says US has launched ‘precision strike’ on Cuba - Financial Times",
+     "desc": "Donald Trump says US has launched ‘precision strike’ on Cuba Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUXNOc1dpeGxHY3c3V3hmaTd4Y2xFNGFtZEdyblZvWmZjTUVQcmNXMDZmOHBIMWU5RlI0SzZEV1pCc1Y0WV8xQW52VGFvcEpuTThIaThOT3FJQ1hyQ3g1cmJwWnpUY0NXdjNFMVpyTWw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Trump calls US strike on Cuba military facilities 'complete success' - Nikkei Asia",
+     "desc": "Trump calls US strike on Cuba military facilities 'complete success' Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzd6aDlyNnkyLUl5Rkp4RVpxU3cyWmZXMEtzQ2lEbFAxbEZjUnoyYUlNZlFLZkdnOEFTM0xuS0JkUGdRa21TOVV0akNsLUZZQ0pPeXV2ellSZkZpNnZ1OS1VMVpSM1RkUzNJUzN1bUw1RUtta002XzZsV2tQb290S1ZxeTNQYThZUDhmaWZYU3BnZ1RoYUZhU3hiUEFTdWVLUmF1NGJWTjM3VTQ0M0Q0bXE2ZUpLSVBzV2gwOVNR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Trump says U.S. launched airstrike on military sites in Cuba - The Japan Times",
+     "desc": "Trump says U.S. launched airstrike on military sites in Cuba The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQelduOC1uajY2RU5COXlzcDg3T2pOdUh4WWpyTXh3aWF4bXRZQkNEUUV4WFJmektJNkR3ZzBDWkVIWk5XRTlMY3doaVU4Zk53VUVKN09DcDNxLW51TjBvS3BUekxBZHRLTU5tZGg5MW9kUzJ6UTI3Qmx3bWxPRjMxS0NR?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "U.S. launches \"completely successful\" strike against Cuba: Trump - Japan Wire by Kyodo News",
+     "desc": "U.S. launches \"completely successful\" strike against Cuba: Trump Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJb1Fyb2dJdmVkZi1jM0ZtcGlWVUhtcjk0eWJjSmhHdFdoeDlBMEtoaTIzZWZkdmtfcjVRWnlzUjMzOUFvbkFGUGRGS0lfZ2l6NjJ3b1dfSlJpQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "ハバナで6回爆発音 キューバに攻撃、1人負傷 各国が米を批判",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/030/319000c",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバ・ハバナに巨大な火柱、未明の首都緊迫 市民らSNSに投稿 - 日本経済新聞",
+     "desc": "キューバ・ハバナに巨大な火柱、未明の首都緊迫 市民らSNSに投稿 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iRFE0RWhOTVh4R0xCRW5hdndHLWJyRDdMUGNSVzA2dFdsU1phcVRSREhfRF9oSzJuRE03Q0x4bElYVncyY29iaVFqNG1ILVd2U0tyaE9Md3NSd1gySmNSbXR3RlE2d2tibFFtTg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-17",
+   "title": "プーチン氏、フィンランドへのミサイル侵入認める",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 4,
+    "2026-12-29": 26
+   },
+   "peak": 26,
+   "worldScore": 26,
+   "worldCoverage": "8/17",
+   "jpScore": 24,
+   "jpCoverage": "2/6",
+   "gap": 2,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+     "desc": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.",
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says",
+     "desc": "On Sunday, the Finnish Border Guard announced that after an examination of the impact site in Pyhäjärvi, it had been determined that the missile involved in the incident was a Russian Kh-101 cruise missile.",
+     "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+     "desc": "Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb said in a statement that the two leaders had spoken by phone at Putin’s initiative, and that key allies had been informed before the call. “President Putin acknowledged that it was a Russian missile that had entered Finnish airspace due to a technical malfunction,”...",
+     "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 1,
+     "title": "Putin admits Russian missile crossed into Finland",
+     "desc": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+     "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
+     "desc": "Putin confirmed that a Russian AN-124 military aircraft had entered Finnish airspace for about three minutes and apologised to Finland in a phone call.",
+     "url": "https://www.straitstimes.com/world/europe/russias-putin-admits-finland-missile-incursion-blames-technical-fault",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident - AP News",
+     "desc": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident AP News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Finland Says Putin Admitted Missile Entered Country Due to Fault - Bloomberg.com",
+     "desc": "Finland Says Putin Admitted Missile Entered Country Due to Fault Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkVobl9PM3dfSTlmSkhRQklTMWw2N1FBQ0VJYUJDbWg4ZFZic3RJLWVtbHNZUWYyOHRqdnJzSzdhNWp0VDR2SEhLMFJiU1ZWSzdfNVktMnhkVlpjYUJmWDBtUUk2dUpCWHNMaUV5a2RwaGhvTUU0LUdYUlE1bUQ1eFB4b0pIOTExWTVIMEdpQ3hXUjJkMnJQNnluWjAySHNpb1NaM1Z6OHVtd0NaWHgwb3JNZTVGZw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Putin admits Russian missile strayed into Finnish airspace - Financial Times",
+     "desc": "Putin admits Russian missile strayed into Finnish airspace Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZIVzhaQl84MmZUU05YTmdQMkUxNWUzcWFYcHdiYTQ5T2hZV2lCZHVUY2g0cEVSYlNlSEtGQlNfZlRxY01yQWVlT1ZrLVBoVXBFOWxPNXhFdm5YcUNiWmdSMDQ3QzZmeUJzWThCUlhEaHhFMmFYQThIS3lPYVNxdUpIeGQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.91,
+     "title": "ミサイルの領空侵入認める プーチン大統領「技術的不具合」(共同通信)",
+     "desc": "【モスクワ、ロンドン共同】ロシアのプーチン大統領は28日、フィンランドのストゥブ大統領と電話会談し、ロシア軍の巡航ミサイルが23日にフィンランド領空に侵入したことを認めた。「技術的な不具合」で飛行経路",
+     "url": "https://news.yahoo.co.jp/articles/0e9c53236c1014e33fdcf0a1d2252ec6280af67c?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "プーチン氏、フィンランド領空へのミサイル侵入認める「技術的不具合」 - 日本経済新聞",
+     "desc": "プーチン氏、フィンランド領空へのミサイル侵入認める「技術的不具合」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zNnJtcnN5YklIT2NGLVQ5ejJtcFZuV1FHV1QyMkVidXpVNi1YSkpJd3hfUE55U1ptWFJPSUhUQks1bmRUZDdFX0twT2xBUGlwcVhGT05zT1FfOUx6YVFPV05HMEdwOWUtM1Fzaw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-24",
+   "title": "ハシナ元首相、帰国を試みるも阻止される",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 25
+   },
+   "peak": 25,
+   "worldScore": 25,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 25,
+   "jpenCoverage": "2/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 1,
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "desc": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+     "desc": "Ousted prime minister seeks to return despite facing death sentence at home.",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.85,
+     "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "desc": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.86,
+     "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "desc": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India.",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts - AP News",
+     "desc": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India - Financial Times",
+     "desc": "Bangladesh’s Sheikh Hasina blocked after attempting return from India Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZ4emNnNmk5MG5yOGdzejBOcHVOV0szQ1pZSjA1N2ZCTEVSZVRRbDZKbGo4Z0lnb3VYUDlsUmhnUHE3VndxaWN3OUpKQ25KQ19YTmlzUEttZ0tUZEVjOUtZZDlCVFZVYk9YM1dWMDNUWkRWR1lURXktSTh1d0c0MnlUWmY?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country - Nikkei Asia",
+     "desc": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHM3SGtpUEN6RGxGdHEwa2NsdlBLRHd5R2VMZTZJbVBjcHFibGttZDVZb3lncWY2Zk9ZbTR5ZTRGcUpyN1l4cjNxSkZmYkViMXU3VEZNQ3I2ZWVQQlFhNDZwOG9zVEpRX05ESkxmNy1SRGRSbE8ycmo3NDIzTDNJeW1UeVk4VGd2dUZzMndiVUZWV2RqQkJmTXNUTXJpWkY0b2FHVHlQWV9GbzhWaW0zd3VVclRRVFZadlNXd25FbE5GSzA2U2c?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says - The Japan Times",
+     "desc": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclhseW9jdG0yTVlMRzFuSmdnbFRvQmZ5b2wxejFkM1RKNWtPbGJGY2JadFNWc0Rpanl4RnRtNHNfV25xdnhWemcwNEY5OW1KS2ZwN1VJRTd2MzVCeHVORW9YM05PSDdEcTNfbVNhN013S1ozRmlNSEVEV1Z0V0Zha3hONDMxV2IwMy1SZ1pYVWw0dVIyaFJxRjdsdEFGZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-05",
+   "title": "トランプ氏、キューバ攻撃の理由を説明",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 24
+   },
+   "peak": 24,
+   "worldScore": 24,
+   "worldCoverage": "6/17",
+   "jpScore": 44,
+   "jpCoverage": "4/6",
+   "gap": -20,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+     "desc": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 1,
+     "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+     "desc": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump gives shifting justifications for Cuba strikes",
+     "desc": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
+     "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 1,
+     "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+     "desc": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+     "desc": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump gives shifting justifications for Cuba strikes",
+     "desc": "The US president justified US strikes on Cuba by saying the Communist-run island posed a direct threat to America, but left a host of questions unanswered.",
+     "url": "https://www.straitstimes.com/world/united-states/trump-gives-shifting-justifications-for-cuba-strikes",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "トランプ氏の「公約通り」キューバ攻撃 地上侵攻の可能性も",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/030/318000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.71,
+     "title": "トランプ氏 キューバ攻撃「完全な成功」ドローン開発「到底容認できず」と攻撃正当化(テレビ朝日系（ANN）)",
+     "desc": "アメリカのトランプ大統領はキューバ攻撃に関する記者会見を開き、「完全な成功を収めた」と主張しました。アメリカ トランプ大統領「今回の攻撃で完全な成功を収めたと報告できることをうれしく思う。完璧な作戦だ",
+     "url": "https://news.yahoo.co.jp/articles/60a7670b1750af70296c7bfcd0dd6ef81fc31cfe?source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.9,
+     "title": "米大統領会見 キューバ攻撃正当化",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「キューバは残忍な独裁国家」 トランプ大統領のSNS投稿全文 - 日本経済新聞",
+     "desc": "「キューバは残忍な独裁国家」 トランプ大統領のSNS投稿全文 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yWFJrY29pa0lCbmRJd0dCSmlsNEhJTy04aHgyM3ZrcWVsc2FTN0FpSloxWFF4cXd6SklzVnRFQ3J0TUh1MHBaZEQ2QTV1TzdnZHB6dGxaMXpucG42a0d6Yzl0SGlLUk9NT1pLdw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-04",
+   "title": "米議会でキューバ攻撃への批判相次ぐ",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 12,
+    "2026-12-29": 22
+   },
+   "peak": 22,
+   "worldScore": 22,
+   "worldCoverage": "8/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 14,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US Congress reacts to Trump’s military attack on Cuba",
+     "desc": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.3,
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "desc": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba",
+     "desc": "US Democratic lawmakers vowed on Monday to challenge President Donald Trump’s military action against Cuba, just six days before their party takes control of both chambers of Congress, setting the stage for a showdown over presidential war powers. The strikes also prompted questions from members of Trump’s own Republican Party about the justification for the operation and his decision to proceed without congressional authorisation. Trump announced early on Monday that the US had launched...",
+     "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Lawmakers warn Trump against military action in Cuba",
+     "desc": "A U.S. warship has been spotted off Cuba&#039;s coast, one of several recent military moves by U.S. forces. Many lawmakers are warning President Trump against military intervention on the island nation. Olivia Rinaldi reports.",
+     "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba strikes spur US Democrats to seek limits on Trump’s war powers",
+     "desc": "Senior congressional Democrats said they had not been consulted and the timing of even texted notifications was not clear.",
+     "url": "https://www.straitstimes.com/world/united-states/cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+     "desc": "Cuba strikes spur Democrats to seek limits on Trump's war powers Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Democrats Face Question of How to Halt Trump’s Global Strikes - Bloomberg.com",
+     "desc": "Democrats Face Question of How to Halt Trump’s Global Strikes Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWUzSzJlSWZWdXY1SzNCMjhodnlEV2dDTkY4M20tN0ctOU9USjRMa0RWalFzVUZUWWtIWVppTi1uQThQY1M3N2M4MTNLRWZmZks2S04ybmRMNEZDWFhrWW5JdEdGcTdMUVJRdmgyUlI5M19lV29FSGxzVGd5QTV5UzVkQV9IRk9GZEpYUGJlVDVtTWI1bHNfMVN3X3g5MVN3ZUp0WnczdWtXM2VfbUl1QnJ3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Donald Trump’s Cuban strikes draw outrage from US lawmakers - Financial Times",
+     "desc": "Donald Trump’s Cuban strikes draw outrage from US lawmakers Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y1b055UkhNNTNJdjI4RlBka1EtekFjVXNoYU5pT0hxNzR0S0p0VEN2SV9ua1FjMUdlRTFsV1FTSWZhQjJhZzhXWmdIVEUwbDIzYmM0LWFuOUZ2eHNMOFZLbHptblR1Q0FTMzNZOHB6dlVaMV95QjFUdi0tNDZCMkpaU1E?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "米議会、承認ない攻撃批判 キューバ系議員は支持",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122801069&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261214-06",
+   "title": "イスラエルで反政府デモ、逮捕と負傷相次ぐ",
+   "firstSeen": "2026-12-14",
+   "daysSeen": 8,
+   "history": {
+    "2026-12-14": 30,
+    "2026-12-15": 11,
+    "2026-12-17": 10,
+    "2026-12-21": 45,
+    "2026-12-22": 9,
+    "2026-12-23": 9,
+    "2026-12-28": 34,
+    "2026-12-29": 20
+   },
+   "peak": 45,
+   "worldScore": 20,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 20,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.53,
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.91,
+     "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+     "desc": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+     "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "desc": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel’s Netanyahu calls for more anti-government protests",
+     "desc": "Former Israeli premier Benjamin Netanyahu called on Monday for more protests against his successor Gadi Eisenkot, whose government has struggled to contain the violence that marred earlier rallies. Netanyahu, who lost office following October elections, has spent recent weeks denouncing his successor’s government as illegitimate because of its reliance on parties representing Israel’s Arab-Israeli minority. He has called for regular protests, including on Saturday, when thousands took part in...",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+     "desc": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot&#039;s government took office on December 10.",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news - AP News",
+     "desc": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news AP News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-14",
+   "title": "カメルーンの群衆事故、死者21人に",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 43,
+    "2026-12-29": 20
+   },
+   "peak": 43,
+   "worldScore": 20,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 20,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.81,
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "desc": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.65,
+     "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "desc": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+     "desc": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional government toll.",
+     "url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.44,
+     "title": "At least 21 die in stampede before rapper's concert, say authorities",
+     "desc": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.",
+     "url": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "At least 21 dead in stampede ahead of French rapper&#039;s concert",
+     "desc": "A stampede in Cameroon&#039;s capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people - AP News",
+     "desc": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people AP News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-08",
+   "title": "米、キューバの新指導部との協議を模索",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 17
+   },
+   "peak": 17,
+   "worldScore": 17,
+   "worldCoverage": "5/17",
+   "jpScore": 11,
+   "jpCoverage": "1/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.61,
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.8,
+     "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+     "desc": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+     "desc": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.",
+     "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump’s Cuba Gambit Lacks a Clear Endgame - Bloomberg.com",
+     "desc": "Trump’s Cuba Gambit Lacks a Clear Endgame Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDBFaEVFUVd0SjlkbW84a21wN1VfMGwybkFrekl1YU1aaHJ0ekJuVThpXzJQb1QyM2lrSmM4bjhlODVZMXFTZXFiclNFN0wtUk91a3FNY2VMOXg4TEswZ1FLV3RjZW15dXlzdlZWUEd0Z0xESDZWNTZaYmdrQk1LSTBWaklwOFJMUHBueVpLYTNCRUlmbW5fMkR5VFZyNmJHUFoydThvcnlpaG1tY0RIdjQxTERWU0Y4QzNyck4xVkdEcHM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes - Financial Times",
+     "desc": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVBNzZzUThKcElrY080cHFDcDFwYnNnMUNCNkd6VUZOLWRyMTNvYWk4RnJkbEI3bWdGdm01ZkVVXzRZTnlBR3R2anNTSFJxcU9BYnctMW40QmFIbTdvZnNsTjU2TWxZUnJ4LWdMMTVUZmNFRW5wWGNqbW9DWThsOGRMRng?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.65,
+     "title": "トランプ氏「自由なキューバを望む」 体制転換に含み、ルビオ氏が近くキューバ側と協議(産経新聞)",
+     "desc": "【ワシントン＝杉本康士】トランプ米大統領は28日、キューバ攻撃に関する記者会見で「キューバが国民のための自由な国になることを望んでいる」と述べ、共産党独裁体制の転換に意欲をにじませた。ルビオ国務長官が",
+     "url": "https://news.yahoo.co.jp/articles/dd06b0b116d6b135e96709ee309d2f8ab314d0d7?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-12",
+   "title": "マイアミでキューバ系住民が攻撃を歓迎",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 17
+   },
+   "peak": 17,
+   "worldScore": 17,
+   "worldCoverage": "6/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 17,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.42,
+     "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
+     "desc": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Miami’s Cuban diaspora rallies in support of Trump after US strikes on Cuba",
+     "desc": "Cuban-Americans gathered in Miami, Florida on Monday, chanting slogans in support of US President Donald Trump and calling for an end to communism in Cuba while waving US and Cuban flags, following recent US military strikes on the island.",
+     "url": "https://www.france24.com/en/video/20261228-miami-s-cuban-diaspora-rallies-in-support-of-trump-after-us-strikes-on-cuba",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
+     "desc": "Hundreds in Miami’s Little Havana celebrated US strikes on Cuba, backing Donald Trump and calling for freedom as Havana condemned the attack.",
+     "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
+     "desc": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported hearing at least six explosions coming from the city’s port in the early hours of Monday, as American fighter jets struck a naval shipyard in Casablanca – Spanish for “White House”. In scenes reminiscent of those captured in Caracas nearly...",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Miami's Little Havana erupts in celebration after US strikes on Cuba - Reuters",
+     "desc": "Miami's Little Havana erupts in celebration after US strikes on Cuba Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTI4ajlNYVdCUFFENTAzWFRpRHdzbFFaSUxEZTQ2VmUtbjRqd2M3WHZDS2ZkT2hKUHp5bUpCd3VfUjhXb1NOajE4Z2lNWEU2b0tYTjVUU2x4aktFbTlSRFRsU3ltTF9IdzNBQlozY01ZZDhoSm01cTlrbC1BcGZBQ3BRcjM0LWk0MFBJdXhMc3JoREZaMS1UTW5XNnpUc0FnQ1Q1NHFPN1ZEb3ZtbEVRcWZB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern - AP News",
+     "desc": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern AP News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261223-04",
+   "title": "対中AI半導体規制法、署名なしで成立へ",
+   "firstSeen": "2026-12-23",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-23": 19,
+    "2026-12-25": 16,
+    "2026-12-29": 17
+   },
+   "peak": 19,
+   "worldScore": 17,
+   "worldCoverage": "5/17",
+   "jpScore": 10,
+   "jpCoverage": "1/6",
+   "gap": 7,
+   "jpenCoverage": "2/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.96,
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+     "desc": "Just three days after pledging to sign sweeping legislation tightening chip export controls on China, US President Donald Trump has reversed course. Calling the bill “ridiculous”, he said on Sunday he would neither sign nor veto it, allowing the measure to become law without his signature in early January. The back and forth underscores the delicate balancing act Washington faces: curbing China’s access to advanced chips while protecting American chipmakers’ commercial interests – and avoiding...",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump says he won’t sign chips export control bill but it will become law without him - AP News",
+     "desc": "Trump says he won’t sign chips export control bill but it will become law without him AP News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "How China Can Hit Back at US Over New AI Chip Curbs - Bloomberg.com",
+     "desc": "How China Can Hit Back at US Over New AI Chip Curbs Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Donald Trump says China export controls bill will become law without his signature - Financial Times",
+     "desc": "Donald Trump says China export controls bill will become law without his signature Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Trump says he will let China chip curb bill become law without signing it - Nikkei Asia",
+     "desc": "Trump says he will let China chip curb bill become law without signing it Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdFNxT1ZFTEc1UnNUT21aNnF2T1gwcER3QjZLVjhIUlB5bWdnNlAxQXBIYzE5YnlGLXlJdURnOVJBVENlN3VremZhaU5NeWZnVWVQb2VKX0hsWUotRjVWUDRiaTVGdkJtNFZ1YWszVkJuMGtqMlJmX1NZY0JVREM4N1ZNY2FMTVpYSE81TERsLTRxSjl2MVpUZXBkWGlxZFU3bjg4WUVyaFBGU2hUT244S24tOUcwajlPVkE2cGh3LVVldGN2T05hZVRJMjd2MmdrektHdExLeVVpWjI4U2d1aUVB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Trump will not sign China AI chip bill but will let it become law - The Japan Times",
+     "desc": "Trump will not sign China AI chip bill but will let it become law The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGJfeWlSbDFDTEdhREN0UUlGYTBjLTIyNlhDaG8tNjIzZkplSy1ESHNycnlCTFlWVW43cmNaNFdwQ3Q2ejl1a3BBdUhGeThCN3pwcmZKZEFCMmpBOFQtU29vNlV0MVpqeDE3d3BXOFF2Y25xaGY4Z3c3cUtLM2dsc1hiM09QdWIwaUFILQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.59,
+     "title": "中国外務省 アメリカの先端半導体輸出規制強化に対抗措置を示唆(テレビ朝日系（ANN）)",
+     "desc": "アメリカによる中国などに対する先端半導体の輸出規制法案を巡り、中国外務省は規制が強化される場合には対抗措置をとると反発しました。 アメリカのトランプ大統領は27日、先端半導体の中国などへの輸出規制を強",
+     "url": "https://news.yahoo.co.jp/articles/72248f1ab5b1b61cf1c1bbad8c8ed9283982cc3d?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-03",
+   "title": "米とキューバが報復の応酬を警告",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba is forced to fight on two fronts",
+     "desc": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
+     "url": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.56,
+     "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+     "desc": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+     "desc": "",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+     "desc": "Cuba&#039;s prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+     "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump warns US could go ‘all the way’ as Cuba’s leaders vow to fight",
+     "desc": "",
+     "url": "https://www.straitstimes.com/world/trump-warns-us-could-go-all-the-way-as-cubas-leaders-vow-to-fight",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-14",
+   "title": "キューバ攻撃・半導体規制で株安",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 15
+   },
+   "peak": 15,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+     "desc": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Wall Street slips and dollar rises after US strikes on Cuba",
+     "desc": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.",
+     "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Investor risk aversion flares after US attacks on Cuba - Reuters",
+     "desc": "Investor risk aversion flares after US attacks on Cuba Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US stocks slip following US strikes on Cuba, pullback in big tech stocks - AP News",
+     "desc": "US stocks slip following US strikes on Cuba, pullback in big tech stocks AP News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com",
+     "desc": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-18",
+   "title": "露軍の夜間攻撃、ウクライナで死者と停電",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 21,
+    "2026-12-29": 15
+   },
+   "peak": 21,
+   "worldScore": 15,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 15,
+   "jpenCoverage": "1/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+     "desc": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in &#039;unintentional&#039; incident.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+     "desc": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+     "desc": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian attacks kill 10 in Ukraine",
+     "desc": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
+     "desc": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire AP News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Russia resumes Ukraine attacks after two-day Christmas truce - The Japan Times",
+     "desc": "Russia resumes Ukraine attacks after two-day Christmas truce The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdWd4X2tFZmZWclpsSjVBUnE3d05KVDRCdmFYZ1dVdkhYLUVETFltRlVOTmhoZDJkTjFsUXNNMlZKMHpQamJPaG8ySXlSQkhKNzZmcFhxMVVObjZtbUMwXzN4RXI5THNrMlRfV0tzTndxalpZUnl0WkVyRHI4WXRFelVGSmEtV0ho?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-06",
+   "title": "キューバの無人機脅威を巡る疑問",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "5/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.46,
+     "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+     "desc": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+     "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+     "desc": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+     "desc": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US strikes on Cuba: Destroying drone programme is \"a pretext\"",
+     "desc": "The United States has attacked a military shipyard in Cuba, with US President Donald Trump saying it was meant to destroy the island nation’s drone and missile program. We discuss that with our guest Emily Morris from the University College London's Institute of The America (UCLIA)",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US strikes on Cuba signal a new pre-emptive military doctrine against drones",
+     "desc": "The Trump administration is taking no chances despite murky intelligence on Cuba's drones.",
+     "url": "https://www.straitstimes.com/world/us-strikes-on-cuba-signal-a-new-pre-emptive-military-doctrine-against-drones",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-18",
+   "title": "世界の首脳らがキューバ攻撃に非難",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 14
+   },
+   "peak": 14,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.84,
+     "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+     "desc": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump’s Cuba strikes trigger global backlash",
+     "desc": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. Cuba is the third country he has attacked this year after Venezuela and Iran. Cuba said it held no offensive weapons at the site and that one person was injured. Hours later, Foreign Minister Bruno...",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Turkey stands against US attacks on Cuba, ruling party spokesman says - Reuters",
+     "desc": "Turkey stands against US attacks on Cuba, ruling party spokesman says Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA0WFRPbEEtaGM5Rnd3MTlNVU4xX3ZMdWhCdC1FVmQ4a2U1cEQ4TVU1M1hJQWx6Q0hSMkZmYlFQaE01M1drWVJNd2kwZ3MybHNpUlpZejFQMzZ3eHYzcWhROS1pOTV0MTJseTRQU2JMdUxVclNHNjI2WmJuWTNOV2tHZDVpUWxMNzJ5MnRpY1hOdVhKOWNJa3hmRVBFSmdfUkhDcV9tUXhBb0k?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "World Leaders Join Condemnation of US Strikes on Cuba - Bloomberg.com",
+     "desc": "World Leaders Join Condemnation of US Strikes on Cuba Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLXdLVy1ucW5vNUpfRE80N0ZEZkpBMlNaMXZlRlB6WWx5ZzJPeGIwVktoWVlzT0tFOUNXOHBjR28tY1daNDcxbzkzRHF2dTNtY3BnUTV4UzczVHFkWWl2dnlqWm54VUZ0bHFLemFTdlhCRnI0RFJwQm5HU04zX3BrNElXSEpjRWxUWHZEam9HNWd3dkFLNTJGY1ZDZ216UzFlQnFFV1JxcF84WHBwb3c?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-01",
+   "title": "セルビア大統領選、学生支持候補が勝利宣言",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 39,
+    "2026-12-29": 14
+   },
+   "peak": 39,
+   "worldScore": 14,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 14,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.84,
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia's student movement declares victory in presidential election",
+     "desc": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
+     "desc": "Official results are yet to be released in Serbia's presidential election, but the Student List has declared a sweeping victory for its candidate, Radomir Saicic. The announcement comes just two months after the movement brought an end to Aleksandar Vucic's 14-year political dominance. The 65-year-old former chemistry professor celebrated what he described as the first election in a long time to be held in a \"normal, fair atmosphere\". Eliza Herbert takes a closer look at the man who could soon lead Serbia.",
+     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election - AP News",
+     "desc": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261209-04",
+   "title": "シンガポール、Megaspeedを起訴",
+   "firstSeen": "2026-12-09",
+   "daysSeen": 7,
+   "history": {
+    "2026-12-09": 40,
+    "2026-12-10": 28,
+    "2026-12-11": 9,
+    "2026-12-16": 10,
+    "2026-12-17": 6,
+    "2026-12-25": 3,
+    "2026-12-29": 13
+   },
+   "peak": 40,
+   "worldScore": 13,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 13,
+   "jpenCoverage": "1/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.92,
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.77,
+     "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+     "desc": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+     "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+     "desc": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips.",
+     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+     "via": null
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Singapore charges Megaspeed over $161mn Nvidia chip server transfers - Nikkei Asia",
+     "desc": "Singapore charges Megaspeed over $161mn Nvidia chip server transfers Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDRPclRRTnQ4ek9WTWpiU3ZveHpOOFowZ2QwYWRycnVhS01XREY5Y1lrWFd2VmNwWmZYazZWNTdoLU0tNXpEODN0ZVNYTVNqZFRGOXp3QXAweDAzS29PX0U5ZmM3RGRyVXYxNGs5X2g4UGd6VUlJeklSSmlyTmUxSWJfdHdDTUdVdmRJdWN3ZWlYSDZ2UXhlcllYU2l3UDVtUGkwR3VUTUNJckhXNGhtOGpNVUlhZw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-25",
+   "title": "カリフォルニアのシク教寺院で銃撃、6人負傷",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 12
+   },
+   "peak": 12,
+   "worldScore": 12,
+   "worldCoverage": "4/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 12,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+     "desc": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Shooting at California Sikh temple leaves 6 hospitalised",
+     "desc": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin County Sheriff’s Office said. Six people were taken to an area hospital, according to police, but details of their injuries were not immediately available. Police have arrested one suspect and are trying to determine what role they played in the attack, said...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Six wounded in shooting at Sikh temple in California - Reuters",
+     "desc": "Six wounded in shooting at Sikh temple in California Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Shooting at a Northern California Sikh temple leaves 6 hospitalized - AP News",
+     "desc": "Shooting at a Northern California Sikh temple leaves 6 hospitalized AP News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-06",
+   "title": "イスラエル空爆、ヒズボラ指揮官が死亡",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 42,
+    "2026-12-29": 11
+   },
+   "peak": 42,
+   "worldScore": 11,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 11,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.77,
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "desc": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.58,
+     "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+     "desc": "Israel has warned it will strike its enemies \"with an iron fist and without mercy\" after killing Hezbollah's chief of staff in Lebanon.",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-13",
+   "title": "各地で米のキューバ攻撃に抗議デモ",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 10,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Indian students detained during protest against US strike on Cuba",
+     "desc": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+     "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.62,
+     "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+     "desc": "",
+     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+     "desc": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+     "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-22",
+   "title": "トランプ氏「台湾は中国の一部」と発言",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "2/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 2,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.94,
+     "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+     "desc": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+     "via": null
+    },
+    {
+     "id": "sky",
+     "name": "Sky News",
+     "region": "world",
+     "weight": 0.72,
+     "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+     "desc": "Donald Trump has said he won't sign a \"ridiculous\" law introducing tougher controls on exports of advanced computer chips.",
+     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "トランプ氏「台湾は中国の一部」 議員宛てメッセージで",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122800620&g=int&m=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-30",
+   "title": "植松聖死刑囚の死刑を執行",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 10
+   },
+   "peak": 10,
+   "worldScore": 10,
+   "worldCoverage": "3/17",
+   "jpScore": 41,
+   "jpCoverage": "4/6",
+   "gap": -31,
+   "jpenCoverage": "3/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.73,
+     "title": "Japan executes man who stabbed 19 people in a care home",
+     "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Japan executes mass killer who murdered 19 disabled people",
+     "desc": "Japan executed two death row inmates, including a man convicted of killing 19 disabled people in a knife attack at a care home in 2016.",
+     "url": "https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Japan executes 2 death row inmates including 2016 care home killer - AP News",
+     "desc": "Japan executes 2 death row inmates including 2016 care home killer AP News",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Japan executes 2 death row inmates over murders in 2016, 1992 - Nikkei Asia",
+     "desc": "Japan executes 2 death row inmates over murders in 2016, 1992 Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzZJOHh4QVpUMGt4LTc2VXNObEhjc3NRWEd0SjlZMW9Ec0pRcDllalZNeWhvS0xNNzk3U2hYeE5XSWNyeTVaNkVVbFFWR19YZ0lCbm9CMEVjZ2hrVVUyZzdiRXVSWWctc0t5UEtmUDM4anhnVVU0Q2ZhOUJxb21tQmRMRjlySkVCSjF5SEN5RmkwMzhkYzhNSllESmNVeEdCY29oYg?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Japan executes 2 death row inmates over murders in 2016, 1992 - Japan Wire by Kyodo News",
+     "desc": "Japan executes 2 death row inmates over murders in 2016, 1992 Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Q0VzSXBkTk4xbHpSRHBOUEtkaFEyZ1VrbXZrdTl3UTY3LXp1anVFS0lYOEF1WS02RDdOT0FoNGFxWmNGdWNTRzQwTWdkbmt1NXU0XzA4d19pQQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Sagamihara mass murderer executed along with killer of two - The Japan Times",
+     "desc": "Sagamihara mass murderer executed along with killer of two The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjhtRjVjeDN6ZWU0U3U3SkFFQmpuRDhrNXNKQkZaTmZXUWRfVDkxeDJ0ODVSOF9XWWpocjVlNXMtOUxwVVFHTjNGXzktWnk5WDNXU1JZRVNlOENGTTRIdmRMbzh4ZWREeTFtUUtCOVZmaU8wN1F5SG9mQWgxNDgtWjdxZGoyQlFyUnVtQS1RbE5QSDVKUHBXUXljbEc?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "「美帆は戻ってこない」「遅かった」 植松聖死刑囚の死刑執行に遺族",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDX0HRJVDXUTIL004M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "植松聖死刑囚の死刑を執行 法相「理不尽な動機で尊い命奪った」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/040/336000c",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「最後まで反省の色が見えず」遺族ら批判 植松聖死刑囚に刑執行 - 日本経済新聞",
+     "desc": "「最後まで反省の色が見えず」遺族ら批判 植松聖死刑囚に刑執行 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3WG9qX3plOGhDaWZsN2ctLUpNQ3hzSUtsLV92UGxqWUdhTml2RFU5WDNIMjVaQURvcGI3UkdPNl9kTmQ4LWtQSjZpQ0NPRlVkcXlXZjR1amxKc2pKNFIyaTV4d2daUF94c2lobg?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.7,
+     "title": "植松死刑囚の刑執行 遺族らの願い",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-02",
+   "title": "キューバが米と断交を表明",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 57,
+   "jpCoverage": "5/6",
+   "gap": -48,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+     "desc": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba orders US diplomats out of Havana after early morning attack",
+     "desc": "Cuban Foreign Minister Bruno Rodriguez Parrilla announced the move at a press conference on Dec 28.",
+     "url": "https://www.straitstimes.com/world/cuba-orders-us-diplomats-out-of-havana-after-early-morning-attack",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba Severs Diplomatic Ties With US After Airstrike on Havana - Bloomberg.com",
+     "desc": "Cuba Severs Diplomatic Ties With US After Airstrike on Havana Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmQ3eWRQX0kwbGh1SWdGYjA4T3hQcTdrMkpoX2VhWVpiN1BmVmwtajRMT05mOUV2ZHdhZ0FVSnRLbDJTLW1LNXlnbkI3R3dVUU1kUjlMMGRLSWVRVXBOZl8taXlnNnRMN2YzS2tEVEtYVV9iRFczNnNFRThqSmNmNDVnSjZLeWp5STdGVGN2UHpZbmpaNW9DNWZtWWFXRVNxdzFkOUEtYmdNUENSd0VNekx3?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバが米と断交 軍事攻撃を受け表明、外相「国のため戦う」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261229/k00/00m/030/005000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバ、米との外交関係断絶を発表",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122801088&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.94,
+     "title": "キューバ大統領も米国との断交表明(共同通信)",
+     "desc": "【サンパウロ共同】キューバのディアスカネル大統領は28日の声明で「外交関係は両国の協力や平和の道を探るために築かれるものだ」と強調し「攻撃する国と関係を維持することはできない」と述べ、米国との断交を表",
+     "url": "https://news.yahoo.co.jp/articles/104625a3b113258f613a65c29b67cdcf7a9e1855?source=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 1,
+     "title": "キューバ外相 米との外交断絶表明",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバ、米国と断交表明 大統領「侵略を撃退」と徹底抗戦を宣言 - 日本経済新聞",
+     "desc": "キューバ、米国と断交表明 大統領「侵略を撃退」と徹底抗戦を宣言 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1idFVtUW4wUlNQdThJMHFsd3p6cGxJUW1kaURKMmlxZVc4SVJxN2FhQTd4OE9wQUcxOXJxTVMwVmRkT2FoUF9zc3hsVGpsVnE2X3hmQXRqbFJILWFTZUVqREo1NGkwMGJEajFSWA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-07",
+   "title": "ディアスカネル大統領、米の正当性を否定",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
+     "desc": "",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+     "desc": "Dec 28 - Cuban President Miguel Diaz-Canel said on Monday the US government is seeking to \\\"exterminate\\\" his country and that Cuba's leadership will not stop in defense of their country.",
+     "url": "https://www.straitstimes.com/world/cuban-president-diaz-canel-says-us-government-seeking-to-exterminate-cuba",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
+     "desc": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-09",
+   "title": "米とキューバの対立の経緯",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+     "desc": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US-Cuba: A history of tensions between two neighbours",
+     "desc": "Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another. Their relationship, however, has repeatedly brought them close to conflict. Solange Mougin looks back at decades of tensions between Washington and Havana.",
+     "url": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
+     "via": null
+    },
+    {
+     "id": "abc-au",
+     "name": "ABC Australia",
+     "region": "world",
+     "weight": 0.56,
+     "title": "The moments that defined the US volatile relationship with Cuba",
+     "desc": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.",
+     "url": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-10",
+   "title": "キューバ攻撃で航空便の運休・遅延",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Major airlines halt flights to Cuba after US air strikes",
+     "desc": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
+     "desc": "The disruptions come on top of severe weather that is already snarling flights across much of North America.",
+     "url": "https://www.straitstimes.com/world/united-states/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US strikes, Cuban airspace bans raise fears of regional flight delays - Reuters",
+     "desc": "US strikes, Cuban airspace bans raise fears of regional flight delays Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-20",
+   "title": "専門家、キューバ攻撃は国際法違反と指摘",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 9
+   },
+   "peak": 9,
+   "worldScore": 9,
+   "worldCoverage": "3/17",
+   "jpScore": 8,
+   "jpCoverage": "1/6",
+   "gap": 1,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Experts say US strike on Cuba violates domestic and international law",
+     "desc": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Experts see US attack on Cuba as a violation of international law",
+     "desc": "Cuba’s UN ambassador denounced the strikes as “an unjustified act of aggression”.",
+     "url": "https://www.straitstimes.com/world/experts-see-us-attack-on-cuba-as-a-violation-of-international-law",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "The US strike on Cuba was almost certainly a violation of international law, experts say - AP News",
+     "desc": "The US strike on Cuba was almost certainly a violation of international law, experts say AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "［社説］米国のキューバ攻撃 秩序壊すルール無視の愚行を非難する - 日本経済新聞",
+     "desc": "［社説］米国のキューバ攻撃 秩序壊すルール無視の愚行を非難する 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kVEhjSGJWNGVPeFBsT3ktZUZEdmVKOXBaUzNILXd1WTlXeHVvY196NWloZndoSUx2YmFSVHBRc2dFSXN2dFlkUC01WGFUWHZyUVJ2T042UHEtY0h4VU1XQnhJSURndE1rZTJaUQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261223-02",
+   "title": "ウクライナ、自国製ミサイルで露を攻撃",
+   "firstSeen": "2026-12-23",
+   "daysSeen": 3,
+   "history": {
+    "2026-12-23": 15,
+    "2026-12-28": 11,
+    "2026-12-29": 9
+   },
+   "peak": 15,
+   "worldScore": 9,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 9,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "bbc",
+     "name": "BBC",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "via": null
+    },
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.71,
+     "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+     "desc": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-16",
+   "title": "中南米、キューバ攻撃で対応割れる",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 8
+   },
+   "peak": 8,
+   "worldScore": 8,
+   "worldCoverage": "2/17",
+   "jpScore": 29,
+   "jpCoverage": "3/6",
+   "gap": -21,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "nyt",
+     "name": "New York Times",
+     "region": "world",
+     "weight": 0.88,
+     "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+     "desc": "In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+     "via": null
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Mexico Condemns US Attack on Cuba and Vows to Maintain Aid - Bloomberg.com",
+     "desc": "Mexico Condemns US Attack on Cuba and Vows to Maintain Aid Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUlkaWdka19qX0FFQzFWQy1KcHRHcGRQVUxNNnI5ZzNTb0d2VUhSRV96X2Z3YnpiamNkSGhnQ3l2d3hLUFVVRGJaOW5kTWZSOG00SU1sWjVPeEFxU1RBMWFrSzZFQ2huZkJCUHo1Uy1kUEJOVkZ4QlJjV0pXaXBYUFEtbFZxY3JCUjhpWEpUcG9qNE1HbENiWEJxQ2hLOHgxV1JVb09xTmFVQ3A1d2c?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "コロンビア大統領、米のキューバ攻撃称賛 トランプ氏の支持受け",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/030/334000c",
+     "via": null
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバ攻撃、中南米で賛否 メキシコ、ブラジルは「反対」",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122801067&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.74,
+     "title": "キューバ攻撃 南米主要国で対応分かれる ブラジルは米国を非難 アルゼンチンは支持(テレビ朝日系（ANN）)",
+     "desc": "アメリカによるキューバへの軍事攻撃を巡り、南米の主要国で対応が分かれています。 ブラジル政府は声明で、アメリカの軍事攻撃は国際法と国連憲章に対する「明白な違反」だとして、「最も強い言葉で非難する」と表",
+     "url": "https://news.yahoo.co.jp/articles/7b19d83e508a8c97ba7ac6d9d48268529db00aab?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-10",
+   "title": "スーダン、エチオピアの内戦関与を非難",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 12,
+    "2026-12-29": 7
+   },
+   "peak": 12,
+   "worldScore": 7,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 7,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+     "desc": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "region": "world",
+     "weight": 0.61,
+     "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+     "desc": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-04",
+   "title": "キューバから反撃なし、追加攻撃は不要と",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 6,
+   "jpCoverage": "1/6",
+   "gap": 0,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US prepared for Cuba retaliation that never came",
+     "desc": "Dec 28 - The Pentagon prepared for possible counterattacks by Cuba and a risky evacuation of US diplomats from Havana before it carried out a surprise airstrike on Monday against what it said were drone facilities on the island, the US military said.",
+     "url": "https://www.straitstimes.com/world/us-prepared-for-cuba-retaliation-that-never-came",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US prepared for Cuba retaliation that never came - Reuters",
+     "desc": "US prepared for Cuba retaliation that never came Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "キューバから米軍に攻撃なしとケイン議長(共同通信)",
+     "desc": "【ワシントン共同】米軍制服組トップのケイン統合参謀本部議長は28日の記者会見で、キューバ攻撃の作戦中、キューバから米軍機や艦船への攻撃はなかったと述べた。",
+     "url": "https://news.yahoo.co.jp/articles/acadd5ae42db86edce9ba059d15bb847a9b61157?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-11",
+   "title": "米、在キューバ市民に屋内待機を呼びかけ",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US urges its citizens in Cuba to shelter in place, remain out of sight",
+     "desc": "Dec 28 - The US government urged all American citizens in Cuba to shelter in place and remain out of sight after President Donald Trump announced that US warplanes had bombed military facilities in Cuba's capital Havana on Monday.",
+     "url": "https://www.straitstimes.com/world/us-urges-its-citizens-in-cuba-to-shelter-in-place-remain-out-of-sight",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US urges its citizens in Cuba to shelter in place, remain out of sight - Reuters",
+     "desc": "US urges its citizens in Cuba to shelter in place, remain out of sight Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDBLRkxrdXBDZ1R1amZmX2dFb2Z5WVVSWk1wQ1pPMzZSZkV0SjFrLVlmT1VPSDJMU1RUM3N2N3psTGI1RjRUYmQ4ak83dDJBV0RHTEx1VXBxeDhNMkxoTWVaOFI1dTlZVzVmZ1NKblFsYWEtb3M1dkZObERKZ2xsUzM3YVVRUklZVnlKV295cW1JOUliMU9KU1F2dk91WmF1MUkwQ3BKN1JqVmpK?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-17",
+   "title": "中国・ロシア、キューバ攻撃を非難",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 22,
+   "jpCoverage": "2/6",
+   "gap": -16,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters",
+     "desc": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "bloomberg",
+     "name": "Bloomberg",
+     "region": "world",
+     "weight": 0.5,
+     "title": "China Slams US for Violating Cuba’s Sovereignty With Airstrikes - Bloomberg.com",
+     "desc": "China Slams US for Violating Cuba’s Sovereignty With Airstrikes Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEhPOXJWaE1TVEhQa3JJSWxadWtTMDdmcXI5R3RjZ0Y0MThGbXBOVGZxWF9VRXRSTVVSYUw5akJCOEhaU3dsNjRtazBTYnQzZGpOYVAyWThMeEoxbDhiYXZldXpyakRUajBtY052eWtCZzBSMENOZ2txRlNmUTIwUkpqZ3g3TWZmX1ZZd1loQUxUN1U5MDBLMUdQRjhqSTN0YmdHS3RkNEh5VXF1RVdtcGNpNW0?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "中国、米攻撃に「強烈な非難」 キューバの主権支持",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122800926&g=int&m=rss",
+     "via": null
+    },
+    {
+     "id": "yahoo",
+     "name": "Yahoo!ニュース主要",
+     "region": "jp",
+     "weight": 0.8,
+     "title": "中国・ロシア キューバ攻撃を非難",
+     "desc": "",
+     "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-19",
+   "title": "国連事務総長、キューバ攻撃を国際法違反と非難",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 19,
+   "jpCoverage": "2/6",
+   "gap": -13,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN chief Antonio Guterres condemns US strikes on Cuba, calls for de-escalation",
+     "desc": "The UN Secretary-General has called for de-escalation, restraint and dialogue between Havana and Washington.",
+     "url": "https://www.straitstimes.com/world/united-states/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
+     "desc": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "キューバ攻撃は「国際法違反」 国連事務総長、米国に対話求める",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261229/k00/00m/030/001000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.62,
+     "title": "「国際法に違反」国連事務総長が非難「世界が最も必要としないのは新たな軍事衝突」(テレビ朝日系（ANN）)",
+     "desc": "国連のグテーレス事務総長は、アメリカによるキューバへの軍事攻撃について国際法に違反するとして強く非難しました。グテーレス事務総長「本日早朝、アメリカはキューバに対して軍事攻撃を行いました。私は国際法に",
+     "url": "https://news.yahoo.co.jp/articles/3c8f180685605e4d59d6407cfa628d6a2f572bc6?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-21",
+   "title": "英・仏・EU、キューバ攻撃に懸念と自制要求",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 23,
+   "jpCoverage": "3/6",
+   "gap": -17,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "EU urges Trump to show restraint after US strikes on Cuba",
+     "desc": "EU leaders Ursula von der Leyen and António Costa have called for restraint following US strikes on Cuba, with the European Council president warning against violating international law.",
+     "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
+     "via": null
+    },
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Macron calls US strikes on Cuba a violation of international law",
+     "desc": "PARIS, Dec 28 - French President Emmanuel Macron urged the United States on Monday to show restraint regarding Cuba and condemned the strikes against the island, which he called a violation of international law.",
+     "url": "https://www.straitstimes.com/world/europe/macron-calls-us-strikes-on-cuba-a-violation-of-international-law",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "英国、米キューバ攻撃に懸念表明 「国際法の順守不可欠」",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/030/332000c",
+     "via": null
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 0.39,
+     "title": "英政府は「懸念」と「国際法の遵守」を表明 米軍によるキューバ攻撃(テレビ朝日系（ANN）)",
+     "desc": "イギリス政府はアメリカによるキューバ攻撃について懸念を表明したうえで、「国際法の遵守が重要だ」とする声明を発表しました。 イギリス政府の報道官は28日に発表した声明で、「キューバでの出来事に懸念を表明",
+     "url": "https://news.yahoo.co.jp/articles/f35652753619b9273c1ebe39d9fa12aebc1fbbab?source=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "マクロン仏大統領、キューバ攻撃は「国際法違反」 欧州から非難相次ぐ - 日本経済新聞",
+     "desc": "マクロン仏大統領、キューバ攻撃は「国際法違反」 欧州から非難相次ぐ 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4Qk01M1FOZFlmVEtHWm43NG1zeTBiWFBnM3ZOemtEY2pzX0NaUFpGOWdLcFNzTVdJbzN1V2dSUVFsWTF4OUJXUzRtN2JwdTNtSFJzTldGcjRCZWtqaHFncmg3Rkx4OHoxTjRSVA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-23",
+   "title": "米、CXMTを中国軍事企業リストから削除",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+     "desc": "The US is ⁠removing Chinese memory chipmaker CXMT from ⁠a Pentagon list of companies accused of aiding ⁠China’s military, handing one of Beijing’s leading chipmakers a victory just as Washington tries to tighten curbs on access to advanced technology. The US Department of Defence disclosed the move in a Federal Register notice on Monday. It cited an August 18 ruling by a US appeal court that found the Pentagon had violated ‌Chinese lidar maker Hesai’s rights by blacklisting it without giving it...",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters",
+     "desc": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-11",
+   "title": "トランプ氏、ソマリア向け送金の禁止を検討",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 18,
+    "2026-12-29": 6
+   },
+   "peak": 18,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US",
+     "desc": "Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest move against the country’s immigrant community. In a Truth Social post, Trump wrote: “Somali SCAMMERS... have looted BILLIONS in Welfare Dollars” and the money “routinely winds up in the hands of criminals, terrorists, and radical...",
+     "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Trump targets Somali remittances in new national security move - AP News",
+     "desc": "Trump targets Somali remittances in new national security move AP News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-26",
+   "title": "ガザの死者7万5千人、保健省発表",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
+     "desc": "The deaths were all directly linked to military operations carried out by Israel, and did not include those linked to cold, malnutrition and other factors.",
+     "url": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+     "via": null
+    },
+    {
+     "id": "ap",
+     "name": "Associated Press",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says - AP News",
+     "desc": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says AP News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-27",
+   "title": "ナイジェリアの村で武装集団が18人殺害",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+     "desc": "MAIDUGURI, Nigeria, Dec 28 - Gunmen riding motorcycles killed at least 18 people in an attack on a village in Nigeria's northwestern Zamfara state, a lawmaker and residents said on Monday, the latest violence in a region plagued by armed gangs that have killed and abducted thousands.",
+     "url": "https://www.straitstimes.com/world/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say - Reuters",
+     "desc": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-28",
+   "title": "安保理、キューバ攻撃を受け緊急会合",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 17,
+   "jpCoverage": "1/6",
+   "gap": -11,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "straits",
+     "name": "The Straits Times",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+     "desc": "Officials say the meeting of the 15-member Security Council may be scheduled for Dec 29 pending final confirmation.",
+     "url": "https://www.straitstimes.com/world/cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes",
+     "via": null
+    },
+    {
+     "id": "reuters",
+     "name": "Reuters",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Cuba calls for emergency meeting of UN Security Council after US strikes - Reuters",
+     "desc": "Cuba calls for emergency meeting of UN Security Council after US strikes Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "yahoo-world",
+     "name": "Yahoo!ニュース 国際",
+     "region": "jp",
+     "weight": 1,
+     "title": "安保理、キューバ攻撃で緊急会合へ(共同通信)",
+     "desc": "【ニューヨーク共同】国連安全保障理事会は28日、米国が攻撃したキューバ情勢を巡る緊急会合を29日午前10時（日本時間30日午前0時）に開くことを決めた。今月の議長国リベリアが明らかにした。",
+     "url": "https://news.yahoo.co.jp/articles/719041d63acbf839273dfa978ce7b5f392831846?source=rss",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-29",
+   "title": "イスタンブールで建物崩落、高速道路直撃",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 6
+   },
+   "peak": 6,
+   "worldScore": 6,
+   "worldCoverage": "2/17",
+   "jpScore": 0,
+   "jpCoverage": "0/6",
+   "gap": 6,
+   "jpenCoverage": "0/3",
+   "japan": false,
+   "outlets": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "region": "world",
+     "weight": 0.5,
+     "title": "Building in Istanbul collapses onto highway during demolition",
+     "desc": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+     "via": null
+    },
+    {
+     "id": "euronews",
+     "name": "Euronews",
+     "region": "world",
+     "weight": 0.5,
+     "title": "11-storey building collapses onto busy Istanbul highway",
+     "desc": "An 11-storey building toppled towards Istanbul's busy E-5 highway during a demolition operation on Monday 28 December 2026. Several vehicles were damaged, but no injuries were reported.",
+     "url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-15",
+   "title": "円、162円台後半 5カ月ぶりの円安水準",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.53,
+     "title": "円安、一時162円台後半に 米追加利上げ観測とキューバ攻撃で",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDX2DFRVDXULFA017M.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "円162円台後半、5カ月ぶり円安水準 米のキューバ攻撃でドル買い - 日本経済新聞",
+     "desc": "円162円台後半、5カ月ぶり円安水準 米のキューバ攻撃でドル買い 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LTVpNZHp3VlhkN2FwZWNHdkdpODEzRFpOU0RaaW53LWlWQUxxQ3lJN0R1MU5xZ0s5aVYwR1pJQUhURFdaelcxdmQ4X0pzWjRWNTBXZU1kSGgxMEx1MGJVZndsYW5jUDU4YU9Mbw?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261223-24",
+   "title": "関文科相が辞任、政治資金問題で",
+   "firstSeen": "2026-12-23",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-23": 0,
+    "2026-12-29": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 22,
+   "jpCoverage": "3/6",
+   "gap": -22,
+   "jpenCoverage": "3/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "nikkei-asia",
+     "name": "Nikkei Asia",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Japan education minister resigns, second to quit Takaichi cabinet - Nikkei Asia",
+     "desc": "Japan education minister resigns, second to quit Takaichi cabinet Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdmR2S3pGMFBZRmFaLVVsSEwyWHctV2U2OFFkLXU1M2h1SFBoSFdGclh1SExiRl9TWmhlSERPUnJPSHZDYjhuVUxsOXFoRWMyNXZ3TV9aRVFCbDladlBQQ0RWY1RaeUhYbVBYQlc2MEFYM3JDeEFPRlB5RGdtQjhHVkRkNTQ5WjBaZnAyc2xOakdwdnJMOFY1R0xkTnZQdw?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "Embattled education minister Yoshihiro Seki resigns - The Japan Times",
+     "desc": "Embattled education minister Yoshihiro Seki resigns The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGFuWDNHUkpQekJvamFQdS15OG5LOXMtWHFQcWUyQkhaLV9zMkUyVHZEMV9vdXgwVG95MEFQRGJoNlpycEtJRmdHeDBfZElydU96VWN2SU52d1VXY1pjMmloT1Zmc3ZZb19wd3hQbllkSWdDTWxOUGhtYXRiSU40OHpnRjc0eHl6STRGY3l1U1NyZ1FxN2xB?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "kyodo-en",
+     "name": "Kyodo News (English)",
+     "region": "jpen",
+     "weight": 0.5,
+     "title": "BREAKING NEWS: Japan education minister Seki announces resignation amid fundraiser scandal - Japan Wire by Kyodo News",
+     "desc": "BREAKING NEWS: Japan education minister Seki announces resignation amid fundraiser scandal Japan Wire by Kyodo News",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02cjFfbDZrS0hUanNXd083d2E1WjFCcnhfSjZaR1VXU3ZfN0VnOWlOVDRlbUVWakJRUHhDM1dJcWxzLWZUOWpDZHVFWHkzdF9TTWhOUDdXMDE5UQ?oc=5",
+     "via": "googlenews"
+    },
+    {
+     "id": "jiji",
+     "name": "時事通信",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "関文科相辞任、後任に高階氏 「政治とカネ」事実上更迭",
+     "desc": "",
+     "url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol&m=rss",
+     "via": null
+    },
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.3,
+     "title": "「遅きに失した」「粘らせて、ひどい」関氏の年の瀬更迭に指摘相次ぐ",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDX3DZ4VDXUTFK00XM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "「法令違反はない」は本当？ 関芳弘文科相辞任、識者の意見は",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/010/296000c",
+     "via": null
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-31",
+   "title": "イオンのネットスーパー、不正アクセスで障害",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 17,
+   "jpCoverage": "2/6",
+   "gap": -17,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イオンのネットスーパーで注文できず 不正アクセスで障害、復旧未定",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDX23Q8VDXULFA00ZM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "イオン、ネットスーパーのサイトを一時停止 「原因は調査中」 - 日本経済新聞",
+     "desc": "イオン、ネットスーパーのサイトを一時停止 「原因は調査中」 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tX1pWNm53TXdtYUtmQXhhYkJGVks0RDlpWVZVYWRvY0tnQ3l5YTdUTXdqQWNlazc4XzZza2dabEQxWGhIVHAwV3NIVkZ2ZEQ5a1hMeGVrb2xiZ3E4RmUzMm5OaUl2dFF6RFZMYg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261228-39",
+   "title": "東国原氏、2度目の宮崎県政へ当選証書",
+   "firstSeen": "2026-12-28",
+   "daysSeen": 2,
+   "history": {
+    "2026-12-28": 0,
+    "2026-12-29": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 14,
+   "jpCoverage": "2/6",
+   "gap": -14,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 0.33,
+     "title": "東国原氏に当選証書「身が引き締まる思い」 2度目の宮崎県政へ感慨",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDX358QVDXTNAB00FM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "宮崎県の東国原英夫・次期知事、県議会の海外視察費公開求める - 日本経済新聞",
+     "desc": "宮崎県の東国原英夫・次期知事、県議会の海外視察費公開求める 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUTBSVTlvMV84ekthV2VqbVRWdlQ5eXJSc0hDdFA3N0FtUW9ZdVBxS3JXSXV4SDl4QnN5YTdPLW9tQmx4X0NxYlFZRW1oa01sZWVnRG9nLXZjMDhtRUMyeDRHazNXeHBMbnJtVg?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  },
+  {
+   "id": "s-20261229-32",
+   "title": "佳子さまが32歳に",
+   "firstSeen": "2026-12-29",
+   "daysSeen": 1,
+   "history": {
+    "2026-12-29": 0
+   },
+   "peak": 0,
+   "worldScore": 0,
+   "worldCoverage": "0/17",
+   "jpScore": 33,
+   "jpCoverage": "3/6",
+   "gap": -33,
+   "jpenCoverage": "0/3",
+   "japan": true,
+   "outlets": [
+    {
+     "id": "asahi",
+     "name": "朝日新聞",
+     "region": "jp",
+     "weight": 1,
+     "title": "【写真まとめ】佳子さま32歳に 手話で笑顔で、人々と交流した一年",
+     "desc": "",
+     "url": "http://www.asahi.com/articles/ASVDQ1V5RVDQUQIP06FM.html?ref=rss",
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "毎日新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "佳子さま32歳に 幅広い分野で活動、共生社会の実現望む",
+     "desc": "",
+     "url": "https://mainichi.jp/articles/20261228/k00/00m/040/110000c",
+     "via": null
+    },
+    {
+     "id": "nikkei",
+     "name": "日本経済新聞",
+     "region": "jp",
+     "weight": 0.5,
+     "title": "佳子さま32歳に、心込めて丁寧に公務 弟の悠仁さまと行事出席も - 日本経済新聞",
+     "desc": "佳子さま32歳に、心込めて丁寧に公務 弟の悠仁さまと行事出席も 日本経済新聞",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mdkFtV2VTRUkzVHJydDRndTFuYTdyQWhHQnBlS0FFOEc1NXNybHh1UUJrWDRXRFFVdERycjdxd2pUcEhCNFkxMHRkQlNLWWZ1eXFrV2FpWHZqbVNtT1RGTEdXTEdNYzNpNzAyWA?oc=5",
+     "via": "googlenews"
+    }
+   ]
+  }
+ ]
+}
