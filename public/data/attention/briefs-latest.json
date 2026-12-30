@@ -1,357 +1,194 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-29T21:28:09.068Z",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-30T21:28:21.690Z",
  "model": "claude-haiku-5-5",
  "measured": {
-  "world": 15,
+  "world": 17,
   "jp": 6
  },
  "articles": [
   {
-   "id": "intl-brief-2026-12-30-s-20261229-28",
+   "id": "intl-brief-2026-12-31-s-20261230-13",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "国連安保理で米のキューバ攻撃を巡り応酬",
-   "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "headline": "露・ウクライナ、開戦後最大の捕虜交換が最終段階",
+   "originalTitle": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+   "outlet": "Sky News",
+   "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
    "region": "overseas",
    "category": null,
-   "score": 44,
-   "tier": "should",
-   "pubDate": "2026-12-29T21:28:09.068Z",
+   "score": 24,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
    "body": null,
-   "summary": "緊急会合は露と中国の要請で開かれ、米国連大使は攻撃を擁護した。中国と露は攻撃を強く非難した。グテーレス国連事務総長は、国際法違反で「危険なエスカレーション」だと批判した。キューバ側は攻撃を「完全に違法」と非難し、米の根拠は「全くの虚偽」だと主張した。英国は攻撃を支持できないと表明した。",
-   "why": "米中・米露の対立が安保理で表面化し、武力行使を巡る国際秩序の議論が続く",
-   "watch": [],
+   "summary": "ロシアとウクライナは、捕虜交換の最終段階に入った。France 24は、各700人が帰国予定で、12月の交換は計3,404人に上ると伝える。一方、ロシア国防省は双方350人ずつの交換を発表しており、報道で人数に差がある。今回は12月中旬の2,004人の交換に続くものだ。交換は新年の一時停戦に先立つもので、停戦は12月31日〜1月2日と、正教のクリスマスに当たる1月6〜8日。",
+   "why": "開戦以来最大級の捕虜交換で、停戦期間と重なる。",
+   "watch": [
+    {
+     "date": "2026-12-31",
+     "what": "新年の一時停戦が始まる（〜1月2日）"
+    }
+   ],
    "sources": [
     {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
-    },
-    {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-     "date": "2026-12-30",
+     "outlet": "Sky News",
+     "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Live Updates: U.S. and Cuba Spar at U.N. Meeting"
+     "note": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires"
     },
     {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-     "date": "2026-12-30",
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "US and Cuba clash at UN as Britain says it 'can't support' strike"
+     "note": "Largest Russia-Ukraine POW swap since start of war enters final stage"
     },
     {
-     "outlet": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "date": "2026-12-30",
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "UN Security Council members spar over US strike on Cuba, international law"
+     "note": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned"
     },
     {
      "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
-     "date": "2026-12-30",
+     "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "US and China clash at UN Security Council over strikes on Cuba"
+     "note": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks"
     },
     {
      "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting"
-    },
-    {
-     "outlet": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-poses-no-threat-to-us-envoy-tells-un-condemns-american-airstrikes/articleshow/137148869.cms",
-     "date": "2026-12-30",
-     "access": "headline",
-     "via": null,
-     "note": "‘Cuba poses no threat to US’: Envoy tells UN, condemns American airstrikes"
+     "note": "Ukraine, Russia swap hundreds more prisoners after deadly strikes"
     },
     {
      "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/united-states/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes",
-     "date": "2026-12-30",
+     "url": "https://www.straitstimes.com/world/europe/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "UN chief calls for restraint at Security Council meeting on Cuba strikes"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated - Bloomberg.com"
-    }
-   ],
-   "continuity": {
-    "previousDate": "2026-12-29",
-    "previousScore": 44,
-    "note": "2日連続で報じられている"
-   },
-   "coverage": {
-    "world": "10/15",
-    "jp": "1/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 2
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261229-01",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "衛星画像、ハバナの建物少なくとも1棟がほぼ全壊",
-   "originalTitle": "US strike on Havana in maps and images",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 20,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "BBCによると、衛星画像は少なくとも1棟がほぼ全壊したことを示した。攻撃は月曜の未明、ハバナの主要な造船所で起きた。トランプ氏は、キューバのドローンとミサイルの計画を標的にしたと発表した。ABCによると、住民は当初、何が起きたのか分からなかったという。対キューバの軍事行動は、数十年ぶりの大規模なものとされる。",
-   "why": "対キューバ関係の転換点とされ、数十年ぶりの大規模な軍事行動となった",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "US strike on Havana in maps and images"
-    },
-    {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/how-a-campaign-was-built-for-us-action-in-cuba/107542806",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "Minutes after Trump gave the order, US planes descended on Cuba"
-    },
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "US strikes on Havana: What prompted the attack and why now?"
-    },
-    {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "Photos show scenes in Havana after U.S. strikes on Cuba"
+     "note": "Russia, Ukraine swop more prisoners before brief New Year ceasefire begins"
     },
     {
      "outlet": "Associated Press",
      "url": null,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News"
+     "note": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News"
     }
    ],
    "continuity": {
-    "previousDate": "2026-12-29",
-    "previousScore": 39,
-    "note": "2日連続で報じられている"
-   },
-   "coverage": {
-    "world": "5/15",
-    "jp": "2/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 2
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261229-05",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "トランプ氏、キューバ攻撃の理由説明が変遷",
-   "originalTitle": "Why has Trump attacked Cuba now?",
-   "outlet": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 20,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "トランプ氏は記者会見で、キューバが米国に到達できるドローンを保有していると主張した。APによると、説明はドローンからモンロー主義まで複数にわたった。DWは、米の狙いが脅威の排除、政治的譲歩の獲得、体制転換のどれかだと問いかけている。米政権は任務の完了を宣言しつつ、キューバが報復すればさらに攻撃すると警告している。",
-   "why": "西側の同盟国は国際法違反と主張し、攻撃の根拠を巡る議論が続く",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "Why has Trump attacked Cuba now?"
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "By attacking Cuba, what is Trump trying to achieve?"
-    },
-    {
-     "outlet": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes"
-    },
-    {
-     "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "U.S. strikes on Cuba: Trump&#039;s justification, the military operation and Cuban reaction"
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Trump and other officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine - AP News"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Why did the US really attack Cuba? - Financial Times"
-    }
-   ],
-   "continuity": {
-    "previousDate": "2026-12-29",
+    "previousDate": "2026-12-30",
     "previousScore": 24,
     "note": "2日連続で報じられている"
    },
    "coverage": {
-    "world": "6/15",
-    "jp": "0/6",
-    "worldTotal": 15,
+    "world": "7/17",
+    "jp": "1/6",
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 2
    },
-   "bodyAvailable": true,
+   "bodyAvailable": false,
    "discussionUrl": null,
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-30-s-20261228-17",
+   "id": "intl-brief-2026-12-31-s-20261229-06",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "フィンランド、対ドローン用レーダーを約8000万ユーロで調達",
-   "originalTitle": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-   "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "headline": "キューバ、米のドローン脅威論を否定 専門家は能力を疑問視",
+   "originalTitle": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "region": "overseas",
    "category": null,
-   "score": 19,
+   "score": 23,
    "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
+   "pubDate": "2026-12-30T21:28:21.690Z",
    "body": null,
-   "summary": "フィンランド国防相は、オランダのRobin Radar製の対ドローンレーダーを約8000万ユーロで購入すると発表した。先週、フィンランド軍の戦闘機が中部の森林上空で露製巡航ミサイルを撃墜した。確認された撃墜としては、欧州のNATO加盟国上空で初めてという。BBCによると、スタブ大統領は、プーチン氏が謝罪したと語り、「かなり珍しい」と述べた。",
-   "why": "NATO加盟国の上空で露製ミサイルが撃墜され、フィンランドは防空の強化を進める",
+   "summary": "キューバのディアスカネル大統領は、米国のドローン脅威論を「全くばかげている」と否定した。米国は、キューバのドローンとミサイル計画を攻撃の理由に挙げていた。専門家は、米国が示したドローンの写真に大きな攻撃能力はないとみる。公表された写真は4枚だけだった。米情報機関の3月の脅威評価にも、ドローンへの言及はなかったとNPRは伝える。",
+   "why": "米国の攻撃の根拠としたドローン脅威論に疑問符が付いた。",
    "watch": [],
    "sources": [
     {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-     "date": "2026-12-30",
-     "access": "excerpt",
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "date": "2026-12-31",
+     "access": "body",
      "via": null,
-     "note": "Putin Apologized For Missile Over Finland. Here’s What We Know"
+     "note": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects"
     },
     {
      "outlet": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-     "date": "2026-12-30",
+     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+     "date": "2026-12-31",
      "access": "body",
      "via": null,
-     "note": "Finland boosts air defences after shooting down Russian missile"
+     "note": "Cuban president says US claims of drone threat ‘completely ridiculous’"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Fact check: Old videos falsely linked to US attack on Cuba"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Real threat or bluff? What images of alleged Cuban drones shared by Trump reveal"
     },
     {
      "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
-     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Putin says Russian missile crossed into Finland unintentionally"
+     "note": "The U.S. targeted Cuban drones. How sophisticated were the weapons?"
     },
     {
-     "outlet": "Associated Press",
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/cuban-president-miguel-diaz-canel-says-drones-never-posed-threat-to-us",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Cuban President Miguel Diaz-Canel says drones never posed threat to US"
+    },
+    {
+     "outlet": "Reuters",
      "url": null,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident - AP News"
-    },
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "Finland's president tells BBC how Putin apologised for downed Russian missile"
+     "note": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has. - Reuters"
     }
    ],
    "continuity": {
-    "previousDate": "2026-12-28",
-    "previousScore": 26,
+    "previousDate": "2026-12-29",
+    "previousScore": 23,
     "note": "3日連続で報じられている"
    },
    "coverage": {
-    "world": "5/15",
-    "jp": "1/6",
-    "worldTotal": 15,
+    "world": "7/17",
+    "jp": "0/6",
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 3
    },
@@ -360,70 +197,86 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-30-s-20261230-07",
+   "id": "intl-brief-2026-12-31-s-20261231-11",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "グーグル、AIモデルのコードが盗まれたと発表",
-   "originalTitle": "Gemini AI code stolen by hacker, Google says",
-   "outlet": "ABC Australia",
-   "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+   "headline": "ケリングCEO、富裕客を「牛のように搾取」と発言し謝罪",
+   "originalTitle": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
    "region": "overseas",
    "category": null,
-   "score": 19,
+   "score": 23,
    "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
+   "pubDate": "2026-12-30T21:28:21.690Z",
    "body": null,
-   "summary": "グーグルは、攻撃者が従業員の認証情報に関わる脆弱性を突き、AIモデルのコードを盗んだと発表した。盗まれたのは「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードで、12月の休暇中に盗まれた。盗難の規模は明らかにされていない。グーグルは、モデルの改ざんや内部関与の形跡はないとした。親会社アルファベットはSECに重大なサイバーインシデントとして届け出た。FBIも捜査している。",
-   "why": "大手AI企業の技術窃取が公表された初の例とされ、防御体制が問われる",
+   "summary": "ケリングのルカ・デ・メオCEOが、グッチの富裕客は「牛のように搾取する」対象だと社内会議で発言したことを謝罪した。発言は12月4日の会議のもので、映像がSNSで共有されて批判が広がった。同社株は一時4%下落し、10年ぶりの安値を付けたとEuronewsは伝える。デ・メオ氏は声明で「顧客や社員についての一部の発言は誤りだった」と述べた。大株主のピノー家は、同氏への信認を表明していた。",
+   "why": "株価が10年ぶりの安値に下がり、顧客の信頼回復が課題になる。",
    "watch": [],
    "sources": [
     {
-     "outlet": "ABC Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
-     "date": "2026-12-30",
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31",
      "access": "body",
      "via": null,
-     "note": "Gemini AI code stolen by hacker, Google says"
+     "note": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'"
     },
     {
      "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
-     "date": "2026-12-30",
+     "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Google says hacker stole code from 2 Gemini AI models in data breach"
+     "note": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’"
     },
     {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/united-states/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-     "date": "2026-12-30",
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-31",
      "access": "excerpt",
-     "via": null,
-     "note": "Google says attacker stole code of two Gemini AI models in data breach"
+     "via": "Google ニュース",
+     "note": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’ - AP News"
     },
     {
      "outlet": "Bloomberg",
      "url": null,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com"
+     "note": "Gucci Owner’s CEO Calls Top Clients ‘Crazies’ in Leaked Video - Bloomberg"
     },
     {
      "outlet": "Financial Times",
      "url": null,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": "Google ニュース",
-     "note": "FBI investigates theft of Google’s state of the art AI model - Financial Times"
+     "note": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’ - Financial Times"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "5/15",
+    "world": "7/17",
     "jp": "1/6",
-    "worldTotal": 15,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },
@@ -432,358 +285,227 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-30-s-20261230-01",
+   "id": "intl-brief-2026-12-31-s-20261231-12",
    "stream": "intl",
    "depth": "brief",
    "section": "world",
-   "headline": "キューバ、米の攻撃後に反体制派の拘束相次ぐ",
-   "originalTitle": "Several Cuban Activists Arrested After U.S. Strike",
-   "outlet": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "headline": "スナップ、米33州などと和解 最大5億ドル支払い",
+   "originalTitle": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "region": "overseas",
    "category": null,
    "score": 17,
    "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
+   "pubDate": "2026-12-30T21:28:21.690Z",
    "body": null,
-   "summary": "人権団体によると、米の攻撃後、キューバ当局は反体制派の少なくとも7人を拘束した。NYTは5人が逮捕され、ほかにも自宅を警察に囲まれた人がいると伝えた。キューバで拘束された亡命キューバ人の家族は、攻撃以降連絡が取れておらず、体制が既に報復したとみている。",
-   "why": "攻撃後、キューバで反体制派への締め付けが強まったと報じられている",
-   "watch": [],
+   "summary": "Snapchatの親会社Snapは、若者を画面に釘付けにする設計だったとの訴えで和解に合意した。対象は米33州、4つの準州とワシントンDCで、当初3億5000万ドルを支払い、参加州が増えれば最大5億ドルになる。支払いは8年に分けて行う。13〜17歳の利用者には、1日の利用時間を初期設定で90分とし、夜間の利用制限や保護者による管理強化を導入する。TikTokなど競合が同様の条件に合意すれば、制限は1時間に短縮される。",
+   "why": "SNS大手の未成年向け利用制限が、訴訟の和解条件として具体化した。",
+   "watch": [
+    {
+     "date": "2027-02-01",
+     "what": "合意発効、保護策は段階的に導入"
+    }
+   ],
    "sources": [
     {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-     "date": "2026-12-30",
-     "access": "excerpt",
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31",
+     "access": "body",
      "via": null,
-     "note": "Several Cuban Activists Arrested After U.S. Strike"
+     "note": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Snap agrees to pay up to $500m over teen safety and usage limits"
     },
     {
      "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-     "date": "2026-12-30",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Several Cuban dissidents detained after US strike on Havana, rights groups say"
+     "note": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/snapchat-parent-settles-with-us-states-over-claims-of-harm-to-teen-mental-health",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Snap to pay up to US$500 million, overhaul platform to settle US teen addiction claims"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims - Reuters"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "5/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261229-08",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "トランプ氏、キューバ攻撃後に中南米の同盟国と会合",
+   "originalTitle": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "outlet": "NPR",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+   "region": "overseas",
+   "category": null,
+   "score": 16,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "トランプ米大統領は、キューバ攻撃の翌日、フロリダ州のマール・ア・ラーゴで中南米の同盟国首脳と会合した。参加国にはアルゼンチン、コロンビア、エルサルバドルなどがあり、いずれも右派政権だ。トランプ氏は、共産主義を「我々の半球から追い出す」と述べ、キューバとの協議は「非常に良い」とも語った。国連安保理で多くの国から批判を受けた後の会合で、ニューヨーク・タイムズは大半の首脳が称賛した一方、一部は異論を述べたと報じる。",
+   "why": "米国の対キューバ攻撃への反応が、地域内でも割れていることを示す。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Trump promises a 'free Cuba' at meeting of Latin American allies"
+    },
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner"
     },
     {
      "outlet": "CBS News",
-     "url": "https://www.cbsnews.com/video/family-of-detained-cuban-exile-says-regime-has-already-retaliated-since-strikes/",
-     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Family of detained Cuban exile says regime has already retaliated since strikes"
+     "note": "Trump says U.S. is having \"extremely good talks\" with Cuba"
     },
     {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/several-cuban-dissidents-detained-after-us-strike",
-     "date": "2026-12-30",
-     "access": "headline",
-     "via": null,
-     "note": "Several Cuban dissidents detained after US strike"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "US attack prompts Cuban clampdown on dissidents - Financial Times"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "5/15",
-    "jp": "0/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": false,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261230-06",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "キューバ、米国との外交関係を断絶",
-   "originalTitle": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-   "outlet": "NPR",
-   "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-   "region": "overseas",
-   "category": null,
-   "score": 15,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "NPRは、キューバが米国との外交関係を断絶したと伝えた。トランプ氏は攻撃を擁護し、「まだ終わっていない」と警告した。NYTによると、専門家は、米の西半球支配の主張が中国のアジアでの動きを後押しし得ると指摘する。SCMPは、米の軍事行動と経済封鎖でキューバが中国寄りになる可能性があるが、北京は外交での対応にとどまるとみられると報じた。",
-   "why": "米の西半球重視が、中国のアジアでの動きに影響するとの見方がある",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down"
-    },
-    {
-     "outlet": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-     "date": "2026-12-30",
+     "outlet": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Ripple Effects From the Cuba Strikes"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms"
-    },
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "Bombs and severed ties: What's next after US strikes on Cuba?"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "4/15",
-    "jp": "0/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261230-11",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "world",
-   "headline": "モンゴルで11歳の少年が活仏に即位、中国は反発",
-   "originalTitle": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "outlet": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "region": "overseas",
-   "category": null,
-   "score": 15,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "ウランバートルの寺院で、米国生まれの11歳の少年が、ボグドことジェプツンダンバ・ホトクトの第10世として即位した。ダライ・ラマは2023年に認定を公表していた。中国政府は、モンゴルに中国の立場の尊重と「干渉への抵抗」を求めた。式典にはモンゴル政府の代表者は出席しなかった。",
-   "why": "チベット仏教の転生者認定を巡る中国との対立が、モンゴルとの関係にも影響し得る",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "Eleven-year-old becomes Mongolia's top Buddhist leader"
-    },
-    {
-     "outlet": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism"
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism - AP News"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "3/15",
-    "jp": "0/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261228-33",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "gap",
-   "headline": "ゼレンスキー氏、停戦前の露の大規模攻撃を警告",
-   "originalTitle": "Russia planning massive attack before New Year truce, Zelenskyy warns",
-   "outlet": "Euronews",
-   "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
-   "region": "overseas",
-   "category": null,
-   "score": 10,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "ゼレンスキー氏は、露が新年の停戦前に大規模なミサイル攻撃を準備していると警告した。約70発のミサイルを準備したとの情報を示した。SCMPとAPによると、露とウクライナは今週、数百人規模の捕虜交換を行う見通しだという。新年の停戦は、米が仲介した3回の48時間停戦のうち2回目にあたる。",
-   "why": "停戦直前に大規模攻撃の警告が出ており、停戦の実効性が問われる",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
-     "date": "2026-12-30",
-     "access": "body",
-     "via": null,
-     "note": "Russia planning massive attack before New Year truce, Zelenskyy warns"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire"
-    },
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News"
-    }
-   ],
-   "continuity": {
-    "previousDate": "2026-12-28",
-    "previousScore": 10,
-    "note": "2日連続で報じられている"
-   },
-   "coverage": {
-    "world": "3/15",
-    "jp": "0/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 2
-   },
-   "bodyAvailable": true,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261230-17",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "gap",
-   "headline": "米下院AI公聴会、テック各社のCEOが証言へ",
-   "originalTitle": "Elon Musk, Mark Zuckerberg, Sam Altman to face US Congress AI hearing",
-   "outlet": "The Straits Times",
-   "url": "https://www.straitstimes.com/world/united-states/elon-musk-mark-zuckerberg-sam-altman-to-face-us-congress-ai-hearing",
-   "region": "overseas",
-   "category": null,
-   "score": 10,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "ブルームバーグは、マスク、アルトマン、ザッカーバーグ、アモデイの各氏が米下院のAI公聴会で証言すると報じた。FTは、民主党が主導する議会で初の大型のAI安全性に関する公聴会になると伝えた。ストレーツ・タイムズは、新しく民主党が支配する議会の主要な試金石の一つになるとした。",
-   "why": "新たに民主党が主導する議会が、AI安全性を巡りIT大手の経営者を招く",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/united-states/elon-musk-mark-zuckerberg-sam-altman-to-face-us-congress-ai-hearing",
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": null,
-     "note": "Elon Musk, Mark Zuckerberg, Sam Altman to face US Congress AI hearing"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing - Bloomberg.com"
-    },
-    {
-     "outlet": "Financial Times",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Tech CEOs to testify in Democrats’ first big hearing on AI safety - Financial Times"
-    }
-   ],
-   "continuity": null,
-   "coverage": {
-    "world": "3/15",
-    "jp": "0/6",
-    "worldTotal": 15,
-    "jpTotal": 6,
-    "daysSeen": 1
-   },
-   "bodyAvailable": false,
-   "discussionUrl": null,
-   "summarizedBy": "claude-haiku-5-5"
-  },
-  {
-   "id": "intl-brief-2026-12-30-s-20261229-22",
-   "stream": "intl",
-   "depth": "brief",
-   "section": "gap",
-   "headline": "台湾、トランプ氏の台湾は中国の一部との示唆に反論",
-   "originalTitle": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - AP News",
-   "outlet": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
-   "region": "overseas",
-   "category": null,
-   "score": 7,
-   "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
-   "body": null,
-   "summary": "APは、トランプ氏が台湾は中国の一部だと繰り返し示唆していることに、台湾が反論したと伝えた。ブルームバーグは、トランプ氏が習近平氏の主張を繰り返しており、台湾が動揺していると報じた。両紙の見出しから、台湾側の反応が焦点になっていることが分かる。",
-   "why": "台湾の立場に関わる米大統領の発言が、台湾側の反論を招いている",
-   "watch": [],
-   "sources": [
-    {
-     "outlet": "Associated Press",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - AP News"
-    },
-    {
-     "outlet": "Bloomberg",
-     "url": null,
-     "date": "2026-12-30",
-     "access": "excerpt",
-     "via": "Google ニュース",
-     "note": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com"
+     "note": "Cuba vows not to 'kneel' before US as Trump touts 'good talks'"
     }
    ],
    "continuity": {
     "previousDate": "2026-12-29",
-    "previousScore": 10,
+    "previousScore": 17,
     "note": "2日連続で報じられている"
    },
    "coverage": {
-    "world": "2/15",
+    "world": "5/17",
+    "jp": "1/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 2
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261230-04",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "攻撃後のハバナ、住民は日々の生活と不安に直面",
+   "originalTitle": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+   "outlet": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+   "region": "overseas",
+   "category": null,
+   "score": 16,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "米軍が攻撃した海軍造船所のあるハバナのカサブランカ地区では、住民が生活を立て直しながら不安を抱えている。同地区は労働者の多い漁業の町で、もともと食料や電気、水の不足に苦しんできた。扉に破片の跡が残る家もあり、眠れない夜を過ごした人もいる。攻撃の反応が割れた後は、日々の暮らしへの心配が住民の関心の中心になったとニューヨーク・タイムズは伝える。",
+   "why": "攻撃の影響は、軍事施設の周辺に住む住民の生活に及んでいる。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Many Cubans Worry More About Daily Survival Than Further Attacks"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Photos show scenes in Havana after U.S. strikes on Cuba"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike - AP News"
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Life goes on in Havana the day after"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-30",
+    "previousScore": 16,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "5/17",
     "jp": "0/6",
-    "worldTotal": 15,
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 2
    },
@@ -792,55 +514,378 @@
    "summarizedBy": "claude-haiku-5-5"
   },
   {
-   "id": "intl-brief-2026-12-30-s-20261230-08",
+   "id": "intl-brief-2026-12-31-s-20261229-18",
    "stream": "intl",
    "depth": "brief",
-   "section": "gap",
-   "headline": "ギリシャ、15歳未満のSNS利用禁止を2027年1月から施行",
-   "originalTitle": "Greece to enforce social media ban for under-15s from January 2027",
-   "outlet": "Euronews",
-   "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
+   "section": "world",
+   "headline": "キューバ攻撃、中国・北朝鮮は批判 日本・韓国は直接批判せず",
+   "originalTitle": "African states condemn US strikes on Cuba",
+   "outlet": "Deutsche Welle",
+   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
    "region": "overseas",
    "category": null,
-   "score": 7,
+   "score": 14,
    "tier": "interest",
-   "pubDate": "2026-12-29T21:28:09.068Z",
+   "pubDate": "2026-12-30T21:28:21.690Z",
    "body": null,
-   "summary": "ユーロニュースは、ギリシャで15歳未満のSNS利用を禁止する措置が2027年1月から施行されると伝えた。GEN FREEの一環で、親ではなくSNS各社が、15歳未満と明らかなアカウントを特定して停止する責任を負う。ストレーツ・タイムズによると、ミツォタキス首相は、EUが支援するこの措置で大手IT企業に対応を迫ると述べた。",
-   "why": "プラットフォーム企業に未成年アカウントの管理責任を負わせるEU支援の規制",
-   "watch": [
-    {
-     "date": "2027-01-01",
-     "what": "15歳未満のSNS利用禁止の施行（ギリシャ）"
-    }
-   ],
+   "summary": "米軍によるキューバ攻撃を、中国と北朝鮮が批判した。一方、米国の同盟国である日本、韓国、フィリピンは、直接の批判は控えたとユーロニュースは伝える。アフリカ連合（AU）は即時の緊張緩和と自制を求め、南アフリカは国連の原則を軽視していると強く非難した。ニューヨーク・タイムズは、多くの国が攻撃を批判したが、キューバには言葉以上の支えを示していないと報じる。",
+   "why": "米国の同盟国が直接批判を避けたことが、対応の違いとして浮かぶ。",
+   "watch": [],
    "sources": [
     {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "African states condemn US strikes on Cuba"
+    },
+    {
      "outlet": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
-     "date": "2026-12-30",
+     "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Greece to enforce social media ban for under-15s from January 2027"
+     "note": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/video/world-leaders-condemn-trumps-strike-on-cuba/",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "World leaders condemn Trump&#039;s strike on Cuba"
     },
     {
      "outlet": "The Straits Times",
-     "url": "https://www.straitstimes.com/world/europe/greece-to-enforce-social-media-ban-for-children-from-jan-1",
-     "date": "2026-12-30",
+     "url": "https://www.straitstimes.com/world/china-joins-global-condemnation-of-us-attack-as-trump-vows-a-free-cuba",
+     "date": "2026-12-31",
      "access": "excerpt",
      "via": null,
-     "note": "Greece to enforce social media ban for children from Jan 1"
+     "note": "China joins global condemnation of US attack as Trump vows a ‘free Cuba’"
+    },
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-29",
+    "previousScore": 14,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "5/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 2
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261231-08",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "world",
+   "headline": "露、新年停戦直前にキーウ攻撃 幼稚園や高層ビル被害",
+   "originalTitle": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "outlet": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "region": "overseas",
+   "category": null,
+   "score": 14,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "ロシアは、ウクライナで新年の休戦が始まる数時間前に、ミサイルと無人機による大規模な攻撃を行った。キーウでは、高層ビル少なくとも3棟と幼稚園が損傷し、水道と電気の供給も一部で止まった。ウクライナ当局によると、キーウの大半が停電した。複数の地域で電力供給が途絶え、キーウでは少なくとも1人が死亡し、数人が負傷したとフランス24は伝える。",
+   "why": "停戦直前の攻撃で、電力や水の供給が広域で止まった。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Russian barrage hits Ukraine hours before New Year truce"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/europe/most-of-kyiv-without-electricity-after-russian-strikes-officials-say",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "Most of Kyiv without electricity after Russian strikes, Ukraine officials say"
     }
    ],
    "continuity": null,
    "coverage": {
-    "world": "2/15",
+    "world": "4/17",
+    "jp": "2/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 1
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261230-07",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "グーグル、AIモデルのコード窃取 従業員の認証情報悪用で侵入",
+   "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+   "outlet": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 9,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "グーグルは、12月24〜25日にAIモデルを試験する環境へ不正に侵入されたと発表した。攻撃者は従業員の認証情報を悪用し、最新のAIシステム「Gemini 4 Hydrogen」と最上位モデル「Gemini 4 Carbon」のコードを複製したという。両モデルは11月に公開されたが、コードは非公開だった。グーグルはFBIと捜査を進めている。ロイターは、同時期にAnthropicにも失敗に終わった不正侵入の試みがあったと、情報源の話として伝えた。",
+   "why": "AIモデルの中核コードが流出し、開発企業の情報セキュリティが問われる。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Google says cutting-edge AI code stolen in Christmas hack"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-30",
+    "previousScore": 19,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/17",
     "jp": "0/6",
-    "worldTotal": 15,
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 2
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261231-10",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "NYT、SpaceXがAnthropicのAIでGrokを訓練と報道",
+   "originalTitle": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "outlet": "The Straits Times",
+   "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports",
+   "region": "overseas",
+   "category": null,
+   "score": 9,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "ニューヨーク・タイムズは、SpaceXが秘密裏にAnthropicのAIを使い、Grokを訓練したと報じた。これに対しマスク氏は、「汚染されたデータ（tainted data）」をめぐる対立を理由に、SpaceXとテスラでのAnthropic利用を遮断したと述べた。その後、SpaceXでのアクセスは回復したとマスク氏が話したと、ブルームバーグが伝えた。",
+   "why": "AIモデルの利用条件をめぐる企業間の対立が表面化した。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports",
+     "date": "2026-12-31",
+     "access": "headline",
+     "via": null,
+     "note": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports"
+    },
+    {
+     "outlet": "Reuters",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute - Bloomberg"
+    }
+   ],
+   "continuity": null,
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
     "jpTotal": 6,
     "daysSeen": 1
    },
    "bodyAvailable": false,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261228-29",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "イラク、カタイブ・ヒズボラとの武装管理で前進 政府発表",
+   "originalTitle": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "outlet": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+   "region": "overseas",
+   "category": null,
+   "score": 9,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "イラクのアリ・アル＝ザイダ首相は火曜、親イラン武装組織カタイブ・ヒズボラの指導者ハミダウィ氏と会談した。政府の軍報道官は、同組織を国家の治安部隊「人民動員隊（PMF）」に統合する過程で重要な節目に達したと述べた。同組織は、武器と戦闘員を国家の管理下に置く方向とされる。イラク当局者は、会談にイランの支持があったと話す。数日前には、拘束や解散命令に同組織が反発し、緊張が高まっていた。",
+   "why": "武器の国家管理を2027年6月までに進める計画の一環で、米国も強く求めてきた。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "Iraqi government and powerful Iran-backed militia ease tensions over weapons control - AP News"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-28",
+    "previousScore": 9,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 2
+   },
+   "bodyAvailable": true,
+   "discussionUrl": null,
+   "summarizedBy": "claude-haiku-5-5"
+  },
+  {
+   "id": "intl-brief-2026-12-31-s-20261230-11",
+   "stream": "intl",
+   "depth": "brief",
+   "section": "gap",
+   "headline": "モンゴルで11歳の少年が活仏に即位、ダライ・ラマが支持",
+   "originalTitle": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader - Financial Times",
+   "outlet": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGlyNXpHcXYzVXBFZmJWMmRHZDlRUDFBUHBkMXo4Z3hia1ZJTkwxTVRpMU5pX3dyNWJmMzJjdFV6ekxnMjlZR0RsajVjZmpYdENIemxxQ3lPb3h5Q0N6TWxWQ1NCWHB5ZzhOMXFHQkRKWk1zMm5TNVZtMVlfT2h3dUQ3bEw?oc=5",
+   "region": "overseas",
+   "category": null,
+   "score": 7,
+   "tier": "interest",
+   "pubDate": "2026-12-30T21:28:21.690Z",
+   "body": null,
+   "summary": "モンゴルで、11歳の少年A・アルタンナル氏が、ジェブツンダンパ・クトクト（ボグド・ゲゲーン）の10代目の生まれ変わりとして即位した。儀式はウランバートルの寺院で行われ、ダライ・ラマが選定と即位を支持した。モンゴル政府の役人は出席しなかったとNPRは伝える。中国は、モンゴル側に中国の立場を重視し、ダライ・ラマ一派など外部勢力の干渉に断固反対するよう求めた。",
+   "why": "中国が指導者選定権を主張する中、モンゴルとの間で対立が表面化した。",
+   "watch": [],
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": null,
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": "Google ニュース",
+     "note": "China warns Mongolia over 11-year-old’s elevation as Buddhist leader - Financial Times"
+    },
+    {
+     "outlet": "Sky News",
+     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+     "date": "2026-12-31",
+     "access": "excerpt",
+     "via": null,
+     "note": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning"
+    },
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "date": "2026-12-31",
+     "access": "body",
+     "via": null,
+     "note": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism"
+    }
+   ],
+   "continuity": {
+    "previousDate": "2026-12-30",
+    "previousScore": 15,
+    "note": "2日連続で報じられている"
+   },
+   "coverage": {
+    "world": "3/17",
+    "jp": "0/6",
+    "worldTotal": 17,
+    "jpTotal": 6,
+    "daysSeen": 2
+   },
+   "bodyAvailable": true,
    "discussionUrl": null,
    "summarizedBy": "claude-haiku-5-5"
   }

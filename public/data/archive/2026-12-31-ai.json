@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-31",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-30T21:34:39.651Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 14,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "14b2d5809146",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "headline": "エヌビディアが支えたネオクラウド、資金難で2027年は波乱の見通し",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 85,
+      "tier": "must",
+      "pubDate": "2026-12-30T13:00:00.000Z",
+      "body": null,
+      "summary": "半導体大手のエヌビディアは、AI計算に使われるGPU（演算用の半導体）を購入して計算資源を企業に貸し出す「ネオクラウド」と呼ばれる企業群に出資し、顧客としても支えてきた。CoreWeaveなどが代表例で、エヌビディアは同社の新規株式公開（IPO）を支えたほか、需要を下支えする契約も結んでいるとされる。一方、ネオクラウドの一社Megaspeedが中国企業に計算資源を貸していたことから、輸出規制を回避してチップが中国に渡ったかが問われている。エヌビディアは今後、チップを販売せず顧客に直接貸し出す方式に移行すると表明した。\n\nネオクラウドの多くは、データセンター建設のための借入を抱え、その担保がエヌビディア製チップであることが多い。金利上昇で資金調達は高くつき、CoreWeaveは直近1年で負債が3倍以上になったとされ、30億ドル相当の新株発行を示している。大手顧客も自前の施設を整備しており、Nscaleは資金調達が難しく、Anthropic向けデータセンターの建設を一時停止したと報じられている。エヌビディアがこれまでのように支え続けられるかは不透明で、資金難は利用するAI研究所の運用にも影響しうるとアナリストは指摘している。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "NVDA",
+          "name": "エヌビディア",
+          "close": 136.67,
+          "pct": -2.46,
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "f8c877cc7fa4",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "headline": "メタのAI責任者ワン氏、録音で人間を「愚か」と発言し謝罪",
+      "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 78,
+      "tier": "must",
+      "pubDate": "2026-12-29T22:44:41.000Z",
+      "body": null,
+      "summary": "メタの最高AI責任者（Chief AI Officer）を務めるアレクサンドル・ワン氏は、非公開のイベントで、AIがいずれ人間の能力を上回り、ビジネスの構築でも人間より優れるだろうと語った。ニューヨーク・タイムズが入手した録音では、人間は非常に愚かだとも発言している。メタやマーク・ザッカーバーグ氏が公に示してきた起業支援としてのAI像とは、トーンが異なる。ワン氏は、発言は議論のために挑発的な想定を探った際のもので、文脈から切り取られたものだと主張し、AIのリスクは軽減できると述べた。その後、非公開イベントでの発言について「まったく愚かで間違っていた」と謝罪した。\n\nワン氏は、メタのこれまでのAI開発を「惨状」と呼び、昨年公開されたAIモデル「Llama 4」を「悪いモデル」と評したとも報じられている。質疑応答では、効果的利他主義者（effective altruists）の多くはおおむね正しいとし、AIは人間の労働を代替するが、生み出された富は政府が再分配できると述べた。一方で、生物学的リスク、社会の崩壊、中国との大規模な戦争などにより、人類は自滅しかねないとも語った。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "META",
+          "name": "メタ",
+          "close": 705.19,
+          "pct": -2.34,
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "26e311bb2c19",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "headline": "Claudeデスクトップアプリ、同意なくシステム情報を収集 批判受けテスト終了",
+      "originalTitle": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "outlet": "Impress Watch",
+      "region": "domestic",
+      "category": "ai",
+      "score": 76,
+      "tier": "must",
+      "pubDate": "2026-12-29T09:47:37.000Z",
+      "body": null,
+      "summary": "AnthropicはClaude Desktopアプリで、不正利用対策としてユーザーに事前説明せずシステム情報を収集するテストを行っていたと明らかにした（米国時間28日）。収集対象はデバイス識別子、プロセッサやメモリなどのハードウェア情報、OSバージョン、ディスクの暗号化状態、ネットワーク設定、地域設定などである。アカウント停止を受けたユーザーの調査で発覚し、同意のない「スパイウェア」だとの批判が集まっていた。Anthropicは、偽アカウントの大量作成やアカウントの転売を封じるためのテストだったと説明している。\n\nAnthropicは、テストに必要な範囲を超えたコードで、収集していないデータへのアクセスを可能にしかねなかったとしてテストを終了した。対象は12月15日から27日までで、Claude Desktopの無料、Pro、Max、Ultraアカウントのうち10%未満だった。Team/Enterpriseプラン、API、ターミナル版Claude Codeは対象外だったが、iOS/Androidアプリにも関連コードがあったという。チャットや入力内容は読み取られておらず、収集データは法律上必要な場合を除き削除される。Claude Codeの開発担当者アディ・オスマニ氏は、透明性が不十分だったとして謝罪し、公開前のレビュー体制を強化すると述べた。利用者が別途作業する必要はなく、アプリを更新すれば当該コードは削除される。",
+      "sources": [
+        {
+          "outlet": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "ANT",
+          "name": "アンソロピック",
+          "close": 153.37,
+          "pct": 2.02,
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "be4473a4b98e",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "headline": "パスキー対応103サイトを検証、安全基準を満たすサイトはなし",
+      "originalTitle": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-30T03:00:00.000Z",
+      "body": null,
+      "summary": "ドイツのルール大学ボーフムなどの研究者らは、公開サイトにおけるパスキー（パスワードの代わりに公開鍵暗号と生体認証やPINで安全にログインする認証技術）の普及状況と安全性を調べた論文を発表した。検出システム「PASSKEYS-RADAR」で872のパスキー対応サイトを特定し、実際に登録できた208サイトを調べた。その結果、登録時に再入力などの追加の本人確認を求めていたのは34％（71サイト）のみで、66％は即座に登録を許可していた。また38％（80サイト）はパスキーの有効範囲を親ドメイン全体に広げ、サブドメイン乗っ取り攻撃のリスクにさらされていた。\n\n続いて研究チームは、WebAuthnのメッセージを改ざんして実装の安全性を試す攻撃ツール「PASSKEYS-ATTACKER」を開発し、15種類の攻撃手法で103サイトを検証した。WebAuthnが義務付ける全てのセキュリティ基準に合格したサイトは1つもなく、緊急レベルの脆弱性が18サイト、重要レベルが53サイトで見つかった。5サイトでは暗号署名の検証が行われておらず、改ざんしたデータで他人のアカウントに不正ログインできる状態だった。利用者にとっては、パスキーを使えるサイトでも実装次第でアカウントが乗っ取られるおそれがあることを示す結果になった。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "c14fbddebff8",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+      "headline": "DeepL Voiceが音声同士の翻訳に対応、筆者は料金の複雑さを指摘",
+      "originalTitle": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 63,
+      "tier": "should",
+      "pubDate": "2026-12-30T01:00:00.000Z",
+      "body": null,
+      "summary": "AI翻訳大手のDeepLは2026年9月、音声のリアルタイム翻訳を、テキストで返す方式から音声から音声への方式に切り替えた。デスクトップ版アプリではオンライン会議ツールにDeepL Voiceを参加させて利用し、自分の声に近い音声で相手に伝えられる。ただし自分の声に近づけられるのは日本語や英語など14言語に限られ、それ以外は標準音声になる。\n\n料金は、入門プランの「Voice Starter」が月払い1ライセンス2200円で利用枠は月300分である。グループ向けの「Voice Business」は6200円で、契約全体の共有枠として月600分が加わる。2027年1月5日からは、翻訳音声が再生された時間を聞き手の人数ごとに集計し、翻訳を始めた人の利用枠から差し引くため、筆者は利用体系が複雑すぎると指摘している。また、突発的に必要になることが多いリアルタイム翻訳には月額のサブスクリプションより柔軟な料金が向くとしている。利用者にとっては、オンライン会議での利用枠の減り方が変わるため、契約前に実際の使い方を確かめる必要がある。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "443f8329e5c1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "headline": "ALS患者の発話支援に使う脳インプラントの訓練を担う研究者",
+      "originalTitle": "Job titles of the future: Neural implant trainer",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "science",
+      "score": 57,
+      "tier": "should",
+      "pubDate": "2026-12-30T10:00:00.000Z",
+      "body": null,
+      "summary": "カリフォルニア大学デービス校の博士研究員ニコラス・カード氏は、脳インプラントを人に応用する学術コンソーシアムBrainGateの一員として、15人のチームで訓練を担っている。2023年夏、筋萎縮性側索硬化症（ALS）により発話が困難になった気候活動家のケイシー・ハレル氏の発話運動野に、4つの微小電極アレイが埋め込まれた。その日の午後には、アルゴリズムが脳信号を言葉に変換し、ハレル氏が話そうとした言葉が画面にすぐ表示されるようになった。\n\nカード氏は週1回のセッションでデータを集め、システムの精度向上やカーソル操作などの新機能の試験を行う。ハレル氏は全84回の訓練を受け、現在はカーソル操作でコンピュータを使っている。セッションでは認知課題やゲームも行い、得られた神経データは研究室に持ち帰って脳の理解に役立てる。現在は技術者や神経科学者、インターフェース設計者のチームが必要だが、最終的には研究室の専門家が常駐しなくても動く装置とモデルを目指しており、その意味で訓練者の役割は短命に終わる可能性があるとカード氏は認めている。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "f7fab74bd7a1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "headline": "地球外生命の発見をどう確かめるか 50年の論争と新たな確度基準",
+      "originalTitle": "How will we know when we've found life beyond Earth?",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "science",
+      "score": 54,
+      "tier": "should",
+      "pubDate": "2026-12-29T10:00:00.000Z",
+      "body": null,
+      "summary": "1970年代半ばに火星に着陸したバイキング1号と2号は、生命の存在を調べる実験で相反する結果を得た。放射性炭素を含む栄養分を与えた実験では放射性二酸化炭素が検出されたが、有機物を調べる質量分析計は何も検出せず、50年にわたり生命の有無をめぐる議論が続いている。1996年には火星隕石に見つかった細菌状の構造が生命の化石だとする主張も出されたが、2012年の総説は証拠を「せいぜい曖昧」と評価した。\n\nこうした過剰な発表と否定の繰り返しに対し、元NASA首席科学者のジム・グリーン氏らは、発見の確度を段階的に示す基準の整備を進めている。2021年に提案された「生命検出の確信度（CoLD）スケール」は1〜7の7段階で、1は信号の初回検出、7は予測される生物学的な振る舞いを独立した観測で確認した段階を指す。金星で検出されたとされる、生命が放出しうるガスのホスフィンやK2-18bのDMS（海洋微生物が作る化合物）は現時点で1とされる。ただ、同スケールは2023年にライス大学のエイドリアン・レナーディック氏から「不適切で、乱用されやすい道具」と批判されている。研究者は、確度を段階的に示す基準で発見を伝えることで、過剰な発表と否定の繰り返しを減らそうとしている。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "2d1f667b914e",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+      "headline": "AIエージェントの行動を監査へ 2027年は取締役会の証明要求が増える予測",
+      "originalTitle": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
+      "category": "it",
+      "score": 49,
+      "tier": "should",
+      "pubDate": "2026-12-29T22:00:00.000Z",
+      "body": null,
+      "summary": "クラウドストライクのField CTO、ファビオ・フラトゥチェロ氏は、2027年の業界予測として、AIエージェントが支払い承認や設定変更、顧客データへのアクセスを担う中で、取締役会がその判断根拠を証明するよう求める場面が増えると予測している。内部監査委員会やIT監査担当者もAIを監査計画に組み込み、行動履歴やアクセス先、付与された権限を確認するようになるという。プロンプトを正式な記録として保存し、モデルの出力も監査証拠として扱うことで、監査対応と判断の透明性を高められるとしている。\n\n一方で、AIエージェントの行動把握は従業員のプライバシーとの兼ね合いになる。最高製品責任者のAJ・シプリー氏は、AIエージェントが正当な業務を人間の意図と異なる方法で遂行し、重大な内部脅威になりうると指摘した。プロンプトを検査すれば従業員の機密情報が漏れる危険がある一方、指示を把握できなければ正当な処理と危険な逸脱を見分けにくいため、プライバシーを守りながらAIの行動を可視化することが課題になると予測している。企業は、AIへの指示と実行内容を後から検証できる状態を保つことが求められるようになる。",
+      "sources": [
+        {
+          "outlet": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "The Verge",
+      "Impress Watch",
+      "ITmedia NEWS",
+      "MIT Technology Review",
+      "ITmedia AI+"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った12件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 8,
+      "essays": 0,
+      "chars": 4111
+    },
+    "text": "候補67件から8件を掲載。本文が取れず不採用0件。"
+  }
+}

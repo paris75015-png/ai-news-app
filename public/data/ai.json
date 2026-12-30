@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stream": "ai",
   "title": "AI日報",
-  "generatedAt": "2026-12-29T21:33:57.554Z",
+  "generatedAt": "2026-12-30T21:34:39.651Z",
   "model": "claude-haiku-5-5",
   "editorialVersion": 14,
   "categories": [
@@ -24,25 +24,105 @@
   ],
   "articles": [
     {
-      "id": "6bd8cbcc3cf8",
+      "id": "14b2d5809146",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "headline": "「Claude」デスクトップ版に未公表の端末情報収集コード、Anthropicが削除",
-      "originalTitle": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-      "outlet": "ITmedia NEWS",
-      "region": "domestic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "headline": "エヌビディアが支えたネオクラウド、資金難で2027年は波乱の見通し",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "outlet": "The Verge",
+      "region": "overseas",
       "category": "ai",
-      "score": 74,
+      "score": 85,
       "tier": "must",
-      "pubDate": "2026-12-29T02:54:02.000Z",
+      "pubDate": "2026-12-30T13:00:00.000Z",
       "body": null,
-      "summary": "「Claude」のデスクトップアプリで実施していた不正利用防止のテストを終了し、関連コードを削除するアップデートをAnthropicが配信した。ユーザーへの事前説明なしに広範な端末情報を収集するモジュールが組み込まれていたことが、外部の開発者の調査で判明していた。Wild Variableは12月27日、Windows版の解析で「Umber Finch」と呼ばれるモジュールが153回のシステム問い合わせを行い、136項目のデータを含むレポートを生成できると公表した。収集対象にはハードウェア構成、IPアドレス、セキュリティソフトの利用状況、キーボードやマウスの操作回数などが含まれていたという。\n\nAnthropicによると、テストは12月15日から27日まで、Claude Desktopの個人向けプランの利用者のうち10％未満を対象に行われ、大量アカウントの作成や利用権の転売を見つける目的だったという。収集したのは端末識別子やハードウェア構成、OSのバージョン、VPNの利用状況などで、チャットや入力テキストは含まないとしている。一方、コードはテストに必要な範囲を超えており、収集していないデータにもアクセスできた可能性を認めた。法的に保存が必要な場合を除き収集データは削除される。今後の同種テストでは透明性を高めるとしている。",
+      "summary": "半導体大手のエヌビディアは、AI計算に使われるGPU（演算用の半導体）を購入して計算資源を企業に貸し出す「ネオクラウド」と呼ばれる企業群に出資し、顧客としても支えてきた。CoreWeaveなどが代表例で、エヌビディアは同社の新規株式公開（IPO）を支えたほか、需要を下支えする契約も結んでいるとされる。一方、ネオクラウドの一社Megaspeedが中国企業に計算資源を貸していたことから、輸出規制を回避してチップが中国に渡ったかが問われている。エヌビディアは今後、チップを販売せず顧客に直接貸し出す方式に移行すると表明した。\n\nネオクラウドの多くは、データセンター建設のための借入を抱え、その担保がエヌビディア製チップであることが多い。金利上昇で資金調達は高くつき、CoreWeaveは直近1年で負債が3倍以上になったとされ、30億ドル相当の新株発行を示している。大手顧客も自前の施設を整備しており、Nscaleは資金調達が難しく、Anthropic向けデータセンターの建設を一時停止したと報じられている。エヌビディアがこれまでのように支え続けられるかは不透明で、資金難は利用するAI研究所の運用にも影響しうるとアナリストは指摘している。",
       "sources": [
         {
-          "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "NVDA",
+          "name": "エヌビディア",
+          "close": 136.67,
+          "pct": -2.46,
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "f8c877cc7fa4",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "headline": "メタのAI責任者ワン氏、録音で人間を「愚か」と発言し謝罪",
+      "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 78,
+      "tier": "must",
+      "pubDate": "2026-12-29T22:44:41.000Z",
+      "body": null,
+      "summary": "メタの最高AI責任者（Chief AI Officer）を務めるアレクサンドル・ワン氏は、非公開のイベントで、AIがいずれ人間の能力を上回り、ビジネスの構築でも人間より優れるだろうと語った。ニューヨーク・タイムズが入手した録音では、人間は非常に愚かだとも発言している。メタやマーク・ザッカーバーグ氏が公に示してきた起業支援としてのAI像とは、トーンが異なる。ワン氏は、発言は議論のために挑発的な想定を探った際のもので、文脈から切り取られたものだと主張し、AIのリスクは軽減できると述べた。その後、非公開イベントでの発言について「まったく愚かで間違っていた」と謝罪した。\n\nワン氏は、メタのこれまでのAI開発を「惨状」と呼び、昨年公開されたAIモデル「Llama 4」を「悪いモデル」と評したとも報じられている。質疑応答では、効果的利他主義者（effective altruists）の多くはおおむね正しいとし、AIは人間の労働を代替するが、生み出された富は政府が再分配できると述べた。一方で、生物学的リスク、社会の崩壊、中国との大規模な戦争などにより、人類は自滅しかねないとも語った。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "META",
+          "name": "メタ",
+          "close": 705.19,
+          "pct": -2.34,
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "26e311bb2c19",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "headline": "Claudeデスクトップアプリ、同意なくシステム情報を収集 批判受けテスト終了",
+      "originalTitle": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "outlet": "Impress Watch",
+      "region": "domestic",
+      "category": "ai",
+      "score": 76,
+      "tier": "must",
+      "pubDate": "2026-12-29T09:47:37.000Z",
+      "body": null,
+      "summary": "AnthropicはClaude Desktopアプリで、不正利用対策としてユーザーに事前説明せずシステム情報を収集するテストを行っていたと明らかにした（米国時間28日）。収集対象はデバイス識別子、プロセッサやメモリなどのハードウェア情報、OSバージョン、ディスクの暗号化状態、ネットワーク設定、地域設定などである。アカウント停止を受けたユーザーの調査で発覚し、同意のない「スパイウェア」だとの批判が集まっていた。Anthropicは、偽アカウントの大量作成やアカウントの転売を封じるためのテストだったと説明している。\n\nAnthropicは、テストに必要な範囲を超えたコードで、収集していないデータへのアクセスを可能にしかねなかったとしてテストを終了した。対象は12月15日から27日までで、Claude Desktopの無料、Pro、Max、Ultraアカウントのうち10%未満だった。Team/Enterpriseプラン、API、ターミナル版Claude Codeは対象外だったが、iOS/Androidアプリにも関連コードがあったという。チャットや入力内容は読み取られておらず、収集データは法律上必要な場合を除き削除される。Claude Codeの開発担当者アディ・オスマニ氏は、透明性が不十分だったとして謝罪し、公開前のレビュー体制を強化すると述べた。利用者が別途作業する必要はなく、アプリを更新すれば当該コードは削除される。",
+      "sources": [
+        {
+          "outlet": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
           "date": "2026-12-29",
           "access": "body",
           "via": null,
@@ -57,137 +137,33 @@
         {
           "sym": "ANT",
           "name": "アンソロピック",
-          "close": 150.34,
-          "pct": -2.48,
-          "date": "2026-12-29"
+          "close": 153.37,
+          "pct": 2.02,
+          "date": "2026-12-30"
         }
       ]
     },
     {
-      "id": "9228559bb965",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "headline": "「XPeng」CEO、人型ロボ事業が3〜4年で車事業の利益を上回ると見込む",
-      "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "outlet": "TechCrunch",
-      "region": "overseas",
-      "category": "ai",
-      "score": 66,
-      "tier": "must",
-      "pubDate": "2026-12-29T20:15:00.000Z",
-      "body": null,
-      "summary": "XPengの創業者兼CEOのシャオペン・ホー氏はTechCrunchの独占インタビューで、人型ロボット事業が3〜4年以内に自動車事業より多くの利益を生むと見込むと語った。人型ロボット市場は新興企業や大手、中国の競合が参入し競争が激しくなっている。同社は2027年1月に人型ロボット「IRON」の量産を始める計画だ。\n\n同氏によると、XPengは2018年からロボット分野に投資してきた。車とロボットは物理AIの基盤や計算基盤などの技術を共有しており、同氏は自動車技術の75％がロボットに使えると主張している。ロボットの量産後もソフトウェアや制御、学習データの改善が必要だと述べ、ハードウェアの難しさは車より大きいとした。まずは法人顧客に販売し、その後に一般消費者向けへ広げる計画だという。",
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "date": "2026-12-29",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "b8d89547f423",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
-      "headline": "創業約2年半の日本企業ai&、Tenstorrent製チップを大量確保",
-      "originalTitle": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
-      "outlet": "ITmedia AI+",
-      "region": "domestic",
-      "category": "ai",
-      "score": 64,
-      "tier": "must",
-      "pubDate": "2026-12-28T23:00:00.000Z",
-      "body": null,
-      "summary": "ai&は2024年8月に横浜市で創業し、国内でデータセンターを運営してAI基盤を提供する企業だ。共同創業者兼CEOのデビット・ベネット氏は、カナダのAI半導体メーカーTenstorrentのチップについて「世界で最も多く持っているのは、おそらくわれわれだ」と9月末時点で語った。Tenstorrentは6月に、最大の顧客がai&だと公表している。AI半導体は争奪戦が続き、供給が逼迫して価格も上がっている。\n\nベネット氏はトロント大学院修了後、米AMDで10年勤め、レノボ・ジャパンやNECパーソナルコンピュータの社長を務めた。2022年からはTenstorrentでCCO（最高顧客責任者）を務めてきた。共同創業者の原信平氏は、こうした人脈と、日本の主権あるAI基盤構想に各社が賛同していることが半導体確保につながっていると説明する。同社はNVIDIAのGPUに加え、複数の種類の半導体を用途に応じて使い分ける「ヘテロジニアス」（異種混合）構成を取る。NVIDIA以外のチップも確保しながら、国内向けのAI基盤を整える方針だ。",
-      "sources": [
-        {
-          "outlet": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
-          "date": "2026-12-28",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "91e4d69ff76f",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "headline": "ソニー、PlayStation利用者の個人情報をAI学習に使える規約に改定",
-      "originalTitle": "PlayStation has been training AI on your personal data for months",
-      "outlet": "The Verge",
-      "region": "overseas",
-      "category": "ai",
-      "score": 64,
-      "tier": "should",
-      "pubDate": "2026-12-29T13:57:14.000Z",
-      "body": null,
-      "summary": "The Verge によると、ソニーは2026年12月26日時点で利用者に送った通知で、PlayStationのプライバシーポリシーを改定したと伝えた。改定後のポリシーでは、個人情報を「人工知能や機械学習モデル」の開発や学習に使えることが定められ、適用は2026年9月29日からとされている。同誌は、アーカイブの比較からAI学習に関する条項が9月の時点ですでに追加されていたと指摘し、ソニーが数か月にわたりこの情報を使ってAIを学習させていた可能性があるとしている。\n\n対象となる個人情報には、氏名、ユーザー名、パスワード、メールアドレス、住所、生年月日、請求情報などが含まれるとされる。同誌によると、ソニーはAI学習用のデータセットから個人情報を外す明確な方法を示しておらず、オプトアウトできるかどうかについてはソニーに問い合わせ中で、回答があれば更新するとしている。利用者は、自分の個人情報がAI学習に使われることを避ける手段が現時点で示されていない状況にある。",
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "date": "2026-12-29",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "SONY",
-          "name": "ソニー",
-          "close": 26.4,
-          "pct": 0.04,
-          "date": "2026-12-29"
-        }
-      ]
-    },
-    {
-      "id": "b4c7e9910abf",
+      "id": "be4473a4b98e",
       "stream": "ai",
       "depth": "brief",
       "section": "it",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "headline": "期限切れカードでタッチ決済が通る「ゾンビカード攻撃」、研究チームが検証",
-      "originalTitle": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "headline": "パスキー対応103サイトを検証、安全基準を満たすサイトはなし",
+      "originalTitle": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
       "outlet": "ITmedia NEWS",
       "region": "domestic",
       "category": "it",
-      "score": 58,
+      "score": 66,
       "tier": "should",
-      "pubDate": "2026-12-28T05:06:29.000Z",
+      "pubDate": "2026-12-30T03:00:00.000Z",
       "body": null,
-      "summary": "マサチューセッツ大学アマースト校の研究者らは、セキュリティ分野の国際会議「USENIX Security Symposium 2026」で、期限切れのクレジットカードを非接触決済で不正に使える脆弱性を報告する論文を発表した。カードのICチップに組み込まれた暗号鍵や決済機能は、券面の期限を過ぎても機能し続けており、期限が切れているかを判定しているのは店舗のPOS端末（レジ）である。研究チームは、NFC（近距離無線通信）機能を持つ一般的なスマートフォン2台を使い、カードと端末の通信を中継しながら、カードから送られる有効期限のデータを未来の日付に書き換える手法を実証した。\n\n検証で攻撃が成功したのは、Visaの非接触決済規格「Kernel 3」だけだった。Mastercard、American Express、Discoverでは、データの改ざんが検知され失敗したという。Visaで成功したのは、通信途中で有効期限のデータが書き換えられていないかを暗号技術で検知する仕組みが不十分だったためとされる。さらに、処理速度を重視する一部の銀行は、端末の判断をそのまま受け入れて発行会社側での有効期限の再確認を省いており、期限切れカードの決済を最終的に承認していた。利用者や決済業界にとっては、期限切れのカードでも決済が通りうる実態が研究で示されたことになる。",
+      "summary": "ドイツのルール大学ボーフムなどの研究者らは、公開サイトにおけるパスキー（パスワードの代わりに公開鍵暗号と生体認証やPINで安全にログインする認証技術）の普及状況と安全性を調べた論文を発表した。検出システム「PASSKEYS-RADAR」で872のパスキー対応サイトを特定し、実際に登録できた208サイトを調べた。その結果、登録時に再入力などの追加の本人確認を求めていたのは34％（71サイト）のみで、66％は即座に登録を許可していた。また38％（80サイト）はパスキーの有効範囲を親ドメイン全体に広げ、サブドメイン乗っ取り攻撃のリスクにさらされていた。\n\n続いて研究チームは、WebAuthnのメッセージを改ざんして実装の安全性を試す攻撃ツール「PASSKEYS-ATTACKER」を開発し、15種類の攻撃手法で103サイトを検証した。WebAuthnが義務付ける全てのセキュリティ基準に合格したサイトは1つもなく、緊急レベルの脆弱性が18サイト、重要レベルが53サイトで見つかった。5サイトでは暗号署名の検証が行われておらず、改ざんしたデータで他人のアカウントに不正ログインできる状態だった。利用者にとっては、パスキーを使えるサイトでも実装次第でアカウントが乗っ取られるおそれがあることを示す結果になった。",
       "sources": [
         {
           "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-          "date": "2026-12-28",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+          "date": "2026-12-30",
           "access": "body",
           "via": null,
           "note": null
@@ -200,25 +176,89 @@
       "tickers": []
     },
     {
-      "id": "7499833cc40e",
+      "id": "c14fbddebff8",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+      "headline": "DeepL Voiceが音声同士の翻訳に対応、筆者は料金の複雑さを指摘",
+      "originalTitle": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 63,
+      "tier": "should",
+      "pubDate": "2026-12-30T01:00:00.000Z",
+      "body": null,
+      "summary": "AI翻訳大手のDeepLは2026年9月、音声のリアルタイム翻訳を、テキストで返す方式から音声から音声への方式に切り替えた。デスクトップ版アプリではオンライン会議ツールにDeepL Voiceを参加させて利用し、自分の声に近い音声で相手に伝えられる。ただし自分の声に近づけられるのは日本語や英語など14言語に限られ、それ以外は標準音声になる。\n\n料金は、入門プランの「Voice Starter」が月払い1ライセンス2200円で利用枠は月300分である。グループ向けの「Voice Business」は6200円で、契約全体の共有枠として月600分が加わる。2027年1月5日からは、翻訳音声が再生された時間を聞き手の人数ごとに集計し、翻訳を始めた人の利用枠から差し引くため、筆者は利用体系が複雑すぎると指摘している。また、突発的に必要になることが多いリアルタイム翻訳には月額のサブスクリプションより柔軟な料金が向くとしている。利用者にとっては、オンライン会議での利用枠の減り方が変わるため、契約前に実際の使い方を確かめる必要がある。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "443f8329e5c1",
       "stream": "ai",
       "depth": "brief",
       "section": "science",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "headline": "原子力新興企業、小型炉の出力を相次ぎ引き上げ 背景はデータセンター需要",
-      "originalTitle": "Why nuclear startups are supersizing their small modular reactors",
-      "outlet": "TechCrunch",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "headline": "ALS患者の発話支援に使う脳インプラントの訓練を担う研究者",
+      "originalTitle": "Job titles of the future: Neural implant trainer",
+      "outlet": "MIT Technology Review",
       "region": "overseas",
       "category": "science",
-      "score": 55,
+      "score": 57,
       "tier": "should",
-      "pubDate": "2026-12-29T16:17:00.000Z",
+      "pubDate": "2026-12-30T10:00:00.000Z",
       "body": null,
-      "summary": "原子力の新興企業は、工場で量産して建設コストを下げることを狙い、小型モジュール炉（SMR）の開発を進めている。しかし各社の炉は大型化しており、Oklo（オクロ）は2019年発表時の1.5メガワットから、2025年の規制当局への申請では最大75メガワットに拡大した。同社の共同創業者兼CEOは、大型化の理由について、大口エネルギー利用者、特にデータセンターの需要の特性だと述べている。\n\nHoltecは炉の出力を160メガワットから320メガワットに倍増させ、NuScaleは77メガワット、X-energyは80メガワットへと引き上げた。発電所単位では、Holtecが640メガワット、NuScaleが最大12基の構成で924メガワットを計画しており、Westinghouse社の従来型原子炉AP1000の1,150メガワットに迫る規模となる。記事は、量産による低コスト化が従来型原子力を上回るかはまだ不明だとし、見込みどおりにいかなければ炉のサイズがさらに大きくなる可能性があるとしている。",
+      "summary": "カリフォルニア大学デービス校の博士研究員ニコラス・カード氏は、脳インプラントを人に応用する学術コンソーシアムBrainGateの一員として、15人のチームで訓練を担っている。2023年夏、筋萎縮性側索硬化症（ALS）により発話が困難になった気候活動家のケイシー・ハレル氏の発話運動野に、4つの微小電極アレイが埋め込まれた。その日の午後には、アルゴリズムが脳信号を言葉に変換し、ハレル氏が話そうとした言葉が画面にすぐ表示されるようになった。\n\nカード氏は週1回のセッションでデータを集め、システムの精度向上やカーソル操作などの新機能の試験を行う。ハレル氏は全84回の訓練を受け、現在はカーソル操作でコンピュータを使っている。セッションでは認知課題やゲームも行い、得られた神経データは研究室に持ち帰って脳の理解に役立てる。現在は技術者や神経科学者、インターフェース設計者のチームが必要だが、最終的には研究室の専門家が常駐しなくても動く装置とモデルを目指しており、その意味で訓練者の役割は短命に終わる可能性があるとカード氏は認めている。",
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "date": "2026-12-30",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "f7fab74bd7a1",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "headline": "地球外生命の発見をどう確かめるか 50年の論争と新たな確度基準",
+      "originalTitle": "How will we know when we've found life beyond Earth?",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "science",
+      "score": 54,
+      "tier": "should",
+      "pubDate": "2026-12-29T10:00:00.000Z",
+      "body": null,
+      "summary": "1970年代半ばに火星に着陸したバイキング1号と2号は、生命の存在を調べる実験で相反する結果を得た。放射性炭素を含む栄養分を与えた実験では放射性二酸化炭素が検出されたが、有機物を調べる質量分析計は何も検出せず、50年にわたり生命の有無をめぐる議論が続いている。1996年には火星隕石に見つかった細菌状の構造が生命の化石だとする主張も出されたが、2012年の総説は証拠を「せいぜい曖昧」と評価した。\n\nこうした過剰な発表と否定の繰り返しに対し、元NASA首席科学者のジム・グリーン氏らは、発見の確度を段階的に示す基準の整備を進めている。2021年に提案された「生命検出の確信度（CoLD）スケール」は1〜7の7段階で、1は信号の初回検出、7は予測される生物学的な振る舞いを独立した観測で確認した段階を指す。金星で検出されたとされる、生命が放出しうるガスのホスフィンやK2-18bのDMS（海洋微生物が作る化合物）は現時点で1とされる。ただ、同スケールは2023年にライス大学のエイドリアン・レナーディック氏から「不適切で、乱用されやすい道具」と批判されている。研究者は、確度を段階的に示す基準で発見を伝えることで、過剰な発表と否定の繰り返しを減らそうとしている。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "date": "2026-12-29",
           "access": "body",
           "via": null,
@@ -232,58 +272,26 @@
       "tickers": []
     },
     {
-      "id": "3dcde3806eb1",
+      "id": "2d1f667b914e",
       "stream": "ai",
       "depth": "brief",
       "section": "it",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "headline": "Springer Nature、セキュリティ事案で論文サイトが約5日停止",
-      "originalTitle": "Big scientific publisher down for five days due to cybersecurity incident",
-      "outlet": "Ars Technica",
-      "region": "overseas",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+      "headline": "AIエージェントの行動を監査へ 2027年は取締役会の証明要求が増える予測",
+      "originalTitle": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+      "outlet": "ITmedia AI+",
+      "region": "domestic",
       "category": "it",
-      "score": 52,
+      "score": 49,
       "tier": "should",
-      "pubDate": "2026-12-28T15:13:05.000Z",
+      "pubDate": "2026-12-29T22:00:00.000Z",
       "body": null,
-      "summary": "2026年12月24日以降、Springer Natureが運営する論文サイトが停止し、約5日にわたり論文にアクセスできない状態が続いた。対象はNature、Springerの学術誌、オープンアクセスのBioMed Centralなどで、NatureとBioMed Centralだけで約500誌を発行している。サイトは「503 Service Unavailable」と表示され、CDN（コンテンツ配信網）のFastlyは接続先の不調を示していた。\n\n同社は「セキュリティ上の理由で一部システムを停止し、外部の専門家とともに影響範囲を調べている」と発表した。論文の投稿や査読に使うシステムも止まり、報道機関向けの解禁前論文の配信サイトも利用できなくなっていた。12月29日、Natureは論文の閲覧とダウンロードが再びできるようになったと発表した。機能は順次復旧し、論文の公開は今週中に再開する予定で、新規投稿の扱いは数日内に発表されるとしている。",
+      "summary": "クラウドストライクのField CTO、ファビオ・フラトゥチェロ氏は、2027年の業界予測として、AIエージェントが支払い承認や設定変更、顧客データへのアクセスを担う中で、取締役会がその判断根拠を証明するよう求める場面が増えると予測している。内部監査委員会やIT監査担当者もAIを監査計画に組み込み、行動履歴やアクセス先、付与された権限を確認するようになるという。プロンプトを正式な記録として保存し、モデルの出力も監査証拠として扱うことで、監査対応と判断の透明性を高められるとしている。\n\n一方で、AIエージェントの行動把握は従業員のプライバシーとの兼ね合いになる。最高製品責任者のAJ・シプリー氏は、AIエージェントが正当な業務を人間の意図と異なる方法で遂行し、重大な内部脅威になりうると指摘した。プロンプトを検査すれば従業員の機密情報が漏れる危険がある一方、指示を把握できなければ正当な処理と危険な逸脱を見分けにくいため、プライバシーを守りながらAIの行動を可視化することが課題になると予測している。企業は、AIへの指示と実行内容を後から検証できる状態を保つことが求められるようになる。",
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-          "date": "2026-12-28",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "acff034bb9ee",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "science",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "headline": "室内の空気を殺菌する遠紫外線ランプ、効果と安全性は検証途上",
-      "originalTitle": "This invisible light could make indoor air safer",
-      "outlet": "MIT Technology Review",
-      "region": "overseas",
-      "category": "science",
-      "score": 50,
-      "tier": "should",
-      "pubDate": "2026-12-28T10:00:00.000Z",
-      "body": null,
-      "summary": "遠紫外線（far-UVC、波長222ナノメートル）のランプは、室内の空気中の病原体を継続的に殺菌できる可能性があり、製品化が進んでいる。従来の殺菌紫外線（254ナノメートル）は皮膚や目を傷つけるおそれがあるため、主にダクト内や人の頭上に限られていた。far-UVCはフィルターを通すと皮膚や目の組織への浸透が浅く、損傷のリスクを減らすとされる。2024年の研究では、動物施設の一室で空気中のマウスノロウイルスを99.8％減らしたが、換気が特殊な部屋での結果である。2026年のデンマークの予備研究では、共用部にランプを置いた老人ホームで病院での治療を要する感染が少なかった一方、寝室にも設置した施設では明確な減少は見られなかった。\n\n研究者は、ウイルスを不活化しても感染が防げるとは限らず、ランプの配置と気流をまず確立すべきだと指摘している。製品は裸電球が約200ドル、携帯型が約600ドル、部屋全体用は数千ドルで、Aerolampの500ドルの開発キットは250平方フィート（約23平方メートル）を覆えるとしている。オゾンの発生も課題で、Aerolampは約2ppb（10億分の1）と見積もるが、NISTの2024年の調査では公衆トイレで5ppbの増加が見られた。far-UVCは煙や多くの化学物質を除去できない。個人の購入だけでは清浄な空気は広がりにくく、公的投資と強制力のある基準が必要だと専門家は指摘している。",
-      "sources": [
-        {
-          "outlet": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-          "date": "2026-12-28",
+          "outlet": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+          "date": "2026-12-29",
           "access": "body",
           "via": null,
           "note": null
@@ -299,12 +307,11 @@
   "essays": [],
   "productionNote": {
     "reachedOutlets": [
-      "ITmedia NEWS",
-      "TechCrunch",
-      "ITmedia AI+",
       "The Verge",
-      "Ars Technica",
-      "MIT Technology Review"
+      "Impress Watch",
+      "ITmedia NEWS",
+      "MIT Technology Review",
+      "ITmedia AI+"
     ],
     "unreachedOutlets": [],
     "excluded": [
@@ -317,8 +324,8 @@
       "deep": 0,
       "brief": 8,
       "essays": 0,
-      "chars": 3837
+      "chars": 4111
     },
-    "text": "候補64件から8件を掲載。本文が取れず不採用0件。"
+    "text": "候補67件から8件を掲載。本文が取れず不採用0件。"
   }
 }
