@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stream": "ai",
   "title": "AI日報",
-  "generatedAt": "2026-12-30T21:34:39.651Z",
+  "generatedAt": "2026-12-31T21:35:41.814Z",
   "model": "claude-haiku-5-5",
   "editorialVersion": 14,
   "categories": [
@@ -24,26 +24,26 @@
   ],
   "articles": [
     {
-      "id": "14b2d5809146",
+      "id": "a1e8725328a2",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "headline": "エヌビディアが支えたネオクラウド、資金難で2027年は波乱の見通し",
-      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "outlet": "The Verge",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "headline": "OpenAIのAIがリーマン予想で成果と報道、数学者も手法を把握できず",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "outlet": "TechCrunch",
       "region": "overseas",
       "category": "ai",
-      "score": 85,
+      "score": 90,
       "tier": "must",
-      "pubDate": "2026-12-30T13:00:00.000Z",
+      "pubDate": "2026-12-31T19:27:58.000Z",
       "body": null,
-      "summary": "半導体大手のエヌビディアは、AI計算に使われるGPU（演算用の半導体）を購入して計算資源を企業に貸し出す「ネオクラウド」と呼ばれる企業群に出資し、顧客としても支えてきた。CoreWeaveなどが代表例で、エヌビディアは同社の新規株式公開（IPO）を支えたほか、需要を下支えする契約も結んでいるとされる。一方、ネオクラウドの一社Megaspeedが中国企業に計算資源を貸していたことから、輸出規制を回避してチップが中国に渡ったかが問われている。エヌビディアは今後、チップを販売せず顧客に直接貸し出す方式に移行すると表明した。\n\nネオクラウドの多くは、データセンター建設のための借入を抱え、その担保がエヌビディア製チップであることが多い。金利上昇で資金調達は高くつき、CoreWeaveは直近1年で負債が3倍以上になったとされ、30億ドル相当の新株発行を示している。大手顧客も自前の施設を整備しており、Nscaleは資金調達が難しく、Anthropic向けデータセンターの建設を一時停止したと報じられている。エヌビディアがこれまでのように支え続けられるかは不透明で、資金難は利用するAI研究所の運用にも影響しうるとアナリストは指摘している。",
+      "summary": "米紙ニューヨーク・タイムズは、OpenAIが今秋、AIエージェントを数学と計算機科学の研究に投入し、数学で最大の未解決問題の一つとされるリーマン予想を解いたと報じた。手法は「テンソル幾何学」と呼ばれ、コンピュータチップの論理回路に関する問題から生まれ、代数の大問題を経てリーマン予想に応用されたという。ただし、Anthropicの研究者が3週間前に別の手法で証明を発表しており、功績をめぐって論争になっている。\n\nオックスフォード大学の数論学者ジェームズ・メイナードは、かつて懐疑的だったが、この手法は本当の理論を組み立て始めており、数式が非常に奇妙に見えると述べたという。UCLAのテレンス・タオは1月時点で、最新のAIモデルを、試験のために全てを暗記したが概念を理解していない学生にたとえていた。記事は、大きな問いを立てたのは依然として人間であり、物理学や生物学は新しい考えを実世界で検証する必要があるためAIには難しいとしている。",
       "sources": [
         {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-          "date": "2026-12-30",
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "date": "2026-12-31",
           "access": "body",
           "via": null,
           "note": null
@@ -53,76 +53,28 @@
       "bodyAvailable": true,
       "discussionUrl": null,
       "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "NVDA",
-          "name": "エヌビディア",
-          "close": 136.67,
-          "pct": -2.46,
-          "date": "2026-12-30"
-        }
-      ]
+      "tickers": []
     },
     {
-      "id": "f8c877cc7fa4",
+      "id": "b11e99242641",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "headline": "メタのAI責任者ワン氏、録音で人間を「愚か」と発言し謝罪",
-      "originalTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "outlet": "The Verge",
-      "region": "overseas",
-      "category": "ai",
-      "score": 78,
-      "tier": "must",
-      "pubDate": "2026-12-29T22:44:41.000Z",
-      "body": null,
-      "summary": "メタの最高AI責任者（Chief AI Officer）を務めるアレクサンドル・ワン氏は、非公開のイベントで、AIがいずれ人間の能力を上回り、ビジネスの構築でも人間より優れるだろうと語った。ニューヨーク・タイムズが入手した録音では、人間は非常に愚かだとも発言している。メタやマーク・ザッカーバーグ氏が公に示してきた起業支援としてのAI像とは、トーンが異なる。ワン氏は、発言は議論のために挑発的な想定を探った際のもので、文脈から切り取られたものだと主張し、AIのリスクは軽減できると述べた。その後、非公開イベントでの発言について「まったく愚かで間違っていた」と謝罪した。\n\nワン氏は、メタのこれまでのAI開発を「惨状」と呼び、昨年公開されたAIモデル「Llama 4」を「悪いモデル」と評したとも報じられている。質疑応答では、効果的利他主義者（effective altruists）の多くはおおむね正しいとし、AIは人間の労働を代替するが、生み出された富は政府が再分配できると述べた。一方で、生物学的リスク、社会の崩壊、中国との大規模な戦争などにより、人類は自滅しかねないとも語った。",
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "date": "2026-12-29",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": [
-        {
-          "sym": "META",
-          "name": "メタ",
-          "close": 705.19,
-          "pct": -2.34,
-          "date": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "id": "26e311bb2c19",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "ai",
-      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
-      "headline": "Claudeデスクトップアプリ、同意なくシステム情報を収集 批判受けテスト終了",
-      "originalTitle": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
-      "outlet": "Impress Watch",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "headline": "Googleへのサイバー攻撃でGemini 4の2モデルのコードが流出",
+      "originalTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "outlet": "ITmedia NEWS",
       "region": "domestic",
       "category": "ai",
-      "score": 76,
+      "score": 84,
       "tier": "must",
-      "pubDate": "2026-12-29T09:47:37.000Z",
+      "pubDate": "2026-12-29T22:29:31.000Z",
       "body": null,
-      "summary": "AnthropicはClaude Desktopアプリで、不正利用対策としてユーザーに事前説明せずシステム情報を収集するテストを行っていたと明らかにした（米国時間28日）。収集対象はデバイス識別子、プロセッサやメモリなどのハードウェア情報、OSバージョン、ディスクの暗号化状態、ネットワーク設定、地域設定などである。アカウント停止を受けたユーザーの調査で発覚し、同意のない「スパイウェア」だとの批判が集まっていた。Anthropicは、偽アカウントの大量作成やアカウントの転売を封じるためのテストだったと説明している。\n\nAnthropicは、テストに必要な範囲を超えたコードで、収集していないデータへのアクセスを可能にしかねなかったとしてテストを終了した。対象は12月15日から27日までで、Claude Desktopの無料、Pro、Max、Ultraアカウントのうち10%未満だった。Team/Enterpriseプラン、API、ターミナル版Claude Codeは対象外だったが、iOS/Androidアプリにも関連コードがあったという。チャットや入力内容は読み取られておらず、収集データは法律上必要な場合を除き削除される。Claude Codeの開発担当者アディ・オスマニ氏は、透明性が不十分だったとして謝罪し、公開前のレビュー体制を強化すると述べた。利用者が別途作業する必要はなく、アプリを更新すれば当該コードは削除される。",
+      "summary": "米Googleは12月29日（現地時間）、サイバー攻撃を受けて主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。攻撃は12月24日から25日にかけて行われ、攻撃者は従業員の認証情報に関連する脆弱性を悪用して、Geminiを稼働させていた独立したクラウドテスト環境に侵入したという。\n\nGoogleは、モデルの改ざんや顧客・ユーザー・学習データへの不正アクセスの痕跡は現時点でなく、製品も正常に稼働しているとしている。一方で、流出コードに重み（学習によって得られたパラメータ）が含まれるかは明らかにしていない。重みまで流出していれば、第三者が学習をやり直さずに同モデルを独自環境で動かし、利用制限や監視の及ばない場所で悪用される恐れがあると記事は指摘する。Googleは、業界全体での防御が必要だとして、脅威情報の共有や防御策の強化を続ける方針を示した。",
       "sources": [
         {
-          "outlet": "Impress Watch",
-          "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
           "date": "2026-12-29",
           "access": "body",
           "via": null,
@@ -135,35 +87,67 @@
       "summarizedBy": "claude-haiku-5-5",
       "tickers": [
         {
-          "sym": "ANT",
-          "name": "アンソロピック",
-          "close": 153.37,
-          "pct": 2.02,
-          "date": "2026-12-30"
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 281.25,
+          "pct": -0.28,
+          "date": "2026-12-31"
         }
       ]
     },
     {
-      "id": "be4473a4b98e",
+      "id": "1b6fa5b0a3e0",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "headline": "AIにネットショップを1年運営させた実験、首位モデルは資産を約14倍に",
+      "originalTitle": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 74,
+      "tier": "must",
+      "pubDate": "2026-12-29T03:00:00.000Z",
+      "body": null,
+      "summary": "中国Alibabaの研究チームなどが発表した論文は、AIモデルに10万元（約235万円）の初期資金を与えて1年間ネットショップを運営させ、長期的なビジネス運用能力を測るベンチマーク「E-Commerce Bench」を提案した。AIモデルは最大4店舗を同時に運営し、市場調査、価格交渉、仕入れ、発送、返品処理などを18種のツールで行う。サプライヤーの約4分の1は詐欺業者として設定され、売上金は9日間のエスクロー（第三者が代金を預かる仕組み）口座に留保されるため、計画的に出金しなければ黒字でも資金ショートに陥る。\n\n18種のAIモデルで比較したところ、最終資産で首位となったのは「GPT-5.6 Sol」で、初期資金を平均約14.3倍に増やした。ただし詐欺業者への支出割合は18モデル中16位と悪かった。2位の「Fable5」（約8倍）は少ないツール呼び出しで利益効率が1位だった。オープンウェイトモデルの中では、Alibabaの「Qwen3.8-Max-Preview」（約4.2倍）が最高成績で、全体では5位に入った。全90回の試行のうち10回が破産しており、論文は現行AIの長期運用には脆さがあると示している。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "8e848c53e6be",
       "stream": "ai",
       "depth": "brief",
       "section": "it",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-      "headline": "パスキー対応103サイトを検証、安全基準を満たすサイトはなし",
-      "originalTitle": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "headline": "マイナポータル不正アクセス、最大30万人分の個人情報が漏えいした可能性",
+      "originalTitle": "「マイナポータル」不正アクセス、死角はどこにあったのか",
       "outlet": "ITmedia NEWS",
       "region": "domestic",
       "category": "it",
-      "score": 66,
+      "score": 72,
       "tier": "should",
-      "pubDate": "2026-12-30T03:00:00.000Z",
+      "pubDate": "2026-12-29T08:12:13.000Z",
       "body": null,
-      "summary": "ドイツのルール大学ボーフムなどの研究者らは、公開サイトにおけるパスキー（パスワードの代わりに公開鍵暗号と生体認証やPINで安全にログインする認証技術）の普及状況と安全性を調べた論文を発表した。検出システム「PASSKEYS-RADAR」で872のパスキー対応サイトを特定し、実際に登録できた208サイトを調べた。その結果、登録時に再入力などの追加の本人確認を求めていたのは34％（71サイト）のみで、66％は即座に登録を許可していた。また38％（80サイト）はパスキーの有効範囲を親ドメイン全体に広げ、サブドメイン乗っ取り攻撃のリスクにさらされていた。\n\n続いて研究チームは、WebAuthnのメッセージを改ざんして実装の安全性を試す攻撃ツール「PASSKEYS-ATTACKER」を開発し、15種類の攻撃手法で103サイトを検証した。WebAuthnが義務付ける全てのセキュリティ基準に合格したサイトは1つもなく、緊急レベルの脆弱性が18サイト、重要レベルが53サイトで見つかった。5サイトでは暗号署名の検証が行われておらず、改ざんしたデータで他人のアカウントに不正ログインできる状態だった。利用者にとっては、パスキーを使えるサイトでも実装次第でアカウントが乗っ取られるおそれがあることを示す結果になった。",
+      "summary": "デジタル庁は2026年12月25日、マイナポータルへの不正アクセスにより、最大で約30万人分の個人情報が漏えいした可能性があると発表した。対象は電子申請システム（ぴったりサービス）と法人設立等ワンストップサービスの利用者で、氏名や住所などの基本情報はほぼ全員分に含まれていた。マイナンバー情報は約9000人分、申請時に記載された口座番号は約1.1万人分とされる。\n\n不正アクセスは、マイナポータルから利用できる申請システムで複数のエラーが検知されたことで判明し、関連システムの遮断とサービス停止に至った。侵入経路や手法は明らかにされていない。漏えい対象には2020年ごろからの申請データが含まれる可能性があり、記事は、一時保存データの保持と削除の運用が適切だったかが今後の焦点になるとし、追加の報告を待つ必要があるとしている。",
       "sources": [
         {
           "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-          "date": "2026-12-30",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+          "date": "2026-12-29",
           "access": "body",
           "via": null,
           "note": null
@@ -176,26 +160,58 @@
       "tickers": []
     },
     {
-      "id": "c14fbddebff8",
+      "id": "6afc0a07b990",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "headline": "核融合の新興企業、AIを使った低コストな実験で開発加速を目指す",
+      "originalTitle": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "science",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-31T16:10:00.000Z",
+      "body": null,
+      "summary": "2026年に有力な核融合の新興企業は多くの技術的成果を上げ、次の世代の新興企業はより安く速く開発する方法を探っている。Starforgeは、コモンウェルス・フュージョン・システムズ（CFS）の元診断システム責任者アナ・コラーらが共同創業し、製造と保守を設計の初期段階から考慮して、250メガワットの電力を生む球状のトカマク（プラズマを磁場で閉じ込める装置）を計画している。従来は参入に最低1億ドル規模の資金が必要とされてきたという。\n\nEuropa Fusionは、Pacific Fusionの元機械学習責任者ナンタス・ナルデッリが設立し、AIで装置の製造と試験を自律的に回すラボを構想している。Cambridge Heavy Industriesは、卓上サイズの小型装置で1日50〜80回の実験を行い、そのデータをAIのシミュレーションに使って改良するとしている。記事は、AIを活用した低コストの実験の反復が、新しい概念の試験を安くし、資金の壁を下げる可能性があると述べている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "date": "2026-12-31",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "c6effd7a310e",
       "stream": "ai",
       "depth": "brief",
       "section": "ai",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
-      "headline": "DeepL Voiceが音声同士の翻訳に対応、筆者は料金の複雑さを指摘",
-      "originalTitle": "AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか",
-      "outlet": "ITmedia NEWS",
-      "region": "domestic",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "headline": "AIデータセンター向け電力、ガス火力や原子力の計画が拡大している",
+      "originalTitle": "2026’s biggest power play",
+      "outlet": "The Verge",
+      "region": "overseas",
       "category": "ai",
-      "score": 63,
+      "score": 62,
       "tier": "should",
-      "pubDate": "2026-12-30T01:00:00.000Z",
+      "pubDate": "2026-12-31T12:00:00.000Z",
       "body": null,
-      "summary": "AI翻訳大手のDeepLは2026年9月、音声のリアルタイム翻訳を、テキストで返す方式から音声から音声への方式に切り替えた。デスクトップ版アプリではオンライン会議ツールにDeepL Voiceを参加させて利用し、自分の声に近い音声で相手に伝えられる。ただし自分の声に近づけられるのは日本語や英語など14言語に限られ、それ以外は標準音声になる。\n\n料金は、入門プランの「Voice Starter」が月払い1ライセンス2200円で利用枠は月300分である。グループ向けの「Voice Business」は6200円で、契約全体の共有枠として月600分が加わる。2027年1月5日からは、翻訳音声が再生された時間を聞き手の人数ごとに集計し、翻訳を始めた人の利用枠から差し引くため、筆者は利用体系が複雑すぎると指摘している。また、突発的に必要になることが多いリアルタイム翻訳には月額のサブスクリプションより柔軟な料金が向くとしている。利用者にとっては、オンライン会議での利用枠の減り方が変わるため、契約前に実際の使い方を確かめる必要がある。",
+      "summary": "Metaがルイジアナ州の農村部で計画するAIデータセンターは、年初の想定から規模が拡大し、事業費は270億ドルから500億ドルに増えた。電力需要に対応するため、地域の電力会社Entergyはガス火力発電所を当初の3基から10基に増やす計画で、ピーク電力需要はニューオーリンズ市の4倍になるという。記事は、テック企業が電力の大口需要者から発電インフラの主体へと変わりつつあるとし、データセンター専用の現地ガス発電所の計画は11月時点で130件と、4月時点より76%増えたとしている。\n\nSpaceXは、テネシー州メンフィスのAI学習用スーパーコンピュータ「Colossus」を122日で建設したとしているが、現場に設置したガスタービンが必要な許可なく稼働したとして法的な争いになっている。Metaは11月、AI優先のためネットゼロ達成の時期を「再評価中」とし、気候汚染が前年比45%増えたと報告した。記事は、コーネル大学の研究でデータセンター業界はインフラ費用の約38%しか負担していないとされ、その変化が来年にも表れる可能性があるとしている。",
       "sources": [
         {
-          "outlet": "ITmedia NEWS",
-          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
-          "date": "2026-12-30",
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "date": "2026-12-31",
           "access": "body",
           "via": null,
           "note": null
@@ -208,26 +224,26 @@
       "tickers": []
     },
     {
-      "id": "443f8329e5c1",
+      "id": "32b8cd412efe",
       "stream": "ai",
       "depth": "brief",
       "section": "science",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "headline": "ALS患者の発話支援に使う脳インプラントの訓練を担う研究者",
-      "originalTitle": "Job titles of the future: Neural implant trainer",
-      "outlet": "MIT Technology Review",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "headline": "アマゾンの「先住民のパン」、菌類ではなくパンだったと研究で確認",
+      "originalTitle": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "outlet": "Ars Technica",
       "region": "overseas",
       "category": "science",
-      "score": 57,
+      "score": 58,
       "tier": "should",
-      "pubDate": "2026-12-30T10:00:00.000Z",
+      "pubDate": "2026-12-31T13:00:55.000Z",
       "body": null,
-      "summary": "カリフォルニア大学デービス校の博士研究員ニコラス・カード氏は、脳インプラントを人に応用する学術コンソーシアムBrainGateの一員として、15人のチームで訓練を担っている。2023年夏、筋萎縮性側索硬化症（ALS）により発話が困難になった気候活動家のケイシー・ハレル氏の発話運動野に、4つの微小電極アレイが埋め込まれた。その日の午後には、アルゴリズムが脳信号を言葉に変換し、ハレル氏が話そうとした言葉が画面にすぐ表示されるようになった。\n\nカード氏は週1回のセッションでデータを集め、システムの精度向上やカーソル操作などの新機能の試験を行う。ハレル氏は全84回の訓練を受け、現在はカーソル操作でコンピュータを使っている。セッションでは認知課題やゲームも行い、得られた神経データは研究室に持ち帰って脳の理解に役立てる。現在は技術者や神経科学者、インターフェース設計者のチームが必要だが、最終的には研究室の専門家が常駐しなくても動く装置とモデルを目指しており、その意味で訓練者の役割は短命に終わる可能性があるとカード氏は認めている。",
+      "summary": "アマゾンに伝わる「先住民のパン」と呼ばれる土中の塊は、長く菌類の一種と考えられてきたが、実際はパンだったことが研究で明らかになった。サンパウロ大学のラウラ・ペレイラ・フルキム氏らの研究チームは、44個の塊を分析し、13世紀ごろに作られたものもあり、保存のために意図的に埋められたパンだと確認したとしている。菌類のように見えたのは土中で菌が育ったためだが、菌類はデンプンを含まないのに対し、この塊には植物由来のデンプン粒が多く含まれていた。\n\n材料はキャッサバ、トウモロコシ、トウガラシ、ヤシの実、ヤムイモ、サツマイモの可能性があるものなどで、一部には有毒成分を水洗いで除く必要がある野生のイモ「マイラ・ポテト」も使われていた。フルキム氏は、埋めたパンが食料不足への備えと関係する可能性を否定しないが、救荒食ではなく「文化的な選択」だったと述べている。研究チームは先住民の料理人と再現レシピを作る計画で、フルキム氏は「この知識は先住民のものであるべきだ」と語っている。",
       "sources": [
         {
-          "outlet": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-          "date": "2026-12-30",
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "date": "2026-12-31",
           "access": "body",
           "via": null,
           "note": null
@@ -237,60 +253,36 @@
       "bodyAvailable": true,
       "discussionUrl": null,
       "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
+      "tickers": [
+        {
+          "sym": "AMZN",
+          "name": "アマゾン",
+          "close": 270.02,
+          "pct": -0.67,
+          "date": "2026-12-31"
+        }
+      ]
     },
     {
-      "id": "f7fab74bd7a1",
+      "id": "4578982f5daa",
       "stream": "ai",
       "depth": "brief",
-      "section": "science",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "headline": "地球外生命の発見をどう確かめるか 50年の論争と新たな確度基準",
-      "originalTitle": "How will we know when we've found life beyond Earth?",
+      "section": "it",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "headline": "2027年のサイバーセキュリティ予測、AI悪用と修正作業の障害を指摘",
+      "originalTitle": "Four predictions for cybersecurity in 2027",
       "outlet": "MIT Technology Review",
       "region": "overseas",
-      "category": "science",
-      "score": 54,
+      "category": "it",
+      "score": 44,
       "tier": "should",
       "pubDate": "2026-12-29T10:00:00.000Z",
       "body": null,
-      "summary": "1970年代半ばに火星に着陸したバイキング1号と2号は、生命の存在を調べる実験で相反する結果を得た。放射性炭素を含む栄養分を与えた実験では放射性二酸化炭素が検出されたが、有機物を調べる質量分析計は何も検出せず、50年にわたり生命の有無をめぐる議論が続いている。1996年には火星隕石に見つかった細菌状の構造が生命の化石だとする主張も出されたが、2012年の総説は証拠を「せいぜい曖昧」と評価した。\n\nこうした過剰な発表と否定の繰り返しに対し、元NASA首席科学者のジム・グリーン氏らは、発見の確度を段階的に示す基準の整備を進めている。2021年に提案された「生命検出の確信度（CoLD）スケール」は1〜7の7段階で、1は信号の初回検出、7は予測される生物学的な振る舞いを独立した観測で確認した段階を指す。金星で検出されたとされる、生命が放出しうるガスのホスフィンやK2-18bのDMS（海洋微生物が作る化合物）は現時点で1とされる。ただ、同スケールは2023年にライス大学のエイドリアン・レナーディック氏から「不適切で、乱用されやすい道具」と批判されている。研究者は、確度を段階的に示す基準で発見を伝えることで、過剰な発表と否定の繰り返しを減らそうとしている。",
+      "summary": "MIT Technology Reviewは2027年のサイバーセキュリティについて4つの予測を示し、その1つ目は、修正プログラム（パッチ）を急いで適用する作業自体が障害を招くというものである。2026年はAIによる脆弱性の発見で新たに公表された脆弱性が前年の2倍以上になり、米国家安全保障局（NSA）の障害もPHPの修正プログラムが原因とされた。2つ目は電力網や水道などの重要インフラが標的になるという予測で、2026年7月には米国の100以上の水道システムの制御機器が狙われ、11月にはフランスの血液銀行3か所で冷凍庫が危険な高温に設定される攻撃未遂があった。\n\n3つ目は、AIを使った詐欺と誤情報が人々を惑わすという予測である。2026年にはイタリアの銀行のCEOを装い、AIで複製した弁護士の声を使って子会社から9500万ユーロを送金させる事件が起きた。4つ目は、ソフトウェアの欠陥に対する責任をめぐる議論が強まるという予測で、EUのサイバーレジリエンス法は、メーカーに悪用された脆弱性の報告を義務付け、2027年12月までに第三者製コードへの責任と無償のセキュリティ更新の提供を求めている。米国には報告を義務付ける法律がなく、この規則の対象となるメーカーは、第三者製コードへの責任と無償の更新提供への対応が求められる。",
       "sources": [
         {
           "outlet": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-          "date": "2026-12-29",
-          "access": "body",
-          "via": null,
-          "note": null
-        }
-      ],
-      "continuity": null,
-      "bodyAvailable": true,
-      "discussionUrl": null,
-      "summarizedBy": "claude-haiku-5-5",
-      "tickers": []
-    },
-    {
-      "id": "2d1f667b914e",
-      "stream": "ai",
-      "depth": "brief",
-      "section": "it",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
-      "headline": "AIエージェントの行動を監査へ 2027年は取締役会の証明要求が増える予測",
-      "originalTitle": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
-      "outlet": "ITmedia AI+",
-      "region": "domestic",
-      "category": "it",
-      "score": 49,
-      "tier": "should",
-      "pubDate": "2026-12-29T22:00:00.000Z",
-      "body": null,
-      "summary": "クラウドストライクのField CTO、ファビオ・フラトゥチェロ氏は、2027年の業界予測として、AIエージェントが支払い承認や設定変更、顧客データへのアクセスを担う中で、取締役会がその判断根拠を証明するよう求める場面が増えると予測している。内部監査委員会やIT監査担当者もAIを監査計画に組み込み、行動履歴やアクセス先、付与された権限を確認するようになるという。プロンプトを正式な記録として保存し、モデルの出力も監査証拠として扱うことで、監査対応と判断の透明性を高められるとしている。\n\n一方で、AIエージェントの行動把握は従業員のプライバシーとの兼ね合いになる。最高製品責任者のAJ・シプリー氏は、AIエージェントが正当な業務を人間の意図と異なる方法で遂行し、重大な内部脅威になりうると指摘した。プロンプトを検査すれば従業員の機密情報が漏れる危険がある一方、指示を把握できなければ正当な処理と危険な逸脱を見分けにくいため、プライバシーを守りながらAIの行動を可視化することが課題になると予測している。企業は、AIへの指示と実行内容を後から検証できる状態を保つことが求められるようになる。",
-      "sources": [
-        {
-          "outlet": "ITmedia AI+",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
           "date": "2026-12-29",
           "access": "body",
           "via": null,
@@ -307,11 +299,11 @@
   "essays": [],
   "productionNote": {
     "reachedOutlets": [
-      "The Verge",
-      "Impress Watch",
+      "TechCrunch",
       "ITmedia NEWS",
-      "MIT Technology Review",
-      "ITmedia AI+"
+      "The Verge",
+      "Ars Technica",
+      "MIT Technology Review"
     ],
     "unreachedOutlets": [],
     "excluded": [
@@ -324,8 +316,8 @@
       "deep": 0,
       "brief": 8,
       "essays": 0,
-      "chars": 4111
+      "chars": 3639
     },
-    "text": "候補67件から8件を掲載。本文が取れず不採用0件。"
+    "text": "候補66件から8件を掲載。本文が取れず不採用0件。"
   }
 }

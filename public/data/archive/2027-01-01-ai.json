@@ -1,0 +1,323 @@
+{
+  "date": "2027-01-01",
+  "stream": "ai",
+  "title": "AI日報",
+  "generatedAt": "2026-12-31T21:35:41.814Z",
+  "model": "claude-haiku-5-5",
+  "editorialVersion": 14,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "desc": "AIモデル・AIサービス・AI企業の動向"
+    },
+    {
+      "id": "it",
+      "label": "IT",
+      "desc": "ソフトウェア開発・ネットサービス・セキュリティ・デバイス・通信（AIが主題のものは除く）"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "desc": "研究成果・医療・宇宙・環境・エネルギー技術"
+    }
+  ],
+  "articles": [
+    {
+      "id": "a1e8725328a2",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "headline": "OpenAIのAIがリーマン予想で成果と報道、数学者も手法を把握できず",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "ai",
+      "score": 90,
+      "tier": "must",
+      "pubDate": "2026-12-31T19:27:58.000Z",
+      "body": null,
+      "summary": "米紙ニューヨーク・タイムズは、OpenAIが今秋、AIエージェントを数学と計算機科学の研究に投入し、数学で最大の未解決問題の一つとされるリーマン予想を解いたと報じた。手法は「テンソル幾何学」と呼ばれ、コンピュータチップの論理回路に関する問題から生まれ、代数の大問題を経てリーマン予想に応用されたという。ただし、Anthropicの研究者が3週間前に別の手法で証明を発表しており、功績をめぐって論争になっている。\n\nオックスフォード大学の数論学者ジェームズ・メイナードは、かつて懐疑的だったが、この手法は本当の理論を組み立て始めており、数式が非常に奇妙に見えると述べたという。UCLAのテレンス・タオは1月時点で、最新のAIモデルを、試験のために全てを暗記したが概念を理解していない学生にたとえていた。記事は、大きな問いを立てたのは依然として人間であり、物理学や生物学は新しい考えを実世界で検証する必要があるためAIには難しいとしている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "date": "2026-12-31",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "b11e99242641",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "headline": "Googleへのサイバー攻撃でGemini 4の2モデルのコードが流出",
+      "originalTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 84,
+      "tier": "must",
+      "pubDate": "2026-12-29T22:29:31.000Z",
+      "body": null,
+      "summary": "米Googleは12月29日（現地時間）、サイバー攻撃を受けて主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。攻撃は12月24日から25日にかけて行われ、攻撃者は従業員の認証情報に関連する脆弱性を悪用して、Geminiを稼働させていた独立したクラウドテスト環境に侵入したという。\n\nGoogleは、モデルの改ざんや顧客・ユーザー・学習データへの不正アクセスの痕跡は現時点でなく、製品も正常に稼働しているとしている。一方で、流出コードに重み（学習によって得られたパラメータ）が含まれるかは明らかにしていない。重みまで流出していれば、第三者が学習をやり直さずに同モデルを独自環境で動かし、利用制限や監視の及ばない場所で悪用される恐れがあると記事は指摘する。Googleは、業界全体での防御が必要だとして、脅威情報の共有や防御策の強化を続ける方針を示した。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "GOOGL",
+          "name": "アルファベット",
+          "close": 281.25,
+          "pct": -0.28,
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "1b6fa5b0a3e0",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "headline": "AIにネットショップを1年運営させた実験、首位モデルは資産を約14倍に",
+      "originalTitle": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "ai",
+      "score": 74,
+      "tier": "must",
+      "pubDate": "2026-12-29T03:00:00.000Z",
+      "body": null,
+      "summary": "中国Alibabaの研究チームなどが発表した論文は、AIモデルに10万元（約235万円）の初期資金を与えて1年間ネットショップを運営させ、長期的なビジネス運用能力を測るベンチマーク「E-Commerce Bench」を提案した。AIモデルは最大4店舗を同時に運営し、市場調査、価格交渉、仕入れ、発送、返品処理などを18種のツールで行う。サプライヤーの約4分の1は詐欺業者として設定され、売上金は9日間のエスクロー（第三者が代金を預かる仕組み）口座に留保されるため、計画的に出金しなければ黒字でも資金ショートに陥る。\n\n18種のAIモデルで比較したところ、最終資産で首位となったのは「GPT-5.6 Sol」で、初期資金を平均約14.3倍に増やした。ただし詐欺業者への支出割合は18モデル中16位と悪かった。2位の「Fable5」（約8倍）は少ないツール呼び出しで利益効率が1位だった。オープンウェイトモデルの中では、Alibabaの「Qwen3.8-Max-Preview」（約4.2倍）が最高成績で、全体では5位に入った。全90回の試行のうち10回が破産しており、論文は現行AIの長期運用には脆さがあると示している。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "8e848c53e6be",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "headline": "マイナポータル不正アクセス、最大30万人分の個人情報が漏えいした可能性",
+      "originalTitle": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "outlet": "ITmedia NEWS",
+      "region": "domestic",
+      "category": "it",
+      "score": 72,
+      "tier": "should",
+      "pubDate": "2026-12-29T08:12:13.000Z",
+      "body": null,
+      "summary": "デジタル庁は2026年12月25日、マイナポータルへの不正アクセスにより、最大で約30万人分の個人情報が漏えいした可能性があると発表した。対象は電子申請システム（ぴったりサービス）と法人設立等ワンストップサービスの利用者で、氏名や住所などの基本情報はほぼ全員分に含まれていた。マイナンバー情報は約9000人分、申請時に記載された口座番号は約1.1万人分とされる。\n\n不正アクセスは、マイナポータルから利用できる申請システムで複数のエラーが検知されたことで判明し、関連システムの遮断とサービス停止に至った。侵入経路や手法は明らかにされていない。漏えい対象には2020年ごろからの申請データが含まれる可能性があり、記事は、一時保存データの保持と削除の運用が適切だったかが今後の焦点になるとし、追加の報告を待つ必要があるとしている。",
+      "sources": [
+        {
+          "outlet": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "6afc0a07b990",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "headline": "核融合の新興企業、AIを使った低コストな実験で開発加速を目指す",
+      "originalTitle": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "outlet": "TechCrunch",
+      "region": "overseas",
+      "category": "science",
+      "score": 66,
+      "tier": "should",
+      "pubDate": "2026-12-31T16:10:00.000Z",
+      "body": null,
+      "summary": "2026年に有力な核融合の新興企業は多くの技術的成果を上げ、次の世代の新興企業はより安く速く開発する方法を探っている。Starforgeは、コモンウェルス・フュージョン・システムズ（CFS）の元診断システム責任者アナ・コラーらが共同創業し、製造と保守を設計の初期段階から考慮して、250メガワットの電力を生む球状のトカマク（プラズマを磁場で閉じ込める装置）を計画している。従来は参入に最低1億ドル規模の資金が必要とされてきたという。\n\nEuropa Fusionは、Pacific Fusionの元機械学習責任者ナンタス・ナルデッリが設立し、AIで装置の製造と試験を自律的に回すラボを構想している。Cambridge Heavy Industriesは、卓上サイズの小型装置で1日50〜80回の実験を行い、そのデータをAIのシミュレーションに使って改良するとしている。記事は、AIを活用した低コストの実験の反復が、新しい概念の試験を安くし、資金の壁を下げる可能性があると述べている。",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "date": "2026-12-31",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "c6effd7a310e",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "ai",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "headline": "AIデータセンター向け電力、ガス火力や原子力の計画が拡大している",
+      "originalTitle": "2026’s biggest power play",
+      "outlet": "The Verge",
+      "region": "overseas",
+      "category": "ai",
+      "score": 62,
+      "tier": "should",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "body": null,
+      "summary": "Metaがルイジアナ州の農村部で計画するAIデータセンターは、年初の想定から規模が拡大し、事業費は270億ドルから500億ドルに増えた。電力需要に対応するため、地域の電力会社Entergyはガス火力発電所を当初の3基から10基に増やす計画で、ピーク電力需要はニューオーリンズ市の4倍になるという。記事は、テック企業が電力の大口需要者から発電インフラの主体へと変わりつつあるとし、データセンター専用の現地ガス発電所の計画は11月時点で130件と、4月時点より76%増えたとしている。\n\nSpaceXは、テネシー州メンフィスのAI学習用スーパーコンピュータ「Colossus」を122日で建設したとしているが、現場に設置したガスタービンが必要な許可なく稼働したとして法的な争いになっている。Metaは11月、AI優先のためネットゼロ達成の時期を「再評価中」とし、気候汚染が前年比45%増えたと報告した。記事は、コーネル大学の研究でデータセンター業界はインフラ費用の約38%しか負担していないとされ、その変化が来年にも表れる可能性があるとしている。",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "date": "2026-12-31",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    },
+    {
+      "id": "32b8cd412efe",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "science",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "headline": "アマゾンの「先住民のパン」、菌類ではなくパンだったと研究で確認",
+      "originalTitle": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "outlet": "Ars Technica",
+      "region": "overseas",
+      "category": "science",
+      "score": 58,
+      "tier": "should",
+      "pubDate": "2026-12-31T13:00:55.000Z",
+      "body": null,
+      "summary": "アマゾンに伝わる「先住民のパン」と呼ばれる土中の塊は、長く菌類の一種と考えられてきたが、実際はパンだったことが研究で明らかになった。サンパウロ大学のラウラ・ペレイラ・フルキム氏らの研究チームは、44個の塊を分析し、13世紀ごろに作られたものもあり、保存のために意図的に埋められたパンだと確認したとしている。菌類のように見えたのは土中で菌が育ったためだが、菌類はデンプンを含まないのに対し、この塊には植物由来のデンプン粒が多く含まれていた。\n\n材料はキャッサバ、トウモロコシ、トウガラシ、ヤシの実、ヤムイモ、サツマイモの可能性があるものなどで、一部には有毒成分を水洗いで除く必要がある野生のイモ「マイラ・ポテト」も使われていた。フルキム氏は、埋めたパンが食料不足への備えと関係する可能性を否定しないが、救荒食ではなく「文化的な選択」だったと述べている。研究チームは先住民の料理人と再現レシピを作る計画で、フルキム氏は「この知識は先住民のものであるべきだ」と語っている。",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "date": "2026-12-31",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": [
+        {
+          "sym": "AMZN",
+          "name": "アマゾン",
+          "close": 270.02,
+          "pct": -0.67,
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "4578982f5daa",
+      "stream": "ai",
+      "depth": "brief",
+      "section": "it",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "headline": "2027年のサイバーセキュリティ予測、AI悪用と修正作業の障害を指摘",
+      "originalTitle": "Four predictions for cybersecurity in 2027",
+      "outlet": "MIT Technology Review",
+      "region": "overseas",
+      "category": "it",
+      "score": 44,
+      "tier": "should",
+      "pubDate": "2026-12-29T10:00:00.000Z",
+      "body": null,
+      "summary": "MIT Technology Reviewは2027年のサイバーセキュリティについて4つの予測を示し、その1つ目は、修正プログラム（パッチ）を急いで適用する作業自体が障害を招くというものである。2026年はAIによる脆弱性の発見で新たに公表された脆弱性が前年の2倍以上になり、米国家安全保障局（NSA）の障害もPHPの修正プログラムが原因とされた。2つ目は電力網や水道などの重要インフラが標的になるという予測で、2026年7月には米国の100以上の水道システムの制御機器が狙われ、11月にはフランスの血液銀行3か所で冷凍庫が危険な高温に設定される攻撃未遂があった。\n\n3つ目は、AIを使った詐欺と誤情報が人々を惑わすという予測である。2026年にはイタリアの銀行のCEOを装い、AIで複製した弁護士の声を使って子会社から9500万ユーロを送金させる事件が起きた。4つ目は、ソフトウェアの欠陥に対する責任をめぐる議論が強まるという予測で、EUのサイバーレジリエンス法は、メーカーに悪用された脆弱性の報告を義務付け、2027年12月までに第三者製コードへの責任と無償のセキュリティ更新の提供を求めている。米国には報告を義務付ける法律がなく、この規則の対象となるメーカーは、第三者製コードへの責任と無償の更新提供への対応が求められる。",
+      "sources": [
+        {
+          "outlet": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "date": "2026-12-29",
+          "access": "body",
+          "via": null,
+          "note": null
+        }
+      ],
+      "continuity": null,
+      "bodyAvailable": true,
+      "discussionUrl": null,
+      "summarizedBy": "claude-haiku-5-5",
+      "tickers": []
+    }
+  ],
+  "essays": [],
+  "productionNote": {
+    "reachedOutlets": [
+      "TechCrunch",
+      "ITmedia NEWS",
+      "The Verge",
+      "Ars Technica",
+      "MIT Technology Review"
+    ],
+    "unreachedOutlets": [],
+    "excluded": [
+      {
+        "topic": "国際深掘りが当日に扱った12件",
+        "reason": "実行順により先発の系統を優先"
+      }
+    ],
+    "counts": {
+      "deep": 0,
+      "brief": 8,
+      "essays": 0,
+      "chars": 3639
+    },
+    "text": "候補66件から8件を掲載。本文が取れず不採用0件。"
+  }
+}
